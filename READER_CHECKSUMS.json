@@ -11,14 +11,6 @@
       "summary": "standalone reader metadata export"
     },
     {
-      "path": "CITATION.cff",
-      "source_sha256": "ffa1f3546aaef0f65fa96aa603d85242b318c7da8dac2ee8b2aa9133f6961d82",
-      "source_lines": 26,
-      "reader_sha256": "1a4086da5c75420c3f456eb004f974f71764373daa1960a2865717e410ffce5a",
-      "reader_lines": 23,
-      "summary": "standalone reader metadata export"
-    },
-    {
       "path": "DisjointGolombRulersRefutation/fidelity.json",
       "source_sha256": "9125da9395774c83548fa1b281db0901aef25bae3faeded1899810e3043075d8",
       "source_lines": 130,
