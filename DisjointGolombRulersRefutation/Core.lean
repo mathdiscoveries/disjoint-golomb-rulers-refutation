@@ -353,8 +353,10 @@ lemma listDiffs_nodup_inj {l : List ℕ} (hsort : l.Pairwise (· < ·)) (hnd : (
           · have := hsort.1 c hc'; omega
           · exact ih hsort.2 hnd.2.1 ha' hb' hc' hd'
 
-/-- Fast `O(k²)` pure-kernel certificate that a strictly increasing list of marks forms a
-Sidon set (`IsSidon (l.toFinset : Set ℕ)`). -/
+/-- Pure-kernel certificate that a strictly increasing list of `k` marks forms a Sidon set
+(`IsSidon (l.toFinset : Set ℕ)`). It generates the `O(k²)` positive pairwise differences
+(`listDiffs l`) and checks uniqueness via `List.Nodup` (up to `Θ(k⁴)` equality comparisons
+on the difference list). -/
 lemma isSidon_of_listDiffs_nodup {l : List ℕ} (hsort : l.Pairwise (· < ·))
     (hnd : (listDiffs l).Nodup) : IsSidon (l.toFinset : Set ℕ) := by
   intro a ha c hc b hb d hd hsum

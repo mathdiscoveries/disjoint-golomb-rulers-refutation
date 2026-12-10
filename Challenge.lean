@@ -18,8 +18,12 @@ B. Xiu, C. Fan, and M. Liang (*On Disjoint Golomb Rulers*, arXiv:1405.4535, 2014
 X. Xu, B. Xiu, C. Fan, and M. Liang (*Some constructive results on Disjoint Golomb Rulers*,
 arXiv:2409.14409, 2024).
 
-All definitions (`IsSidon`, `IsDGRFamily`, `HasDGRIn`, `IsLeastDGRScope`, `dgrA0`, `dgrA1`,
-`ruler0A`, `ruler0B`) are self-contained Mathlib formalizations of the primary-source definitions.
+The general definitions (`IsSidon`, `IsDGRFamily`, `HasDGRIn`, `IsLeastDGRScope`) are
+self-contained Mathlib formalizations of the notions from those two primary-source papers
+(which pose Conjecture 1 as open). The remaining four definitions (`dgrA0`, `dgrA1`,
+`ruler0A`, `ruler0B`) are introduced by this submission: `dgrA0` and `dgrA1` are our
+explicit counterexample sets at `(2, 9)` and `(1, 10)`, and `ruler0A`, `ruler0B` name
+the two optimal 9-mark Golomb rulers in `{0, ..., 44}` classified in `classify_sidon9_Icc0_44`.
 -/
 
 @[expose] public section

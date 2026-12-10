@@ -2,7 +2,7 @@
   "schema_version": 2,
   "target": "DisjointGolombRulersRefutation",
   "spec_module": "Challenge",
-  "sources_sha256": "75df62ee792968ad37c987df755cdd17f66ff0b54064f4a91a5ff70a9c690a3f",
+  "sources_sha256": "80b65e7f21a7c009e9da03f6c336b1f62f332a82610ccfc1d8eb51b35069384d",
   "claims": [
     {
       "claim_id": "C01",
@@ -96,5 +96,6 @@
       "lean_statement_sha256": "f74dcfd5ab9cdbf49116861f255b209a4dbe5cdcc3f2d4e6cc9bd3529b8076ec"
     }
   ],
-  "footgun_signoffs": []
+  "footgun_signoffs": [],
+  "shipped_source_files": 93
 }

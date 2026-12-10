@@ -62,7 +62,7 @@ We formally disprove Conjecture 1 in Lean 4 by certifying two explicit finite co
 
 ## Building and Replaying Checks
 
-From the `lean/` directory (pinned to `leanprover/lean4:v4.35.0` and Mathlib `v4.35.0` in `lean-toolchain` and `lake-manifest.json`), fetch the Mathlib cache, compile the proof library together with `Challenge`, `Solution`, and all `15` standalone theorems in `Sanity.lean` (`7` positive tests, `7` negative tests, and the non-vacuity witness `classify_sidon9_Icc0_44_nonvacuous`), and run `#print axioms` across the `242` declarations listed in `Verify.lean`:
+From the repository root (which contains `lakefile.toml` and `comparator.json`, pinned to `leanprover/lean4:v4.35.0` and Mathlib `v4.35.0` in `lean-toolchain` and `lake-manifest.json`), fetch the Mathlib cache, compile the proof library together with `Challenge`, `Solution`, and all `15` standalone theorems in `Sanity.lean` (`7` positive tests, `7` negative tests, and the non-vacuity witness `classify_sidon9_Icc0_44_nonvacuous`), and run `#print axioms` across the `242` declarations listed in `Verify.lean`:
 
 ```bash
 lake exe cache get
@@ -131,4 +131,4 @@ Expected output: `OK: 8 definitions and 10 theorem types/axioms match.` (matchin
 lake comparator --inadvisably-no-sandbox --config comparator.json
 ```
 
-Note: Checksums printed in the paper or companion dossier identify the audited source files as of that document's build. `READER_CHECKSUMS.json` maps each shipped file whose bytes differ from those digests to the copy supplied here: `source_sha256` records reader-copy edits, and `dossier_sha256` records Lean files whose comments changed after the dossier was built while their Lean code stayed identical. Verification receipts are reissued on each recertification, so their digests can differ from the printed ones.
+Note: Checksums printed in the paper or companion dossier identify the audited source files as of that document's build. `READER_CHECKSUMS.json` maps each shipped file whose bytes differ from those digests to the copy supplied here: `reader_sha256` is the digest of the shipped file in this repository, `source_sha256` is the pre-export source digest before reader-copy edits, and `dossier_sha256` records the pre-edit dossier digest for Lean files whose comments changed after the dossier was built while their Lean code stayed identical. Verification receipts are reissued on each recertification, so their digests can differ from the printed ones.

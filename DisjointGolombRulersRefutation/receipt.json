@@ -25,7 +25,7 @@
   "spec_file": "Challenge.lean",
   "sanity_file": "DisjointGolombRulersRefutation/Sanity.lean",
   "source_files": 93,
-  "sources_sha256": "75df62ee792968ad37c987df755cdd17f66ff0b54064f4a91a5ff70a9c690a3f",
+  "sources_sha256": "80b65e7f21a7c009e9da03f6c336b1f62f332a82610ccfc1d8eb51b35069384d",
   "per_file_sha256": {
     "DisjointGolombRulersRefutation.lean": "909ce9c809e148936a216ac1eab7d59f5c0ea0b1a15d4278d6442b0dc16b6173",
     "DisjointGolombRulersRefutation/Certs/A_42_43rest.lean": "b3b3815deb592c59a29b055bfa1248a1c256b4f62c5a98d3b4da9935b01525ba",
@@ -114,7 +114,7 @@
     "DisjointGolombRulersRefutation/Certs/C10_m2_57_32.lean": "2ec5dd15b98dbe424213eaf447d2eec1319424102ad881fd7be5a43d1b14bedd",
     "DisjointGolombRulersRefutation/Certs/C10_m2_57_33.lean": "2b58014a8c067624260531fc95d2f5c4a8a310569140353d7c3ac5b921568942",
     "DisjointGolombRulersRefutation/Certs/C10_m2_57_34.lean": "a403be73a2658a73f6d6bd9d41eb7ec36cd6322411763e63891a66af15c8689b",
-    "DisjointGolombRulersRefutation/Core.lean": "8036122a4d807b1a890e40688d29478ed7771fa0cff6800419b254b5f87066b5",
+    "DisjointGolombRulersRefutation/Core.lean": "c4d8268fa041302885fb29d1c4ac7771c37e9aea8b9816e7692036cd4c46110b",
     "DisjointGolombRulersRefutation/Defs.lean": "7ff7bd119baa9a520f44b78394655a2b2c6579fed1aa65015c4b2b4920edb5b5",
     "DisjointGolombRulersRefutation/Refute110.lean": "faa5fd9ba8e6be1994be568f9984db6f6d3ccd04a45ba7e979ea2310d0972bc0",
     "DisjointGolombRulersRefutation/Refute29.lean": "01c494cea0ed1af7957c27175e524f2059fce5d24468cbc9110f5a9c3cabe297",
@@ -210,7 +210,7 @@
     "DisjointGolombRulersRefutation/Certs/C10_m2_57_32.lean": "2ec5dd15b98dbe424213eaf447d2eec1319424102ad881fd7be5a43d1b14bedd",
     "DisjointGolombRulersRefutation/Certs/C10_m2_57_33.lean": "2b58014a8c067624260531fc95d2f5c4a8a310569140353d7c3ac5b921568942",
     "DisjointGolombRulersRefutation/Certs/C10_m2_57_34.lean": "a403be73a2658a73f6d6bd9d41eb7ec36cd6322411763e63891a66af15c8689b",
-    "DisjointGolombRulersRefutation/Core.lean": "8036122a4d807b1a890e40688d29478ed7771fa0cff6800419b254b5f87066b5",
+    "DisjointGolombRulersRefutation/Core.lean": "c4d8268fa041302885fb29d1c4ac7771c37e9aea8b9816e7692036cd4c46110b",
     "DisjointGolombRulersRefutation/Defs.lean": "7ff7bd119baa9a520f44b78394655a2b2c6579fed1aa65015c4b2b4920edb5b5",
     "DisjointGolombRulersRefutation/Refute110.lean": "faa5fd9ba8e6be1994be568f9984db6f6d3ccd04a45ba7e979ea2310d0972bc0",
     "DisjointGolombRulersRefutation/Refute29.lean": "01c494cea0ed1af7957c27175e524f2059fce5d24468cbc9110f5a9c3cabe297",
@@ -1259,21 +1259,21 @@
     "file": "Sanity.lean",
     "spec_file": "Challenge.lean",
     "theorems": [
-      "DisjointGolombRulersRefutation.Sanity.sanity_pos_isSidon_four",
-      "DisjointGolombRulersRefutation.Sanity.sanity_neg_isSidon_ap3",
-      "DisjointGolombRulersRefutation.Sanity.sanity_pos_isDGRFamily_two_two",
       "DisjointGolombRulersRefutation.Sanity.sanity_neg_isDGRFamily_overlap",
-      "DisjointGolombRulersRefutation.Sanity.sanity_pos_hasDGRIn_one_three",
       "DisjointGolombRulersRefutation.Sanity.sanity_neg_hasDGRIn_one_three_Icc3",
-      "DisjointGolombRulersRefutation.Sanity.sanity_pos_isLeastDGRScope_one_three",
-      "DisjointGolombRulersRefutation.Sanity.sanity_neg_isLeastDGRScope_one_three_3",
-      "DisjointGolombRulersRefutation.Sanity.sanity_pos_dgrA0_card",
-      "DisjointGolombRulersRefutation.Sanity.sanity_neg_dgrA0_ne_Icc",
-      "DisjointGolombRulersRefutation.Sanity.sanity_pos_dgrA1_card",
+      "DisjointGolombRulersRefutation.Sanity.classify_sidon9_Icc0_44_nonvacuous",
+      "DisjointGolombRulersRefutation.Sanity.sanity_pos_isSidon_four",
       "DisjointGolombRulersRefutation.Sanity.sanity_neg_dgrA1_ne_Icc",
+      "DisjointGolombRulersRefutation.Sanity.sanity_neg_dgrA0_ne_Icc",
       "DisjointGolombRulersRefutation.Sanity.sanity_pos_rulers_card",
+      "DisjointGolombRulersRefutation.Sanity.sanity_pos_dgrA0_card",
       "DisjointGolombRulersRefutation.Sanity.sanity_neg_rulers_distinct",
-      "DisjointGolombRulersRefutation.Sanity.classify_sidon9_Icc0_44_nonvacuous"
+      "DisjointGolombRulersRefutation.Sanity.sanity_pos_isDGRFamily_two_two",
+      "DisjointGolombRulersRefutation.Sanity.sanity_pos_hasDGRIn_one_three",
+      "DisjointGolombRulersRefutation.Sanity.sanity_neg_isLeastDGRScope_one_three_3",
+      "DisjointGolombRulersRefutation.Sanity.sanity_pos_dgrA1_card",
+      "DisjointGolombRulersRefutation.Sanity.sanity_pos_isLeastDGRScope_one_three",
+      "DisjointGolombRulersRefutation.Sanity.sanity_neg_isSidon_ap3"
     ],
     "nonvacuous_witnesses": 1,
     "positive_tests": 7,
@@ -1867,7 +1867,27 @@
         "name": "DisjointGolombRulersRefutation.Sanity.sanity_neg_isSidon_ap3",
         "statement": "¬DisjointGolombRulersRefutation.IsSidon ↑{1, 2, 3}"
       }
-    ]
+    ],
+    "definition_tests": {
+      "affirmative": [
+        "DisjointGolombRulersRefutation.Sanity.sanity_pos_dgrA0_card",
+        "DisjointGolombRulersRefutation.Sanity.sanity_pos_dgrA1_card",
+        "DisjointGolombRulersRefutation.Sanity.sanity_pos_hasDGRIn_one_three",
+        "DisjointGolombRulersRefutation.Sanity.sanity_pos_isDGRFamily_two_two",
+        "DisjointGolombRulersRefutation.Sanity.sanity_pos_isLeastDGRScope_one_three",
+        "DisjointGolombRulersRefutation.Sanity.sanity_pos_isSidon_four",
+        "DisjointGolombRulersRefutation.Sanity.sanity_pos_rulers_card"
+      ],
+      "negative": [
+        "DisjointGolombRulersRefutation.Sanity.sanity_neg_dgrA0_ne_Icc",
+        "DisjointGolombRulersRefutation.Sanity.sanity_neg_dgrA1_ne_Icc",
+        "DisjointGolombRulersRefutation.Sanity.sanity_neg_hasDGRIn_one_three_Icc3",
+        "DisjointGolombRulersRefutation.Sanity.sanity_neg_isDGRFamily_overlap",
+        "DisjointGolombRulersRefutation.Sanity.sanity_neg_isLeastDGRScope_one_three_3",
+        "DisjointGolombRulersRefutation.Sanity.sanity_neg_isSidon_ap3",
+        "DisjointGolombRulersRefutation.Sanity.sanity_neg_rulers_distinct"
+      ]
+    }
   },
   "reader_copy_rewrites": {
     "lake-manifest.json": {
