@@ -10,8 +10,9 @@ public import DisjointGolombRulersRefutation
 /-!
 # Axiom Verification (`DisjointGolombRulersRefutation.Verify`)
 
-Prints axioms for every public theorem and lemma in the closure of
-`DisjointGolombRulersRefutation`, confirming `0 sorry`, `0 native_decide`, and standard
+Prints axioms for the 242 explicitly listed public theorems and lemmas of
+`DisjointGolombRulersRefutation` (including all 10 compared theorems; excluding
+compiler-generated equation lemmas), confirming `0 sorry`, `0 native_decide`, and standard
 axioms (`propext`, `Classical.choice`, `Quot.sound`) only.
 -/
 

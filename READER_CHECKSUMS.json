@@ -29,18 +29,27 @@
       "dossier_sha256": "8036122a4d807b1a890e40688d29478ed7771fa0cff6800419b254b5f87066b5"
     },
     {
+      "path": "DisjointGolombRulersRefutation/Verify.lean",
+      "source_sha256": "e2f0bb75dba2d9e343986bf7112b22623609d9f1414eaab1c1ea28ab08203397",
+      "source_lines": 260,
+      "reader_sha256": "e2f0bb75dba2d9e343986bf7112b22623609d9f1414eaab1c1ea28ab08203397",
+      "reader_lines": 260,
+      "summary": "Comments edited after the companion dossier was built; Lean code unchanged.",
+      "dossier_sha256": "b837bf54483b243a64c2a4ca6d6ac6ff556ffab9c7867c4c8418936645da7e51"
+    },
+    {
       "path": "DisjointGolombRulersRefutation/fidelity.json",
       "source_sha256": "9125da9395774c83548fa1b281db0901aef25bae3faeded1899810e3043075d8",
       "source_lines": 130,
-      "reader_sha256": "9c182dc469b0b4f5a6b7de2d12bcdeb10170409b17965db3901b4e6652ed3e49",
+      "reader_sha256": "10fb219501aa36a8bafbed8be5183fca7960112f97aa5ff6a12bda64cb3dfd25",
       "reader_lines": 101,
       "summary": "standalone reader metadata export; shipped source digests recomputed; reader prose normalized"
     },
     {
       "path": "DisjointGolombRulersRefutation/receipt.json",
-      "source_sha256": "b3485215ccf0e152ad5975582ea6b3f4eb138c863e96e0041968d091efa35951",
-      "source_lines": 1965,
-      "reader_sha256": "2c5cb20e4b17223591d1f461d8bf8cca3f50eb52ae3a43104f73362150cda9f4",
+      "source_sha256": "addd36743e7bd0392e0a7c611bc35d24422311c2598d26a9cba0edcdc8a8ff1d",
+      "source_lines": 1966,
+      "reader_sha256": "9a0041f9166ec3e6be2b7e65a9e9c30dbb702d74f5e8236f1867439a8cb7283e",
       "reader_lines": 1899,
       "summary": "standalone reader metadata export; shipped source digests recomputed"
     },

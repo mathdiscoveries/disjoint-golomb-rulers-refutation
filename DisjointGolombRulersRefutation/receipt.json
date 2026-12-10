@@ -25,7 +25,7 @@
   "spec_file": "Challenge.lean",
   "sanity_file": "DisjointGolombRulersRefutation/Sanity.lean",
   "source_files": 93,
-  "sources_sha256": "80b65e7f21a7c009e9da03f6c336b1f62f332a82610ccfc1d8eb51b35069384d",
+  "sources_sha256": "9d34b843e1fd671b79714fa768756627bfd1aa3ca3b89fe46e8d3a27b25d8533",
   "per_file_sha256": {
     "DisjointGolombRulersRefutation.lean": "909ce9c809e148936a216ac1eab7d59f5c0ea0b1a15d4278d6442b0dc16b6173",
     "DisjointGolombRulersRefutation/Certs/A_42_43rest.lean": "b3b3815deb592c59a29b055bfa1248a1c256b4f62c5a98d3b4da9935b01525ba",
@@ -119,10 +119,10 @@
     "DisjointGolombRulersRefutation/Refute110.lean": "faa5fd9ba8e6be1994be568f9984db6f6d3ccd04a45ba7e979ea2310d0972bc0",
     "DisjointGolombRulersRefutation/Refute29.lean": "01c494cea0ed1af7957c27175e524f2059fce5d24468cbc9110f5a9c3cabe297",
     "DisjointGolombRulersRefutation/Sanity.lean": "92523c03473d7e8a31790d674a9799f497098a7a9d4994294edf8304be09434b",
-    "DisjointGolombRulersRefutation/Verify.lean": "b837bf54483b243a64c2a4ca6d6ac6ff556ffab9c7867c4c8418936645da7e51"
+    "DisjointGolombRulersRefutation/Verify.lean": "e2f0bb75dba2d9e343986bf7112b22623609d9f1414eaab1c1ea28ab08203397"
   },
   "inputs_sha256": {
-    "DisjointGolombRulersRefutation/Verify.lean": "b837bf54483b243a64c2a4ca6d6ac6ff556ffab9c7867c4c8418936645da7e51",
+    "DisjointGolombRulersRefutation/Verify.lean": "e2f0bb75dba2d9e343986bf7112b22623609d9f1414eaab1c1ea28ab08203397",
     "DisjointGolombRulersRefutation.lean": "909ce9c809e148936a216ac1eab7d59f5c0ea0b1a15d4278d6442b0dc16b6173",
     "DisjointGolombRulersRefutation/Certs/A_42_43rest.lean": "b3b3815deb592c59a29b055bfa1248a1c256b4f62c5a98d3b4da9935b01525ba",
     "DisjointGolombRulersRefutation/Certs/A_43_1.lean": "5e745fd68302f51c28e6888217da2dafda6d727269c890dbe1e2226b0e7c01af",
