@@ -1,7 +1,8 @@
 {
   "status": "PASS",
   "verify_file": "DisjointGolombRulersRefutation/Verify.lean",
-  "print_axioms_statements": 242,
+  "declarations_verified": 242,
+  "axioms_stdout_sha256": "fb614e25ec4f534e794334213703da3e1092a6b1b0adcb261bcb2f3d3708aca4",
   "kernel_bound": true,
   "spec_footguns": [],
   "fidelity": {
@@ -21,11 +22,618 @@
     },
     "errors": []
   },
+  "kernel_audit": {
+    "ok": true,
+    "theorem_types": {
+      "DisjointGolombRulersRefutation.Core.isForb10_one": "∀ (x : Nat),   Eq (DisjointGolombRulersRefutation.Core.isForb10 1 x)     ((instBEqOfDecidableEq.beq x 1).or (instBEqOfDecidableEq.beq x 54))",
+      "DisjointGolombRulersRefutation.Core.isForb10_two": "∀ (x : Nat),   Eq (DisjointGolombRulersRefutation.Core.isForb10 2 x)     ((instBEqOfDecidableEq.beq x 2).or (instBEqOfDecidableEq.beq x 55))",
+      "DisjointGolombRulersRefutation.Core.isForb10_zero": "∀ (x : Nat), Eq (DisjointGolombRulersRefutation.Core.isForb10 0 x) Bool.false",
+      "DisjointGolombRulersRefutation.Certs.c10_0_52_1_2": "Eq (DisjointGolombRulersRefutation.Core.allRange 1 2 (DisjointGolombRulersRefutation.Core.check10ForLg1g9g2 0 52 1 2))   Bool.true",
+      "DisjointGolombRulersRefutation.Certs.c10_0_53_1_2": "Eq (DisjointGolombRulersRefutation.Core.allRange 1 8 (DisjointGolombRulersRefutation.Core.check10ForLg1g9g2 0 53 1 2))   Bool.true",
+      "DisjointGolombRulersRefutation.Certs.c10_0_53_1_3": "Eq (DisjointGolombRulersRefutation.Core.allRange 1 5 (DisjointGolombRulersRefutation.Core.check10ForLg1g9g2 0 53 1 3))   Bool.true",
+      "DisjointGolombRulersRefutation.Certs.c10_0_53_1_4": "Eq (DisjointGolombRulersRefutation.Core.allRange 1 2 (DisjointGolombRulersRefutation.Core.check10ForLg1g9g2 0 53 1 4))   Bool.true",
+      "DisjointGolombRulersRefutation.Certs.c10_0_53_2_3": "Eq (DisjointGolombRulersRefutation.Core.allRange 1 2 (DisjointGolombRulersRefutation.Core.check10ForLg1g9g2 0 53 2 3))   Bool.true",
+      "DisjointGolombRulersRefutation.Certs.c10_0_54_1_2": "Eq (DisjointGolombRulersRefutation.Core.allRange 1 14 (DisjointGolombRulersRefutation.Core.check10ForLg1g9g2 0 54 1 2))   Bool.true",
+      "DisjointGolombRulersRefutation.Certs.c10_0_54_1_3": "Eq (DisjointGolombRulersRefutation.Core.allRange 1 11 (DisjointGolombRulersRefutation.Core.check10ForLg1g9g2 0 54 1 3))   Bool.true",
+      "DisjointGolombRulersRefutation.Certs.c10_0_54_1_4": "Eq (DisjointGolombRulersRefutation.Core.allRange 1 8 (DisjointGolombRulersRefutation.Core.check10ForLg1g9g2 0 54 1 4))   Bool.true",
+      "DisjointGolombRulersRefutation.Certs.c10_0_54_1_5": "Eq (DisjointGolombRulersRefutation.Core.allRange 1 5 (DisjointGolombRulersRefutation.Core.check10ForLg1g9g2 0 54 1 5))   Bool.true",
+      "DisjointGolombRulersRefutation.Certs.c10_0_54_1_6": "Eq (DisjointGolombRulersRefutation.Core.allRange 1 2 (DisjointGolombRulersRefutation.Core.check10ForLg1g9g2 0 54 1 6))   Bool.true",
+      "DisjointGolombRulersRefutation.Certs.c10_0_54_2_3": "Eq (DisjointGolombRulersRefutation.Core.allRange 1 8 (DisjointGolombRulersRefutation.Core.check10ForLg1g9g2 0 54 2 3))   Bool.true",
+      "DisjointGolombRulersRefutation.Certs.c10_0_54_2_4": "Eq (DisjointGolombRulersRefutation.Core.allRange 1 5 (DisjointGolombRulersRefutation.Core.check10ForLg1g9g2 0 54 2 4))   Bool.true",
+      "DisjointGolombRulersRefutation.Certs.c10_0_54_2_5": "Eq (DisjointGolombRulersRefutation.Core.allRange 1 2 (DisjointGolombRulersRefutation.Core.check10ForLg1g9g2 0 54 2 5))   Bool.true",
+      "DisjointGolombRulersRefutation.Certs.c10_0_54_3_4": "Eq (DisjointGolombRulersRefutation.Core.allRange 1 2 (DisjointGolombRulersRefutation.Core.check10ForLg1g9g2 0 54 3 4))   Bool.true",
+      "DisjointGolombRulersRefutation.Certs.c10_1_55_1_2": "Eq (DisjointGolombRulersRefutation.Core.allRange 1 20 (DisjointGolombRulersRefutation.Core.check10ForLg1g9g2 1 55 1 2))   Bool.true",
+      "DisjointGolombRulersRefutation.Certs.c10_1_55_1_3": "Eq (DisjointGolombRulersRefutation.Core.allRange 1 17 (DisjointGolombRulersRefutation.Core.check10ForLg1g9g2 1 55 1 3))   Bool.true",
+      "DisjointGolombRulersRefutation.Certs.c10_1_55_1_4": "Eq (DisjointGolombRulersRefutation.Core.allRange 1 14 (DisjointGolombRulersRefutation.Core.check10ForLg1g9g2 1 55 1 4))   Bool.true",
+      "DisjointGolombRulersRefutation.Certs.c10_1_55_1_5": "Eq (DisjointGolombRulersRefutation.Core.allRange 1 11 (DisjointGolombRulersRefutation.Core.check10ForLg1g9g2 1 55 1 5))   Bool.true",
+      "DisjointGolombRulersRefutation.Certs.c10_1_55_1_6": "Eq (DisjointGolombRulersRefutation.Core.allRange 1 8 (DisjointGolombRulersRefutation.Core.check10ForLg1g9g2 1 55 1 6))   Bool.true",
+      "DisjointGolombRulersRefutation.Certs.c10_1_55_1_7": "Eq (DisjointGolombRulersRefutation.Core.allRange 1 5 (DisjointGolombRulersRefutation.Core.check10ForLg1g9g2 1 55 1 7))   Bool.true",
+      "DisjointGolombRulersRefutation.Certs.c10_1_55_1_8": "Eq (DisjointGolombRulersRefutation.Core.allRange 1 2 (DisjointGolombRulersRefutation.Core.check10ForLg1g9g2 1 55 1 8))   Bool.true",
+      "DisjointGolombRulersRefutation.Certs.c10_1_55_2_3": "Eq (DisjointGolombRulersRefutation.Core.allRange 1 14 (DisjointGolombRulersRefutation.Core.check10ForLg1g9g2 1 55 2 3))   Bool.true",
+      "DisjointGolombRulersRefutation.Certs.c10_1_55_2_4": "Eq (DisjointGolombRulersRefutation.Core.allRange 1 11 (DisjointGolombRulersRefutation.Core.check10ForLg1g9g2 1 55 2 4))   Bool.true",
+      "DisjointGolombRulersRefutation.Certs.c10_1_55_2_5": "Eq (DisjointGolombRulersRefutation.Core.allRange 1 8 (DisjointGolombRulersRefutation.Core.check10ForLg1g9g2 1 55 2 5))   Bool.true",
+      "DisjointGolombRulersRefutation.Certs.c10_1_55_2_6": "Eq (DisjointGolombRulersRefutation.Core.allRange 1 5 (DisjointGolombRulersRefutation.Core.check10ForLg1g9g2 1 55 2 6))   Bool.true",
+      "DisjointGolombRulersRefutation.Certs.c10_1_55_2_7": "Eq (DisjointGolombRulersRefutation.Core.allRange 1 2 (DisjointGolombRulersRefutation.Core.check10ForLg1g9g2 1 55 2 7))   Bool.true",
+      "DisjointGolombRulersRefutation.Certs.c10_1_55_3_4": "Eq (DisjointGolombRulersRefutation.Core.allRange 1 8 (DisjointGolombRulersRefutation.Core.check10ForLg1g9g2 1 55 3 4))   Bool.true",
+      "DisjointGolombRulersRefutation.Certs.c10_1_55_3_5": "Eq (DisjointGolombRulersRefutation.Core.allRange 1 5 (DisjointGolombRulersRefutation.Core.check10ForLg1g9g2 1 55 3 5))   Bool.true",
+      "DisjointGolombRulersRefutation.Certs.c10_1_55_3_6": "Eq (DisjointGolombRulersRefutation.Core.allRange 1 2 (DisjointGolombRulersRefutation.Core.check10ForLg1g9g2 1 55 3 6))   Bool.true",
+      "DisjointGolombRulersRefutation.Certs.c10_1_55_4_5": "Eq (DisjointGolombRulersRefutation.Core.allRange 1 2 (DisjointGolombRulersRefutation.Core.check10ForLg1g9g2 1 55 4 5))   Bool.true",
+      "DisjointGolombRulersRefutation.Certs.c10_2_56_10_1": "Eq (DisjointGolombRulersRefutation.Core.allRange 1 2 (DisjointGolombRulersRefutation.Core.check10ForLg1g9g2 2 56 10 1))   Bool.true",
+      "DisjointGolombRulersRefutation.Certs.c10_2_56_1_1": "Eq (DisjointGolombRulersRefutation.Core.allRange 1 29 (DisjointGolombRulersRefutation.Core.check10ForLg1g9g2 2 56 1 1))   Bool.true",
+      "DisjointGolombRulersRefutation.Certs.c10_2_56_1_10": "Eq (DisjointGolombRulersRefutation.Core.allRange 1 2 (DisjointGolombRulersRefutation.Core.check10ForLg1g9g2 2 56 1 10))   Bool.true",
+      "DisjointGolombRulersRefutation.Certs.c10_2_56_1_2_p0": "Eq (DisjointGolombRulersRefutation.Core.allRange 1 3 (DisjointGolombRulersRefutation.Core.check10ForLg1g9g2 2 56 1 2))   Bool.true",
+      "DisjointGolombRulersRefutation.Certs.c10_2_56_1_2_p1": "Eq (DisjointGolombRulersRefutation.Core.allRange 4 4 (DisjointGolombRulersRefutation.Core.check10ForLg1g9g2 2 56 1 2))   Bool.true",
+      "DisjointGolombRulersRefutation.Certs.c10_2_56_1_2_p2": "Eq (DisjointGolombRulersRefutation.Core.allRange 5 5 (DisjointGolombRulersRefutation.Core.check10ForLg1g9g2 2 56 1 2))   Bool.true",
+      "DisjointGolombRulersRefutation.Certs.c10_2_56_1_2_p3": "Eq (DisjointGolombRulersRefutation.Core.allRange 6 6 (DisjointGolombRulersRefutation.Core.check10ForLg1g9g2 2 56 1 2))   Bool.true",
+      "DisjointGolombRulersRefutation.Certs.c10_2_56_1_2_p4": "Eq (DisjointGolombRulersRefutation.Core.allRange 7 7 (DisjointGolombRulersRefutation.Core.check10ForLg1g9g2 2 56 1 2))   Bool.true",
+      "DisjointGolombRulersRefutation.Certs.c10_2_56_1_2_p5": "Eq (DisjointGolombRulersRefutation.Core.allRange 8 9 (DisjointGolombRulersRefutation.Core.check10ForLg1g9g2 2 56 1 2))   Bool.true",
+      "DisjointGolombRulersRefutation.Certs.c10_2_56_1_2_p6": "Eq (DisjointGolombRulersRefutation.Core.allRange 10 12 (DisjointGolombRulersRefutation.Core.check10ForLg1g9g2 2 56 1 2))   Bool.true",
+      "DisjointGolombRulersRefutation.Certs.c10_2_56_1_2_p7": "Eq (DisjointGolombRulersRefutation.Core.allRange 13 26 (DisjointGolombRulersRefutation.Core.check10ForLg1g9g2 2 56 1 2))   Bool.true",
+      "DisjointGolombRulersRefutation.Certs.c10_2_56_1_3_p0": "Eq (DisjointGolombRulersRefutation.Core.allRange 1 4 (DisjointGolombRulersRefutation.Core.check10ForLg1g9g2 2 56 1 3))   Bool.true",
+      "DisjointGolombRulersRefutation.Certs.c10_2_56_1_3_p1": "Eq (DisjointGolombRulersRefutation.Core.allRange 5 5 (DisjointGolombRulersRefutation.Core.check10ForLg1g9g2 2 56 1 3))   Bool.true",
+      "DisjointGolombRulersRefutation.Certs.c10_2_56_1_3_p2": "Eq (DisjointGolombRulersRefutation.Core.allRange 6 7 (DisjointGolombRulersRefutation.Core.check10ForLg1g9g2 2 56 1 3))   Bool.true",
+      "DisjointGolombRulersRefutation.Certs.c10_2_56_1_3_p3": "Eq (DisjointGolombRulersRefutation.Core.allRange 8 11 (DisjointGolombRulersRefutation.Core.check10ForLg1g9g2 2 56 1 3))   Bool.true",
+      "DisjointGolombRulersRefutation.Certs.c10_2_56_1_3_p4": "Eq (DisjointGolombRulersRefutation.Core.allRange 12 23 (DisjointGolombRulersRefutation.Core.check10ForLg1g9g2 2 56 1 3))   Bool.true",
+      "DisjointGolombRulersRefutation.Certs.c10_2_56_1_4_p0": "Eq (DisjointGolombRulersRefutation.Core.allRange 1 4 (DisjointGolombRulersRefutation.Core.check10ForLg1g9g2 2 56 1 4))   Bool.true",
+      "DisjointGolombRulersRefutation.Certs.c10_2_56_1_4_p1": "Eq (DisjointGolombRulersRefutation.Core.allRange 5 7 (DisjointGolombRulersRefutation.Core.check10ForLg1g9g2 2 56 1 4))   Bool.true",
+      "DisjointGolombRulersRefutation.Certs.c10_2_56_1_4_p2": "Eq (DisjointGolombRulersRefutation.Core.allRange 8 20 (DisjointGolombRulersRefutation.Core.check10ForLg1g9g2 2 56 1 4))   Bool.true",
+      "DisjointGolombRulersRefutation.Certs.c10_2_56_1_5_p0": "Eq (DisjointGolombRulersRefutation.Core.allRange 1 2 (DisjointGolombRulersRefutation.Core.check10ForLg1g9g2 2 56 1 5))   Bool.true",
+      "DisjointGolombRulersRefutation.Certs.c10_2_56_1_5_p1": "Eq (DisjointGolombRulersRefutation.Core.allRange 3 10 (DisjointGolombRulersRefutation.Core.check10ForLg1g9g2 2 56 1 5))   Bool.true",
+      "DisjointGolombRulersRefutation.Certs.c10_2_56_1_5_p2": "Eq (DisjointGolombRulersRefutation.Core.allRange 11 17 (DisjointGolombRulersRefutation.Core.check10ForLg1g9g2 2 56 1 5))   Bool.true",
+      "DisjointGolombRulersRefutation.Certs.c10_2_56_1_6": "Eq (DisjointGolombRulersRefutation.Core.allRange 1 14 (DisjointGolombRulersRefutation.Core.check10ForLg1g9g2 2 56 1 6))   Bool.true",
+      "DisjointGolombRulersRefutation.Certs.c10_2_56_1_7": "Eq (DisjointGolombRulersRefutation.Core.allRange 1 11 (DisjointGolombRulersRefutation.Core.check10ForLg1g9g2 2 56 1 7))   Bool.true",
+      "DisjointGolombRulersRefutation.Certs.c10_2_56_1_8": "Eq (DisjointGolombRulersRefutation.Core.allRange 1 8 (DisjointGolombRulersRefutation.Core.check10ForLg1g9g2 2 56 1 8))   Bool.true",
+      "DisjointGolombRulersRefutation.Certs.c10_2_56_1_9": "Eq (DisjointGolombRulersRefutation.Core.allRange 1 5 (DisjointGolombRulersRefutation.Core.check10ForLg1g9g2 2 56 1 9))   Bool.true",
+      "DisjointGolombRulersRefutation.Certs.c10_2_56_2_1": "Eq (DisjointGolombRulersRefutation.Core.allRange 1 26 (DisjointGolombRulersRefutation.Core.check10ForLg1g9g2 2 56 2 1))   Bool.true",
+      "DisjointGolombRulersRefutation.Certs.c10_2_56_2_2": "Eq (DisjointGolombRulersRefutation.Core.allRange 1 23 (DisjointGolombRulersRefutation.Core.check10ForLg1g9g2 2 56 2 2))   Bool.true",
+      "DisjointGolombRulersRefutation.Certs.c10_2_56_2_3": "Eq (DisjointGolombRulersRefutation.Core.allRange 1 20 (DisjointGolombRulersRefutation.Core.check10ForLg1g9g2 2 56 2 3))   Bool.true",
+      "DisjointGolombRulersRefutation.Certs.c10_2_56_2_4": "Eq (DisjointGolombRulersRefutation.Core.allRange 1 17 (DisjointGolombRulersRefutation.Core.check10ForLg1g9g2 2 56 2 4))   Bool.true",
+      "DisjointGolombRulersRefutation.Certs.c10_2_56_2_5": "Eq (DisjointGolombRulersRefutation.Core.allRange 1 14 (DisjointGolombRulersRefutation.Core.check10ForLg1g9g2 2 56 2 5))   Bool.true",
+      "DisjointGolombRulersRefutation.Certs.c10_2_56_2_6": "Eq (DisjointGolombRulersRefutation.Core.allRange 1 11 (DisjointGolombRulersRefutation.Core.check10ForLg1g9g2 2 56 2 6))   Bool.true",
+      "DisjointGolombRulersRefutation.Certs.c10_2_56_2_7": "Eq (DisjointGolombRulersRefutation.Core.allRange 1 8 (DisjointGolombRulersRefutation.Core.check10ForLg1g9g2 2 56 2 7))   Bool.true",
+      "DisjointGolombRulersRefutation.Certs.c10_2_56_2_8": "Eq (DisjointGolombRulersRefutation.Core.allRange 1 5 (DisjointGolombRulersRefutation.Core.check10ForLg1g9g2 2 56 2 8))   Bool.true",
+      "DisjointGolombRulersRefutation.Certs.c10_2_56_2_9": "Eq (DisjointGolombRulersRefutation.Core.allRange 1 2 (DisjointGolombRulersRefutation.Core.check10ForLg1g9g2 2 56 2 9))   Bool.true",
+      "DisjointGolombRulersRefutation.Certs.c10_2_56_3_1": "Eq (DisjointGolombRulersRefutation.Core.allRange 1 23 (DisjointGolombRulersRefutation.Core.check10ForLg1g9g2 2 56 3 1))   Bool.true",
+      "DisjointGolombRulersRefutation.Certs.c10_2_56_3_2_p0": "Eq (DisjointGolombRulersRefutation.Core.allRange 1 3 (DisjointGolombRulersRefutation.Core.check10ForLg1g9g2 2 56 3 2))   Bool.true",
+      "DisjointGolombRulersRefutation.Certs.c10_2_56_3_2_p1": "Eq (DisjointGolombRulersRefutation.Core.allRange 4 7 (DisjointGolombRulersRefutation.Core.check10ForLg1g9g2 2 56 3 2))   Bool.true",
+      "DisjointGolombRulersRefutation.Certs.c10_2_56_3_2_p2": "Eq (DisjointGolombRulersRefutation.Core.allRange 8 20 (DisjointGolombRulersRefutation.Core.check10ForLg1g9g2 2 56 3 2))   Bool.true",
+      "DisjointGolombRulersRefutation.Certs.c10_2_56_3_3": "Eq (DisjointGolombRulersRefutation.Core.allRange 1 17 (DisjointGolombRulersRefutation.Core.check10ForLg1g9g2 2 56 3 3))   Bool.true",
+      "DisjointGolombRulersRefutation.Certs.c10_2_56_3_4": "Eq (DisjointGolombRulersRefutation.Core.allRange 1 14 (DisjointGolombRulersRefutation.Core.check10ForLg1g9g2 2 56 3 4))   Bool.true",
+      "DisjointGolombRulersRefutation.Certs.c10_2_56_3_5": "Eq (DisjointGolombRulersRefutation.Core.allRange 1 11 (DisjointGolombRulersRefutation.Core.check10ForLg1g9g2 2 56 3 5))   Bool.true",
+      "DisjointGolombRulersRefutation.Certs.c10_2_56_3_6": "Eq (DisjointGolombRulersRefutation.Core.allRange 1 8 (DisjointGolombRulersRefutation.Core.check10ForLg1g9g2 2 56 3 6))   Bool.true",
+      "DisjointGolombRulersRefutation.Certs.c10_2_56_3_7": "Eq (DisjointGolombRulersRefutation.Core.allRange 1 5 (DisjointGolombRulersRefutation.Core.check10ForLg1g9g2 2 56 3 7))   Bool.true",
+      "DisjointGolombRulersRefutation.Certs.c10_2_56_3_8": "Eq (DisjointGolombRulersRefutation.Core.allRange 1 2 (DisjointGolombRulersRefutation.Core.check10ForLg1g9g2 2 56 3 8))   Bool.true",
+      "DisjointGolombRulersRefutation.Certs.c10_2_56_4_1": "Eq (DisjointGolombRulersRefutation.Core.allRange 1 20 (DisjointGolombRulersRefutation.Core.check10ForLg1g9g2 2 56 4 1))   Bool.true",
+      "DisjointGolombRulersRefutation.Certs.c10_2_56_4_2_p0": "Eq (DisjointGolombRulersRefutation.Core.allRange 1 5 (DisjointGolombRulersRefutation.Core.check10ForLg1g9g2 2 56 4 2))   Bool.true",
+      "DisjointGolombRulersRefutation.Certs.c10_2_56_4_2_p1": "Eq (DisjointGolombRulersRefutation.Core.allRange 6 17 (DisjointGolombRulersRefutation.Core.check10ForLg1g9g2 2 56 4 2))   Bool.true",
+      "DisjointGolombRulersRefutation.Certs.c10_2_56_4_3": "Eq (DisjointGolombRulersRefutation.Core.allRange 1 14 (DisjointGolombRulersRefutation.Core.check10ForLg1g9g2 2 56 4 3))   Bool.true",
+      "DisjointGolombRulersRefutation.Certs.c10_2_56_4_4": "Eq (DisjointGolombRulersRefutation.Core.allRange 1 11 (DisjointGolombRulersRefutation.Core.check10ForLg1g9g2 2 56 4 4))   Bool.true",
+      "DisjointGolombRulersRefutation.Certs.c10_2_56_4_5": "Eq (DisjointGolombRulersRefutation.Core.allRange 1 8 (DisjointGolombRulersRefutation.Core.check10ForLg1g9g2 2 56 4 5))   Bool.true",
+      "DisjointGolombRulersRefutation.Certs.c10_2_56_4_6": "Eq (DisjointGolombRulersRefutation.Core.allRange 1 5 (DisjointGolombRulersRefutation.Core.check10ForLg1g9g2 2 56 4 6))   Bool.true",
+      "DisjointGolombRulersRefutation.Certs.c10_2_56_4_7": "Eq (DisjointGolombRulersRefutation.Core.allRange 1 2 (DisjointGolombRulersRefutation.Core.check10ForLg1g9g2 2 56 4 7))   Bool.true",
+      "DisjointGolombRulersRefutation.Certs.c10_2_56_5_1": "Eq (DisjointGolombRulersRefutation.Core.allRange 1 17 (DisjointGolombRulersRefutation.Core.check10ForLg1g9g2 2 56 5 1))   Bool.true",
+      "DisjointGolombRulersRefutation.Certs.c10_2_56_5_2": "Eq (DisjointGolombRulersRefutation.Core.allRange 1 14 (DisjointGolombRulersRefutation.Core.check10ForLg1g9g2 2 56 5 2))   Bool.true",
+      "DisjointGolombRulersRefutation.Certs.c10_2_56_5_3": "Eq (DisjointGolombRulersRefutation.Core.allRange 1 11 (DisjointGolombRulersRefutation.Core.check10ForLg1g9g2 2 56 5 3))   Bool.true",
+      "DisjointGolombRulersRefutation.Certs.c10_2_56_5_4": "Eq (DisjointGolombRulersRefutation.Core.allRange 1 8 (DisjointGolombRulersRefutation.Core.check10ForLg1g9g2 2 56 5 4))   Bool.true",
+      "DisjointGolombRulersRefutation.Certs.c10_2_56_5_5": "Eq (DisjointGolombRulersRefutation.Core.allRange 1 5 (DisjointGolombRulersRefutation.Core.check10ForLg1g9g2 2 56 5 5))   Bool.true",
+      "DisjointGolombRulersRefutation.Certs.c10_2_56_5_6": "Eq (DisjointGolombRulersRefutation.Core.allRange 1 2 (DisjointGolombRulersRefutation.Core.check10ForLg1g9g2 2 56 5 6))   Bool.true",
+      "DisjointGolombRulersRefutation.Certs.c10_2_56_6_1": "Eq (DisjointGolombRulersRefutation.Core.allRange 1 14 (DisjointGolombRulersRefutation.Core.check10ForLg1g9g2 2 56 6 1))   Bool.true",
+      "DisjointGolombRulersRefutation.Certs.c10_2_56_6_2": "Eq (DisjointGolombRulersRefutation.Core.allRange 1 11 (DisjointGolombRulersRefutation.Core.check10ForLg1g9g2 2 56 6 2))   Bool.true",
+      "DisjointGolombRulersRefutation.Certs.c10_2_56_6_3": "Eq (DisjointGolombRulersRefutation.Core.allRange 1 8 (DisjointGolombRulersRefutation.Core.check10ForLg1g9g2 2 56 6 3))   Bool.true",
+      "DisjointGolombRulersRefutation.Certs.c10_2_56_6_4": "Eq (DisjointGolombRulersRefutation.Core.allRange 1 5 (DisjointGolombRulersRefutation.Core.check10ForLg1g9g2 2 56 6 4))   Bool.true",
+      "DisjointGolombRulersRefutation.Certs.c10_2_56_6_5": "Eq (DisjointGolombRulersRefutation.Core.allRange 1 2 (DisjointGolombRulersRefutation.Core.check10ForLg1g9g2 2 56 6 5))   Bool.true",
+      "DisjointGolombRulersRefutation.Certs.c10_2_56_7_1": "Eq (DisjointGolombRulersRefutation.Core.allRange 1 11 (DisjointGolombRulersRefutation.Core.check10ForLg1g9g2 2 56 7 1))   Bool.true",
+      "DisjointGolombRulersRefutation.Certs.c10_2_56_7_2": "Eq (DisjointGolombRulersRefutation.Core.allRange 1 8 (DisjointGolombRulersRefutation.Core.check10ForLg1g9g2 2 56 7 2))   Bool.true",
+      "DisjointGolombRulersRefutation.Certs.c10_2_56_7_3": "Eq (DisjointGolombRulersRefutation.Core.allRange 1 5 (DisjointGolombRulersRefutation.Core.check10ForLg1g9g2 2 56 7 3))   Bool.true",
+      "DisjointGolombRulersRefutation.Certs.c10_2_56_7_4": "Eq (DisjointGolombRulersRefutation.Core.allRange 1 2 (DisjointGolombRulersRefutation.Core.check10ForLg1g9g2 2 56 7 4))   Bool.true",
+      "DisjointGolombRulersRefutation.Certs.c10_2_56_8_1": "Eq (DisjointGolombRulersRefutation.Core.allRange 1 8 (DisjointGolombRulersRefutation.Core.check10ForLg1g9g2 2 56 8 1))   Bool.true",
+      "DisjointGolombRulersRefutation.Certs.c10_2_56_8_2": "Eq (DisjointGolombRulersRefutation.Core.allRange 1 5 (DisjointGolombRulersRefutation.Core.check10ForLg1g9g2 2 56 8 2))   Bool.true",
+      "DisjointGolombRulersRefutation.Certs.c10_2_56_8_3": "Eq (DisjointGolombRulersRefutation.Core.allRange 1 2 (DisjointGolombRulersRefutation.Core.check10ForLg1g9g2 2 56 8 3))   Bool.true",
+      "DisjointGolombRulersRefutation.Certs.c10_2_56_9_1": "Eq (DisjointGolombRulersRefutation.Core.allRange 1 5 (DisjointGolombRulersRefutation.Core.check10ForLg1g9g2 2 56 9 1))   Bool.true",
+      "DisjointGolombRulersRefutation.Certs.c10_2_56_9_2": "Eq (DisjointGolombRulersRefutation.Core.allRange 1 2 (DisjointGolombRulersRefutation.Core.check10ForLg1g9g2 2 56 9 2))   Bool.true",
+      "DisjointGolombRulersRefutation.Certs.c10_2_57_1_10": "Eq (DisjointGolombRulersRefutation.Core.allRange 1 8 (DisjointGolombRulersRefutation.Core.check10ForLg1g9g2 2 57 1 10))   Bool.true",
+      "DisjointGolombRulersRefutation.Certs.c10_2_57_1_11": "Eq (DisjointGolombRulersRefutation.Core.allRange 1 5 (DisjointGolombRulersRefutation.Core.check10ForLg1g9g2 2 57 1 11))   Bool.true",
+      "DisjointGolombRulersRefutation.Certs.c10_2_57_1_12": "Eq (DisjointGolombRulersRefutation.Core.allRange 1 2 (DisjointGolombRulersRefutation.Core.check10ForLg1g9g2 2 57 1 12))   Bool.true",
+      "DisjointGolombRulersRefutation.Certs.c10_2_57_1_2": "Eq (DisjointGolombRulersRefutation.Core.allRange 1 32 (DisjointGolombRulersRefutation.Core.check10ForLg1g9g2 2 57 1 2))   Bool.true",
+      "DisjointGolombRulersRefutation.Certs.c10_2_57_1_3_p0": "Eq (DisjointGolombRulersRefutation.Core.allRange 1 4 (DisjointGolombRulersRefutation.Core.check10ForLg1g9g2 2 57 1 3))   Bool.true",
+      "DisjointGolombRulersRefutation.Certs.c10_2_57_1_3_p1": "Eq (DisjointGolombRulersRefutation.Core.allRange 5 5 (DisjointGolombRulersRefutation.Core.check10ForLg1g9g2 2 57 1 3))   Bool.true",
+      "DisjointGolombRulersRefutation.Certs.c10_2_57_1_3_p2": "Eq (DisjointGolombRulersRefutation.Core.allRange 6 6 (DisjointGolombRulersRefutation.Core.check10ForLg1g9g2 2 57 1 3))   Bool.true",
+      "DisjointGolombRulersRefutation.Certs.c10_2_57_1_3_p3": "Eq (DisjointGolombRulersRefutation.Core.allRange 7 7 (DisjointGolombRulersRefutation.Core.check10ForLg1g9g2 2 57 1 3))   Bool.true",
+      "DisjointGolombRulersRefutation.Certs.c10_2_57_1_3_p4": "Eq (DisjointGolombRulersRefutation.Core.allRange 8 8 (DisjointGolombRulersRefutation.Core.check10ForLg1g9g2 2 57 1 3))   Bool.true",
+      "DisjointGolombRulersRefutation.Certs.c10_2_57_1_3_p5": "Eq (DisjointGolombRulersRefutation.Core.allRange 9 9 (DisjointGolombRulersRefutation.Core.check10ForLg1g9g2 2 57 1 3))   Bool.true",
+      "DisjointGolombRulersRefutation.Certs.c10_2_57_1_3_p6": "Eq (DisjointGolombRulersRefutation.Core.allRange 10 11 (DisjointGolombRulersRefutation.Core.check10ForLg1g9g2 2 57 1 3))   Bool.true",
+      "DisjointGolombRulersRefutation.Certs.c10_2_57_1_3_p7": "Eq (DisjointGolombRulersRefutation.Core.allRange 12 14 (DisjointGolombRulersRefutation.Core.check10ForLg1g9g2 2 57 1 3))   Bool.true",
+      "DisjointGolombRulersRefutation.Certs.c10_2_57_1_3_p8": "Eq (DisjointGolombRulersRefutation.Core.allRange 15 29 (DisjointGolombRulersRefutation.Core.check10ForLg1g9g2 2 57 1 3))   Bool.true",
+      "DisjointGolombRulersRefutation.Certs.c10_2_57_1_4_p0": "Eq (DisjointGolombRulersRefutation.Core.allRange 1 2 (DisjointGolombRulersRefutation.Core.check10ForLg1g9g2 2 57 1 4))   Bool.true",
+      "DisjointGolombRulersRefutation.Certs.c10_2_57_1_4_p1": "Eq (DisjointGolombRulersRefutation.Core.allRange 3 5 (DisjointGolombRulersRefutation.Core.check10ForLg1g9g2 2 57 1 4))   Bool.true",
+      "DisjointGolombRulersRefutation.Certs.c10_2_57_1_4_p2": "Eq (DisjointGolombRulersRefutation.Core.allRange 6 6 (DisjointGolombRulersRefutation.Core.check10ForLg1g9g2 2 57 1 4))   Bool.true",
+      "DisjointGolombRulersRefutation.Certs.c10_2_57_1_4_p3": "Eq (DisjointGolombRulersRefutation.Core.allRange 7 7 (DisjointGolombRulersRefutation.Core.check10ForLg1g9g2 2 57 1 4))   Bool.true",
+      "DisjointGolombRulersRefutation.Certs.c10_2_57_1_4_p4": "Eq (DisjointGolombRulersRefutation.Core.allRange 8 9 (DisjointGolombRulersRefutation.Core.check10ForLg1g9g2 2 57 1 4))   Bool.true",
+      "DisjointGolombRulersRefutation.Certs.c10_2_57_1_4_p5": "Eq (DisjointGolombRulersRefutation.Core.allRange 10 12 (DisjointGolombRulersRefutation.Core.check10ForLg1g9g2 2 57 1 4))   Bool.true",
+      "DisjointGolombRulersRefutation.Certs.c10_2_57_1_4_p6": "Eq (DisjointGolombRulersRefutation.Core.allRange 13 26 (DisjointGolombRulersRefutation.Core.check10ForLg1g9g2 2 57 1 4))   Bool.true",
+      "DisjointGolombRulersRefutation.Certs.c10_2_57_1_5_p0": "Eq (DisjointGolombRulersRefutation.Core.allRange 1 2 (DisjointGolombRulersRefutation.Core.check10ForLg1g9g2 2 57 1 5))   Bool.true",
+      "DisjointGolombRulersRefutation.Certs.c10_2_57_1_5_p1": "Eq (DisjointGolombRulersRefutation.Core.allRange 3 5 (DisjointGolombRulersRefutation.Core.check10ForLg1g9g2 2 57 1 5))   Bool.true",
+      "DisjointGolombRulersRefutation.Certs.c10_2_57_1_5_p2": "Eq (DisjointGolombRulersRefutation.Core.allRange 6 8 (DisjointGolombRulersRefutation.Core.check10ForLg1g9g2 2 57 1 5))   Bool.true",
+      "DisjointGolombRulersRefutation.Certs.c10_2_57_1_5_p3": "Eq (DisjointGolombRulersRefutation.Core.allRange 9 23 (DisjointGolombRulersRefutation.Core.check10ForLg1g9g2 2 57 1 5))   Bool.true",
+      "DisjointGolombRulersRefutation.Certs.c10_2_57_1_6_p0": "Eq (DisjointGolombRulersRefutation.Core.allRange 1 2 (DisjointGolombRulersRefutation.Core.check10ForLg1g9g2 2 57 1 6))   Bool.true",
+      "DisjointGolombRulersRefutation.Certs.c10_2_57_1_6_p1": "Eq (DisjointGolombRulersRefutation.Core.allRange 3 3 (DisjointGolombRulersRefutation.Core.check10ForLg1g9g2 2 57 1 6))   Bool.true",
+      "DisjointGolombRulersRefutation.Certs.c10_2_57_1_6_p2": "Eq (DisjointGolombRulersRefutation.Core.allRange 4 10 (DisjointGolombRulersRefutation.Core.check10ForLg1g9g2 2 57 1 6))   Bool.true",
+      "DisjointGolombRulersRefutation.Certs.c10_2_57_1_6_p3": "Eq (DisjointGolombRulersRefutation.Core.allRange 11 20 (DisjointGolombRulersRefutation.Core.check10ForLg1g9g2 2 57 1 6))   Bool.true",
+      "DisjointGolombRulersRefutation.Certs.c10_2_57_1_7_p0": "Eq (DisjointGolombRulersRefutation.Core.allRange 1 3 (DisjointGolombRulersRefutation.Core.check10ForLg1g9g2 2 57 1 7))   Bool.true",
+      "DisjointGolombRulersRefutation.Certs.c10_2_57_1_7_p1": "Eq (DisjointGolombRulersRefutation.Core.allRange 4 17 (DisjointGolombRulersRefutation.Core.check10ForLg1g9g2 2 57 1 7))   Bool.true",
+      "DisjointGolombRulersRefutation.Certs.c10_2_57_1_8": "Eq (DisjointGolombRulersRefutation.Core.allRange 1 14 (DisjointGolombRulersRefutation.Core.check10ForLg1g9g2 2 57 1 8))   Bool.true",
+      "DisjointGolombRulersRefutation.Certs.c10_2_57_1_9": "Eq (DisjointGolombRulersRefutation.Core.allRange 1 11 (DisjointGolombRulersRefutation.Core.check10ForLg1g9g2 2 57 1 9))   Bool.true",
+      "DisjointGolombRulersRefutation.Certs.c10_2_57_2_10": "Eq (DisjointGolombRulersRefutation.Core.allRange 1 5 (DisjointGolombRulersRefutation.Core.check10ForLg1g9g2 2 57 2 10))   Bool.true",
+      "DisjointGolombRulersRefutation.Certs.c10_2_57_2_11": "Eq (DisjointGolombRulersRefutation.Core.allRange 1 2 (DisjointGolombRulersRefutation.Core.check10ForLg1g9g2 2 57 2 11))   Bool.true",
+      "DisjointGolombRulersRefutation.Certs.c10_2_57_2_3": "Eq (DisjointGolombRulersRefutation.Core.allRange 1 26 (DisjointGolombRulersRefutation.Core.check10ForLg1g9g2 2 57 2 3))   Bool.true",
+      "DisjointGolombRulersRefutation.Certs.c10_2_57_2_4": "Eq (DisjointGolombRulersRefutation.Core.allRange 1 23 (DisjointGolombRulersRefutation.Core.check10ForLg1g9g2 2 57 2 4))   Bool.true",
+      "DisjointGolombRulersRefutation.Certs.c10_2_57_2_5": "Eq (DisjointGolombRulersRefutation.Core.allRange 1 20 (DisjointGolombRulersRefutation.Core.check10ForLg1g9g2 2 57 2 5))   Bool.true",
+      "DisjointGolombRulersRefutation.Certs.c10_2_57_2_6": "Eq (DisjointGolombRulersRefutation.Core.allRange 1 17 (DisjointGolombRulersRefutation.Core.check10ForLg1g9g2 2 57 2 6))   Bool.true",
+      "DisjointGolombRulersRefutation.Certs.c10_2_57_2_7": "Eq (DisjointGolombRulersRefutation.Core.allRange 1 14 (DisjointGolombRulersRefutation.Core.check10ForLg1g9g2 2 57 2 7))   Bool.true",
+      "DisjointGolombRulersRefutation.Certs.c10_2_57_2_8": "Eq (DisjointGolombRulersRefutation.Core.allRange 1 11 (DisjointGolombRulersRefutation.Core.check10ForLg1g9g2 2 57 2 8))   Bool.true",
+      "DisjointGolombRulersRefutation.Certs.c10_2_57_2_9": "Eq (DisjointGolombRulersRefutation.Core.allRange 1 8 (DisjointGolombRulersRefutation.Core.check10ForLg1g9g2 2 57 2 9))   Bool.true",
+      "DisjointGolombRulersRefutation.Certs.c10_2_57_3_10": "Eq (DisjointGolombRulersRefutation.Core.allRange 1 2 (DisjointGolombRulersRefutation.Core.check10ForLg1g9g2 2 57 3 10))   Bool.true",
+      "DisjointGolombRulersRefutation.Certs.c10_2_57_3_4_p0": "Eq (DisjointGolombRulersRefutation.Core.allRange 1 5 (DisjointGolombRulersRefutation.Core.check10ForLg1g9g2 2 57 3 4))   Bool.true",
+      "DisjointGolombRulersRefutation.Certs.c10_2_57_3_4_p1": "Eq (DisjointGolombRulersRefutation.Core.allRange 6 9 (DisjointGolombRulersRefutation.Core.check10ForLg1g9g2 2 57 3 4))   Bool.true",
+      "DisjointGolombRulersRefutation.Certs.c10_2_57_3_4_p2": "Eq (DisjointGolombRulersRefutation.Core.allRange 10 20 (DisjointGolombRulersRefutation.Core.check10ForLg1g9g2 2 57 3 4))   Bool.true",
+      "DisjointGolombRulersRefutation.Certs.c10_2_57_3_5_p0": "Eq (DisjointGolombRulersRefutation.Core.allRange 1 5 (DisjointGolombRulersRefutation.Core.check10ForLg1g9g2 2 57 3 5))   Bool.true",
+      "DisjointGolombRulersRefutation.Certs.c10_2_57_3_5_p1": "Eq (DisjointGolombRulersRefutation.Core.allRange 6 17 (DisjointGolombRulersRefutation.Core.check10ForLg1g9g2 2 57 3 5))   Bool.true",
+      "DisjointGolombRulersRefutation.Certs.c10_2_57_3_6_p0": "Eq (DisjointGolombRulersRefutation.Core.allRange 1 8 (DisjointGolombRulersRefutation.Core.check10ForLg1g9g2 2 57 3 6))   Bool.true",
+      "DisjointGolombRulersRefutation.Certs.c10_2_57_3_6_p1": "Eq (DisjointGolombRulersRefutation.Core.allRange 9 14 (DisjointGolombRulersRefutation.Core.check10ForLg1g9g2 2 57 3 6))   Bool.true",
+      "DisjointGolombRulersRefutation.Certs.c10_2_57_3_7": "Eq (DisjointGolombRulersRefutation.Core.allRange 1 11 (DisjointGolombRulersRefutation.Core.check10ForLg1g9g2 2 57 3 7))   Bool.true",
+      "DisjointGolombRulersRefutation.Certs.c10_2_57_3_8": "Eq (DisjointGolombRulersRefutation.Core.allRange 1 8 (DisjointGolombRulersRefutation.Core.check10ForLg1g9g2 2 57 3 8))   Bool.true",
+      "DisjointGolombRulersRefutation.Certs.c10_2_57_3_9": "Eq (DisjointGolombRulersRefutation.Core.allRange 1 5 (DisjointGolombRulersRefutation.Core.check10ForLg1g9g2 2 57 3 9))   Bool.true",
+      "DisjointGolombRulersRefutation.Certs.c10_2_57_4_5": "Eq (DisjointGolombRulersRefutation.Core.allRange 1 14 (DisjointGolombRulersRefutation.Core.check10ForLg1g9g2 2 57 4 5))   Bool.true",
+      "DisjointGolombRulersRefutation.Certs.c10_2_57_4_6": "Eq (DisjointGolombRulersRefutation.Core.allRange 1 11 (DisjointGolombRulersRefutation.Core.check10ForLg1g9g2 2 57 4 6))   Bool.true",
+      "DisjointGolombRulersRefutation.Certs.c10_2_57_4_7": "Eq (DisjointGolombRulersRefutation.Core.allRange 1 8 (DisjointGolombRulersRefutation.Core.check10ForLg1g9g2 2 57 4 7))   Bool.true",
+      "DisjointGolombRulersRefutation.Certs.c10_2_57_4_8": "Eq (DisjointGolombRulersRefutation.Core.allRange 1 5 (DisjointGolombRulersRefutation.Core.check10ForLg1g9g2 2 57 4 8))   Bool.true",
+      "DisjointGolombRulersRefutation.Certs.c10_2_57_4_9": "Eq (DisjointGolombRulersRefutation.Core.allRange 1 2 (DisjointGolombRulersRefutation.Core.check10ForLg1g9g2 2 57 4 9))   Bool.true",
+      "DisjointGolombRulersRefutation.Certs.c10_2_57_5_6": "Eq (DisjointGolombRulersRefutation.Core.allRange 1 8 (DisjointGolombRulersRefutation.Core.check10ForLg1g9g2 2 57 5 6))   Bool.true",
+      "DisjointGolombRulersRefutation.Certs.c10_2_57_5_7": "Eq (DisjointGolombRulersRefutation.Core.allRange 1 5 (DisjointGolombRulersRefutation.Core.check10ForLg1g9g2 2 57 5 7))   Bool.true",
+      "DisjointGolombRulersRefutation.Certs.c10_2_57_5_8": "Eq (DisjointGolombRulersRefutation.Core.allRange 1 2 (DisjointGolombRulersRefutation.Core.check10ForLg1g9g2 2 57 5 8))   Bool.true",
+      "DisjointGolombRulersRefutation.Certs.c10_2_57_6_7": "Eq (DisjointGolombRulersRefutation.Core.allRange 1 2 (DisjointGolombRulersRefutation.Core.check10ForLg1g9g2 2 57 6 7))   Bool.true",
+      "DisjointGolombRulersRefutation.Certs.cert10_55_all": "∀ {L g1 g9 g2 : Nat},   instLENat.le 55 L →     instLENat.le L 55 →       instLENat.le 1 g1 →         instLENat.le 1 g9 →           instLTNat.lt g1 g9 →             instLENat.le (instHAdd.hAdd g1 g9) (instHSub.hSub (instHMul.hMul 3 L) 153) →               instLTNat.lt (instHAdd.hAdd g1 g9) L →                 instLENat.le (instHAdd.hAdd (instHMul.hMul 3 (instHAdd.hAdd g1 g9)) 2)                     (instHSub.hSub (instHMul.hMul 6 L) 300) →                   instLENat.le 1 g2 →                     instLENat.le (instHAdd.hAdd g2 1)                         (instHSub.hSub (instHSub.hSub (instHMul.hMul 6 L) 300)                           (instHMul.hMul 3 (instHAdd.hAdd g1 g9))) →                       instLENat.le (instHAdd.hAdd g2 1)                           (instHSub.hSub (instHMul.hMul 3 (instHSub.hSub (instHSub.hSub L g9) g1)) 91) →                         Eq (DisjointGolombRulersRefutation.Core.check10ForLg1g9g2 1 L g1 g9 g2) Bool.true",
+      "DisjointGolombRulersRefutation.Certs.cert10_56_all": "∀ {L g1 g9 g2 : Nat},   instLENat.le 56 L →     instLENat.le L 56 →       instLENat.le 1 g1 →         instLENat.le 1 g9 →           instLENat.le (instHAdd.hAdd g1 g9) (instHSub.hSub (instHMul.hMul 3 L) 153) →             instLTNat.lt (instHAdd.hAdd g1 g9) L →               instLENat.le (instHAdd.hAdd (instHMul.hMul 3 (instHAdd.hAdd g1 g9)) 2)                   (instHSub.hSub (instHMul.hMul 6 L) 300) →                 instLENat.le 1 g2 →                   instLENat.le (instHAdd.hAdd g2 1)                       (instHSub.hSub (instHSub.hSub (instHMul.hMul 6 L) 300) (instHMul.hMul 3 (instHAdd.hAdd g1 g9))) →                     instLENat.le (instHAdd.hAdd g2 1)                         (instHSub.hSub (instHMul.hMul 3 (instHSub.hSub (instHSub.hSub L g9) g1)) 91) →                       Eq (DisjointGolombRulersRefutation.Core.check10ForLg1g9g2 2 L g1 g9 g2) Bool.true",
+      "DisjointGolombRulersRefutation.Certs.cert10_57_all": "∀ {L g1 g9 g2 : Nat},   instLENat.le 57 L →     instLENat.le L 57 →       instLENat.le 1 g1 →         instLENat.le 1 g9 →           instLTNat.lt g1 g9 →             instLENat.le (instHAdd.hAdd g1 g9) (instHSub.hSub (instHMul.hMul 3 L) 153) →               instLTNat.lt (instHAdd.hAdd g1 g9) L →                 instLENat.le (instHAdd.hAdd (instHMul.hMul 3 (instHAdd.hAdd g1 g9)) 2)                     (instHSub.hSub (instHMul.hMul 6 L) 300) →                   instLENat.le 1 g2 →                     instLENat.le (instHAdd.hAdd g2 1)                         (instHSub.hSub (instHSub.hSub (instHMul.hMul 6 L) 300)                           (instHMul.hMul 3 (instHAdd.hAdd g1 g9))) →                       instLENat.le (instHAdd.hAdd g2 1)                           (instHSub.hSub (instHMul.hMul 3 (instHSub.hSub (instHSub.hSub L g9) g1)) 91) →                         Eq (DisjointGolombRulersRefutation.Core.check10ForLg1g9g2 2 L g1 g9 g2) Bool.true",
+      "DisjointGolombRulersRefutation.Certs.cert10_le54_all": "∀ {L g1 g9 g2 : Nat},   instLENat.le 52 L →     instLENat.le L 54 →       instLENat.le 1 g1 →         instLENat.le 1 g9 →           instLTNat.lt g1 g9 →             instLENat.le (instHAdd.hAdd g1 g9) (instHSub.hSub (instHMul.hMul 3 L) 153) →               instLTNat.lt (instHAdd.hAdd g1 g9) L →                 instLENat.le (instHAdd.hAdd (instHMul.hMul 3 (instHAdd.hAdd g1 g9)) 2)                     (instHSub.hSub (instHMul.hMul 6 L) 300) →                   instLENat.le 1 g2 →                     instLENat.le (instHAdd.hAdd g2 1)                         (instHSub.hSub (instHSub.hSub (instHMul.hMul 6 L) 300)                           (instHMul.hMul 3 (instHAdd.hAdd g1 g9))) →                       instLENat.le (instHAdd.hAdd g2 1)                           (instHSub.hSub (instHMul.hMul 3 (instHSub.hSub (instHSub.hSub L g9) g1)) 91) →                         Eq (DisjointGolombRulersRefutation.Core.check10ForLg1g9g2 0 L g1 g9 g2) Bool.true",
+      "DisjointGolombRulersRefutation.Certs.certA_42_1": "Eq (DisjointGolombRulersRefutation.Core.checkAForLg1 42 1) Bool.true",
+      "DisjointGolombRulersRefutation.Certs.certA_42_2": "Eq (DisjointGolombRulersRefutation.Core.checkAForLg1 42 2) Bool.true",
+      "DisjointGolombRulersRefutation.Certs.certA_43_1": "Eq (DisjointGolombRulersRefutation.Core.checkAForLg1 43 1) Bool.true",
+      "DisjointGolombRulersRefutation.Certs.certA_43_2": "Eq (DisjointGolombRulersRefutation.Core.checkAForLg1 43 2) Bool.true",
+      "DisjointGolombRulersRefutation.Certs.certA_43_3": "Eq (DisjointGolombRulersRefutation.Core.checkAForLg1 43 3) Bool.true",
+      "DisjointGolombRulersRefutation.Certs.certA_43_4": "Eq (DisjointGolombRulersRefutation.Core.checkAForLg1 43 4) Bool.true",
+      "DisjointGolombRulersRefutation.Certs.certA_44_1_2a": "Eq (DisjointGolombRulersRefutation.Core.allRange 1 6 (DisjointGolombRulersRefutation.Core.checkAForLg1g8g2 44 1 2))   Bool.true",
+      "DisjointGolombRulersRefutation.Certs.certA_44_1_2b": "Eq (DisjointGolombRulersRefutation.Core.allRange 7 25 (DisjointGolombRulersRefutation.Core.checkAForLg1g8g2 44 1 2))   Bool.true",
+      "DisjointGolombRulersRefutation.Certs.certA_44_1_3": "Eq (DisjointGolombRulersRefutation.Core.checkAForLg1g8 44 1 3) Bool.true",
+      "DisjointGolombRulersRefutation.Certs.certA_44_1_4": "Eq (DisjointGolombRulersRefutation.Core.checkAForLg1g8 44 1 4) Bool.true",
+      "DisjointGolombRulersRefutation.Certs.certA_44_1_rest": "Eq (DisjointGolombRulersRefutation.Core.allRange 5 11 (DisjointGolombRulersRefutation.Core.checkAForLg1g8 44 1))   Bool.true",
+      "DisjointGolombRulersRefutation.Certs.certA_44_2_3": "Eq (DisjointGolombRulersRefutation.Core.checkAForLg1g8 44 2 3) Bool.true",
+      "DisjointGolombRulersRefutation.Certs.certA_44_2_rest": "Eq (DisjointGolombRulersRefutation.Core.allRange 4 10 (DisjointGolombRulersRefutation.Core.checkAForLg1g8 44 2))   Bool.true",
+      "DisjointGolombRulersRefutation.Certs.certA_44_3": "Eq (DisjointGolombRulersRefutation.Core.checkAForLg1 44 3) Bool.true",
+      "DisjointGolombRulersRefutation.Certs.certA_44_4": "Eq (DisjointGolombRulersRefutation.Core.checkAForLg1 44 4) Bool.true",
+      "DisjointGolombRulersRefutation.Certs.certA_44_5": "Eq (DisjointGolombRulersRefutation.Core.checkAForLg1 44 5) Bool.true",
+      "DisjointGolombRulersRefutation.Certs.certA_all": "∀ {L g1 g8 g2 : Nat},   instLENat.le 42 L →     instLENat.le L 44 →       instLENat.le 1 g1 →         instLTNat.lt g1 g8 →           instLENat.le (instHAdd.hAdd g1 g8) (instHSub.hSub (instHMul.hMul 3 L) 120) →             instLENat.le 1 g2 →               instLENat.le (instHAdd.hAdd g2 1)                   (instHSub.hSub (instHSub.hSub (instHMul.hMul 6 L) 231) (instHMul.hMul 3 (instHAdd.hAdd g1 g8))) →                 Eq (DisjointGolombRulersRefutation.Core.checkAForLg1g8g2 L g1 g8 g2) Bool.true",
+      "DisjointGolombRulersRefutation.Certs.certB_10": "Eq (DisjointGolombRulersRefutation.Core.checkBForG1 10) Bool.true",
+      "DisjointGolombRulersRefutation.Certs.certB_11": "Eq (DisjointGolombRulersRefutation.Core.checkBForG1 11) Bool.true",
+      "DisjointGolombRulersRefutation.Certs.certB_12": "Eq (DisjointGolombRulersRefutation.Core.checkBForG1 12) Bool.true",
+      "DisjointGolombRulersRefutation.Certs.certB_13": "Eq (DisjointGolombRulersRefutation.Core.checkBForG1 13) Bool.true",
+      "DisjointGolombRulersRefutation.Certs.certB_14": "Eq (DisjointGolombRulersRefutation.Core.checkBForG1 14) Bool.true",
+      "DisjointGolombRulersRefutation.Certs.certB_4": "Eq (DisjointGolombRulersRefutation.Core.checkBForG1 4) Bool.true",
+      "DisjointGolombRulersRefutation.Certs.certB_5": "Eq (DisjointGolombRulersRefutation.Core.checkBForG1 5) Bool.true",
+      "DisjointGolombRulersRefutation.Certs.certB_6": "Eq (DisjointGolombRulersRefutation.Core.checkBForG1 6) Bool.true",
+      "DisjointGolombRulersRefutation.Certs.certB_7": "Eq (DisjointGolombRulersRefutation.Core.checkBForG1 7) Bool.true",
+      "DisjointGolombRulersRefutation.Certs.certB_8": "Eq (DisjointGolombRulersRefutation.Core.checkBForG1 8) Bool.true",
+      "DisjointGolombRulersRefutation.Certs.certB_9": "Eq (DisjointGolombRulersRefutation.Core.checkBForG1 9) Bool.true",
+      "DisjointGolombRulersRefutation.Certs.certB_all": "∀ {g1 g8 : Nat},   instLENat.le 4 g1 →     instLENat.le 1 g8 →       instLENat.le (instHAdd.hAdd g1 g8) 15 → Eq (DisjointGolombRulersRefutation.Core.checkBForG1g8 g1 g8) Bool.true",
+      "DisjointGolombRulersRefutation.Core.absDiff_comm": "∀ (a b : Nat), Eq (DisjointGolombRulersRefutation.Core.absDiff a b) (DisjointGolombRulersRefutation.Core.absDiff b a)",
+      "DisjointGolombRulersRefutation.Core.absDiff_eq_sub": "∀ {a b : Nat}, instLENat.le a b → Eq (DisjointGolombRulersRefutation.Core.absDiff a b) (instHSub.hSub b a)",
+      "DisjointGolombRulersRefutation.Core.addMark_aux": "∀ {S : Set Nat},   DisjointGolombRulersRefutation.IsSidon S →     ∀ {x : Nat},       Set.instMembership.mem S x →         ∀ (rem : List Nat) (u : Nat) (P : Nat → Prop),           rem.Nodup →             (∀ (m : Nat), List.instMembership.mem rem m → Set.instMembership.mem S m) →               Not (List.instMembership.mem rem x) →                 (∀ (d : Nat), Iff (Eq (DisjointGolombRulersRefutation.Core.hasBit u d) Bool.true) (P d)) →                   (∀ (m : Nat),                       List.instMembership.mem rem m → Not (P (DisjointGolombRulersRefutation.Core.absDiff x m))) →                     Exists fun u' =>                       And (Eq (DisjointGolombRulersRefutation.Core.addMark x rem u) (Option.some u'))                         (∀ (d : Nat),                           Iff (Eq (DisjointGolombRulersRefutation.Core.hasBit u' d) Bool.true)                             (Or (P d)                               (Exists fun m =>                                 And (List.instMembership.mem rem m)                                   (Eq (DisjointGolombRulersRefutation.Core.absDiff x m) d))))",
+      "DisjointGolombRulersRefutation.Core.addMark_sound": "∀ {S : Set Nat},   DisjointGolombRulersRefutation.IsSidon S →     ∀ {ms : List Nat} {x u : Nat},       ms.Nodup →         (∀ (m : Nat), List.instMembership.mem ms m → Set.instMembership.mem S m) →           Set.instMembership.mem S x →             Not (List.instMembership.mem ms x) →               DisjointGolombRulersRefutation.Core.MaskExact ms u →                 Exists fun u' =>                   And (Eq (DisjointGolombRulersRefutation.Core.addMark x ms u) (Option.some u'))                     (DisjointGolombRulersRefutation.Core.MaskExact (List.cons x ms) u')",
+      "DisjointGolombRulersRefutation.Core.allRange_eq_true": "∀ {lo hi : Nat} {f : Nat → Bool},   Eq (DisjointGolombRulersRefutation.Core.allRange lo hi f) Bool.true →     ∀ {x : Nat}, instLENat.le lo x → instLENat.le x hi → Eq (f x) Bool.true",
+      "DisjointGolombRulersRefutation.Core.allRange_go_eq_true": "∀ (n cur : Nat) (f : Nat → Bool),   Eq (DisjointGolombRulersRefutation.Core.allRangeGo n cur f) Bool.true →     ∀ (x : Nat), instLENat.le cur x → instLTNat.lt x (instHAdd.hAdd cur n) → Eq (f x) Bool.true",
+      "DisjointGolombRulersRefutation.Core.hasBit_add_pow2": "∀ {u d : Nat},   Eq (DisjointGolombRulersRefutation.Core.hasBit u d) Bool.false →     ∀ (k : Nat),       Eq (DisjointGolombRulersRefutation.Core.hasBit (instHAdd.hAdd u (instHPow.hPow 2 d)) k)         ((instBEqOfDecidableEq.beq k d).or (DisjointGolombRulersRefutation.Core.hasBit u k))",
+      "DisjointGolombRulersRefutation.Core.hasBit_false_of_fresh": "∀ {S : Set Nat},   DisjointGolombRulersRefutation.IsSidon S →     ∀ {ms : List Nat} {u x y : Nat},       (∀ (m : Nat), List.instMembership.mem ms m → Set.instMembership.mem S m) →         DisjointGolombRulersRefutation.Core.MaskExact ms u →           Set.instMembership.mem S x →             Set.instMembership.mem S y →               Ne x y →                 Not (List.instMembership.mem ms x) →                   Eq (DisjointGolombRulersRefutation.Core.hasBit u (DisjointGolombRulersRefutation.Core.absDiff x y))                     Bool.false",
+      "DisjointGolombRulersRefutation.Core.hasBit_pow2": "∀ (L d : Nat), Eq (DisjointGolombRulersRefutation.Core.hasBit (instHPow.hPow 2 L) d) (instBEqOfDecidableEq.beq d L)",
+      "DisjointGolombRulersRefutation.Core.isSidon_of_listDiffs_nodup": "∀ {l : List Nat},   List.Pairwise (fun x1 x2 => instLTNat.lt x1 x2) l →     (DisjointGolombRulersRefutation.Core.listDiffs l).Nodup →       DisjointGolombRulersRefutation.IsSidon (Finset.instSetLike.coe l.toFinset)",
+      "DisjointGolombRulersRefutation.Core.listDiffs_nodup_inj": "∀ {l : List Nat},   List.Pairwise (fun x1 x2 => instLTNat.lt x1 x2) l →     (DisjointGolombRulersRefutation.Core.listDiffs l).Nodup →       ∀ {a b c d : Nat},         List.instMembership.mem l a →           List.instMembership.mem l b →             List.instMembership.mem l c →               List.instMembership.mem l d →                 instLTNat.lt a b → instLTNat.lt c d → Eq (instHSub.hSub b a) (instHSub.hSub d c) → And (Eq a c) (Eq b d)",
+      "DisjointGolombRulersRefutation.Core.maskExact_pair": "∀ {L : Nat},   instLTNat.lt 0 L →     DisjointGolombRulersRefutation.Core.MaskExact (List.cons 0 (List.cons L List.nil)) (instHPow.hPow 2 L)",
+      "DisjointGolombRulersRefutation.Core.mem_listDiffs_of_lt": "∀ {l : List Nat},   List.Pairwise (fun x1 x2 => instLTNat.lt x1 x2) l →     ∀ {a b : Nat},       List.instMembership.mem l a →         List.instMembership.mem l b →           instLTNat.lt a b →             List.instMembership.mem (DisjointGolombRulersRefutation.Core.listDiffs l) (instHSub.hSub b a)",
+      "DisjointGolombRulersRefutation.Core.sidon10_linear_bounds": "∀ {a : Fin 10 → Nat},   StrictMono a →     DisjointGolombRulersRefutation.IsSidon (Set.range a) →       Eq (a 0) 0 →         And (instLENat.le 31 (instHSub.hSub (a 8) (a 1)))           (And (instLENat.le 15 (instHSub.hSub (a 7) (a 2)))             (And (instLENat.le 6 (instHSub.hSub (a 6) (a 3)))               (And (instLENat.le 3 (instHAdd.hAdd (instHSub.hSub (a 1) (a 0)) (instHSub.hSub (a 9) (a 8))))                 (And                   (instLENat.le                     (instHAdd.hAdd (instHAdd.hAdd 153 (instHSub.hSub (a 1) (a 0))) (instHSub.hSub (a 9) (a 8)))                     (instHMul.hMul 3 (a 9)))                   (And                     (instLENat.le                       (instHAdd.hAdd                         (instHAdd.hAdd 300                           (instHMul.hMul 3 (instHAdd.hAdd (instHSub.hSub (a 1) (a 0)) (instHSub.hSub (a 9) (a 8)))))                         (instHAdd.hAdd (instHSub.hSub (a 2) (a 1)) (instHSub.hSub (a 8) (a 7))))                       (instHMul.hMul 6 (a 9)))                     (And                       (instLENat.le                         (instHAdd.hAdd                           (instHAdd.hAdd                             (instHAdd.hAdd 465                               (instHMul.hMul 6 (instHAdd.hAdd (instHSub.hSub (a 1) (a 0)) (instHSub.hSub (a 9) (a 8)))))                             (instHMul.hMul 3 (instHAdd.hAdd (instHSub.hSub (a 2) (a 1)) (instHSub.hSub (a 8) (a 7)))))                           (instHAdd.hAdd (instHSub.hSub (a 3) (a 2)) (instHSub.hSub (a 7) (a 6))))                         (instHMul.hMul 10 (a 9)))                       (And                         (instLENat.le                           (instHAdd.hAdd                             (instHAdd.hAdd                               (instHAdd.hAdd                                 (instHAdd.hAdd 630                                   (instHMul.hMul 10                                     (instHAdd.hAdd (instHSub.hSub (a 1) (a 0)) (instHSub.hSub (a 9) (a 8)))))                                 (instHMul.hMul 6                                   (instHAdd.hAdd (instHSub.hSub (a 2) (a 1)) (instHSub.hSub (a 8) (a 7)))))                               (instHMul.hMul 3 (instHAdd.hAdd (instHSub.hSub (a 3) (a 2)) (instHSub.hSub (a 7) (a 6)))))                             (instHAdd.hAdd (instHSub.hSub (a 4) (a 3)) (instHSub.hSub (a 6) (a 5))))                           (instHMul.hMul 15 (a 9)))                         (And                           (instLENat.le                             (instHAdd.hAdd 91 (instHAdd.hAdd (instHSub.hSub (a 2) (a 1)) (instHSub.hSub (a 8) (a 7))))                             (instHMul.hMul 3 (instHSub.hSub (a 8) (a 1))))                           (And                             (instLENat.le                               (instHAdd.hAdd                                 (instHAdd.hAdd 171                                   (instHMul.hMul 3                                     (instHAdd.hAdd (instHSub.hSub (a 2) (a 1)) (instHSub.hSub (a 8) (a 7)))))                                 (instHAdd.hAdd (instHSub.hSub (a 3) (a 2)) (instHSub.hSub (a 7) (a 6))))                               (instHMul.hMul 6 (instHSub.hSub (a 8) (a 1))))                             (And                               (instLENat.le                                 (instHAdd.hAdd                                   (instHAdd.hAdd                                     (instHAdd.hAdd 253                                       (instHMul.hMul 6                                         (instHAdd.hAdd (instHSub.hSub (a 2) (a 1)) (instHSub.hSub (a 8) (a 7)))))                                     (instHMul.hMul 3                                       (instHAdd.hAdd (instHSub.hSub (a 3) (a 2)) (instHSub.hSub (a 7) (a 6)))))                                   (instHAdd.hAdd (instHSub.hSub (a 4) (a 3)) (instHSub.hSub (a 6) (a 5))))                                 (instHMul.hMul 10 (instHSub.hSub (a 8) (a 1))))                               (And                                 (instLENat.le                                   (instHAdd.hAdd 45                                     (instHAdd.hAdd (instHSub.hSub (a 3) (a 2)) (instHSub.hSub (a 7) (a 6))))                                   (instHMul.hMul 3 (instHSub.hSub (a 7) (a 2))))                                 (instLENat.le                                   (instHAdd.hAdd                                     (instHAdd.hAdd 78                                       (instHMul.hMul 3                                         (instHAdd.hAdd (instHSub.hSub (a 3) (a 2)) (instHSub.hSub (a 7) (a 6)))))                                     (instHAdd.hAdd (instHSub.hSub (a 4) (a 3)) (instHSub.hSub (a 6) (a 5))))                                   (instHMul.hMul 6 (instHSub.hSub (a 7) (a 2)))))))))))))))",
+      "DisjointGolombRulersRefutation.Core.sidon9_linear_bounds": "∀ {a : Fin 9 → Nat},   StrictMono a →     DisjointGolombRulersRefutation.IsSidon (Set.range a) →       Eq (a 0) 0 →         And (instLENat.le 21 (instHSub.hSub (a 7) (a 1)))           (And (instLENat.le 10 (instHSub.hSub (a 6) (a 2)))             (And (instLENat.le 3 (instHSub.hSub (a 5) (a 3)))               (And (instLENat.le 3 (instHAdd.hAdd (instHSub.hSub (a 1) (a 0)) (instHSub.hSub (a 8) (a 7))))                 (And                   (instLENat.le 10                     (instHAdd.hAdd                       (instHAdd.hAdd (instHAdd.hAdd (instHSub.hSub (a 1) (a 0)) (instHSub.hSub (a 8) (a 7)))                         (instHSub.hSub (a 2) (a 1)))                       (instHSub.hSub (a 7) (a 6))))                   (And                     (instLENat.le                       (instHAdd.hAdd (instHAdd.hAdd 120 (instHSub.hSub (a 1) (a 0))) (instHSub.hSub (a 8) (a 7)))                       (instHMul.hMul 3 (a 8)))                     (And                       (instLENat.le                         (instHAdd.hAdd                           (instHAdd.hAdd 231                             (instHMul.hMul 3 (instHAdd.hAdd (instHSub.hSub (a 1) (a 0)) (instHSub.hSub (a 8) (a 7)))))                           (instHAdd.hAdd (instHSub.hSub (a 2) (a 1)) (instHSub.hSub (a 7) (a 6))))                         (instHMul.hMul 6 (a 8)))                       (instLENat.le                         (instHAdd.hAdd                           (instHAdd.hAdd                             (instHAdd.hAdd 351                               (instHMul.hMul 6 (instHAdd.hAdd (instHSub.hSub (a 1) (a 0)) (instHSub.hSub (a 8) (a 7)))))                             (instHMul.hMul 3 (instHAdd.hAdd (instHSub.hSub (a 2) (a 1)) (instHSub.hSub (a 7) (a 6)))))                           (instHAdd.hAdd (instHSub.hSub (a 3) (a 2)) (instHSub.hSub (a 6) (a 5))))                         (instHMul.hMul 10 (a 8)))))))))",
+      "DisjointGolombRulersRefutation.Core.sidon_diff_inj": "∀ {S : Set Nat},   DisjointGolombRulersRefutation.IsSidon S →     ∀ {a b c d : Nat},       Set.instMembership.mem S a →         Set.instMembership.mem S b →           Set.instMembership.mem S c →             Set.instMembership.mem S d →               Ne a b →                 Ne c d →                   Eq (DisjointGolombRulersRefutation.Core.absDiff a b)                       (DisjointGolombRulersRefutation.Core.absDiff c d) →                     Or (And (Eq a c) (Eq b d)) (And (Eq a d) (Eq b c))",
+      "DisjointGolombRulersRefutation.Core.sidon_list_sum_lb": "∀ {n : Nat} {a : Fin n → Nat},   StrictMono a →     DisjointGolombRulersRefutation.IsSidon (Set.range a) →       ∀ (E : List (Prod (Fin n) (Fin n))),         E.Nodup →           (∀ (p : Prod (Fin n) (Fin n)), List.instMembership.mem E p → instLTFin.lt p.fst p.snd) →             instLENat.le (instHMul.hMul E.length (instHAdd.hAdd E.length 1))               (instHMul.hMul 2 (List.map (fun p => instHSub.hSub (a p.snd) (a p.fst)) E).sum)",
+      "DisjointGolombRulersRefutation.Core.sum_distinct_pos": "∀ (n : Nat) (D : Finset Nat),   Eq D.card n →     (∀ (d : Nat), SetLike.instMembership.mem D d → instLTNat.lt 0 d) →       instLENat.le (instHMul.hMul n (instHAdd.hAdd n 1)) (instHMul.hMul 2 (D.sum id))",
+      "DisjointGolombRulersRefutation.classify_sidon9_Icc0_44": "∀ {s : Finset Nat},   Finset.instPartialOrder.le s (Finset.Icc 0 44) →     Eq s.card 9 →       DisjointGolombRulersRefutation.IsSidon (Finset.instSetLike.coe s) →         Or (Eq s DisjointGolombRulersRefutation.ruler0A) (Eq s DisjointGolombRulersRefutation.ruler0B)",
+      "DisjointGolombRulersRefutation.classify_sidon9_shift": "∀ {k : Nat} {r : Finset Nat},   Finset.instPartialOrder.le r (Finset.Icc k (instHAdd.hAdd k 44)) →     Eq r.card 9 →       DisjointGolombRulersRefutation.IsSidon (Finset.instSetLike.coe r) →         Or (Eq r (Finset.image (fun x => instHAdd.hAdd x k) DisjointGolombRulersRefutation.ruler0A))           (Eq r (Finset.image (fun x => instHAdd.hAdd x k) DisjointGolombRulersRefutation.ruler0B))",
+      "DisjointGolombRulersRefutation.counterexample_one_ten": "And (DisjointGolombRulersRefutation.IsLeastDGRScope 1 10 56)   (And (∀ (a : Nat), SetLike.instMembership.mem DisjointGolombRulersRefutation.dgrA1 a → instLTNat.lt 0 a)     (And (Eq DisjointGolombRulersRefutation.dgrA1.card 56)       (Not (DisjointGolombRulersRefutation.HasDGRIn 1 10 DisjointGolombRulersRefutation.dgrA1))))",
+      "DisjointGolombRulersRefutation.counterexample_two_nine": "Exists fun N =>   And (instLENat.le N 46)     (And (DisjointGolombRulersRefutation.IsLeastDGRScope 2 9 N)       (Exists fun A =>         And (∀ (a : Nat), SetLike.instMembership.mem A a → instLTNat.lt 0 a)           (And (Eq A.card N) (Not (DisjointGolombRulersRefutation.HasDGRIn 2 9 A)))))",
+      "DisjointGolombRulersRefutation.dgrA0_card": "Eq DisjointGolombRulersRefutation.dgrA0.card 46",
+      "DisjointGolombRulersRefutation.dgrA0_pos": "∀ (a : Nat), SetLike.instMembership.mem DisjointGolombRulersRefutation.dgrA0 a → instLTNat.lt 0 a",
+      "DisjointGolombRulersRefutation.dgrA1_card": "Eq DisjointGolombRulersRefutation.dgrA1.card 56",
+      "DisjointGolombRulersRefutation.dgrA1_pos": "∀ (a : Nat), SetLike.instMembership.mem DisjointGolombRulersRefutation.dgrA1 a → instLTNat.lt 0 a",
+      "DisjointGolombRulersRefutation.fact10_seq": "∀ {mode : Nat} {a : Fin 10 → Nat},   StrictMono a →     DisjointGolombRulersRefutation.IsSidon (Set.range a) →       Eq (a 0) 0 →         (∀ (i : Fin 10), Eq (DisjointGolombRulersRefutation.Core.isForb10 mode (a i)) Bool.false) →           Eq               (DisjointGolombRulersRefutation.Core.check10ForLg1g9g2 mode (a 9) (a 1) (instHSub.hSub (a 9) (a 8))                 (instHSub.hSub (a 2) (a 1)))               Bool.true →             False",
+      "DisjointGolombRulersRefutation.factA_seq": "∀ {a : Fin 9 → Nat},   StrictMono a →     DisjointGolombRulersRefutation.IsSidon (Set.range a) →       Eq (a 0) 0 →         instLENat.le (a 8) 44 →           instLTNat.lt (a 1) (instHSub.hSub (a 8) (a 7)) →             And (Eq (a 8) 44)               (And (Eq (a 1) 1)                 (And (Eq (a 2) 5)                   (And (Eq (a 3) 12) (And (Eq (a 4) 25) (And (Eq (a 5) 27) (And (Eq (a 6) 35) (Eq (a 7) 41)))))))",
+      "DisjointGolombRulersRefutation.factB_seq": "∀ {a : Fin 9 → Nat},   StrictMono a →     DisjointGolombRulersRefutation.IsSidon (Set.range a) →       Eq (a 0) 0 →         Eq (a 8) 45 → (∀ (i : Fin 9), Eq (DisjointGolombRulersRefutation.Core.isForbB (a i)) Bool.false) → False",
+      "DisjointGolombRulersRefutation.hasDGRIn_mono": "∀ {I J : Nat} {A B : Finset Nat},   Finset.instPartialOrder.le A B →     DisjointGolombRulersRefutation.HasDGRIn I J A → DisjointGolombRulersRefutation.HasDGRIn I J B",
+      "DisjointGolombRulersRefutation.hasDGRIn_two_nine_Icc46": "DisjointGolombRulersRefutation.HasDGRIn 2 9 (Finset.Icc 1 46)",
+      "DisjointGolombRulersRefutation.isLeastDGRScope_one_nine": "DisjointGolombRulersRefutation.IsLeastDGRScope 1 9 45",
+      "DisjointGolombRulersRefutation.isLeastDGRScope_one_ten": "DisjointGolombRulersRefutation.IsLeastDGRScope 1 10 56",
+      "DisjointGolombRulersRefutation.isLeastDGRScope_two_nine": "DisjointGolombRulersRefutation.IsLeastDGRScope 2 9 46",
+      "DisjointGolombRulersRefutation.isSidon_reflect": "∀ {S : Set Nat},   DisjointGolombRulersRefutation.IsSidon S →     ∀ {M : Nat},       (∀ (x : Nat), Set.instMembership.mem S x → instLENat.le x M) →         DisjointGolombRulersRefutation.IsSidon (Set.image (fun x => instHSub.hSub M x) S)",
+      "DisjointGolombRulersRefutation.isSidon_sub_const": "∀ {S : Set Nat},   DisjointGolombRulersRefutation.IsSidon S →     ∀ {c : Nat},       (∀ (x : Nat), Set.instMembership.mem S x → instLENat.le c x) →         DisjointGolombRulersRefutation.IsSidon (Set.image (fun x => instHSub.hSub x c) S)",
+      "DisjointGolombRulersRefutation.no_sidon10_le54": "∀ {a : Fin 10 → Nat},   StrictMono a → DisjointGolombRulersRefutation.IsSidon (Set.range a) → Eq (a 0) 0 → instLENat.le (a 9) 54 → False",
+      "DisjointGolombRulersRefutation.not_disjoint_golomb_rulers": "Not   (∀ (I J : Nat),     instLTNat.lt 0 I →       instLTNat.lt 0 J →         Exists fun N =>           And (DisjointGolombRulersRefutation.IsLeastDGRScope I J N)             (∀ (A : Finset Nat),               (∀ (a : Nat), SetLike.instMembership.mem A a → instLTNat.lt 0 a) →                 Eq A.card N → DisjointGolombRulersRefutation.HasDGRIn I J A))",
+      "DisjointGolombRulersRefutation.not_hasDGRIn_one_ten_dgrA1": "Not (DisjointGolombRulersRefutation.HasDGRIn 1 10 DisjointGolombRulersRefutation.dgrA1)",
+      "DisjointGolombRulersRefutation.not_hasDGRIn_two_nine_dgrA0": "Not (DisjointGolombRulersRefutation.HasDGRIn 2 9 DisjointGolombRulersRefutation.dgrA0)",
+      "DisjointGolombRulersRefutation.sidon10_outer_gaps_ne": "∀ {a : Fin 10 → Nat},   StrictMono a →     DisjointGolombRulersRefutation.IsSidon (Set.range a) → Eq (a 0) 0 → Ne (a 1) (instHSub.hSub (a 9) (a 8))",
+      "DisjointGolombRulersRefutation.sidon10_reflect_seq": "∀ {a : Fin 10 → Nat},   StrictMono a →     DisjointGolombRulersRefutation.IsSidon (Set.range a) →       Eq (a 0) 0 →         And (StrictMono (DisjointGolombRulersRefutation.reflect10 a))           (And (DisjointGolombRulersRefutation.IsSidon (Set.range (DisjointGolombRulersRefutation.reflect10 a)))             (And (Eq (DisjointGolombRulersRefutation.reflect10 a 0) 0)               (And (Eq (DisjointGolombRulersRefutation.reflect10 a 9) (a 9))                 (And (Eq (DisjointGolombRulersRefutation.reflect10 a 1) (instHSub.hSub (a 9) (a 8)))                   (Eq                     (instHSub.hSub (DisjointGolombRulersRefutation.reflect10 a 9)                       (DisjointGolombRulersRefutation.reflect10 a 8))                     (a 1))))))"
+    },
+    "trusted_definition_surface": [
+      "DisjointGolombRulersRefutation.Core.MaskExact (DisjointGolombRulersRefutation.Core)",
+      "DisjointGolombRulersRefutation.Core.absDiff (DisjointGolombRulersRefutation.Core)",
+      "DisjointGolombRulersRefutation.Core.addMark (DisjointGolombRulersRefutation.Core)",
+      "DisjointGolombRulersRefutation.Core.addMark._f (DisjointGolombRulersRefutation.Core)",
+      "DisjointGolombRulersRefutation.Core.addMark.match_1 (DisjointGolombRulersRefutation.Core)",
+      "DisjointGolombRulersRefutation.Core.allRange (DisjointGolombRulersRefutation.Core)",
+      "DisjointGolombRulersRefutation.Core.allRangeGo (DisjointGolombRulersRefutation.Core)",
+      "DisjointGolombRulersRefutation.Core.allRangeGo._f (DisjointGolombRulersRefutation.Core)",
+      "DisjointGolombRulersRefutation.Core.allRangeGo.match_1 (DisjointGolombRulersRefutation.Core)",
+      "DisjointGolombRulersRefutation.Core.check10ForLg1g9g2 (DisjointGolombRulersRefutation.Core)",
+      "DisjointGolombRulersRefutation.Core.checkAForLg1 (DisjointGolombRulersRefutation.Core)",
+      "DisjointGolombRulersRefutation.Core.checkAForLg1g8 (DisjointGolombRulersRefutation.Core)",
+      "DisjointGolombRulersRefutation.Core.checkAForLg1g8g2 (DisjointGolombRulersRefutation.Core)",
+      "DisjointGolombRulersRefutation.Core.checkAForLg1g8g2.match_1 (DisjointGolombRulersRefutation.Core)",
+      "DisjointGolombRulersRefutation.Core.checkBForG1 (DisjointGolombRulersRefutation.Core)",
+      "DisjointGolombRulersRefutation.Core.checkBForG1g8 (DisjointGolombRulersRefutation.Core)",
+      "DisjointGolombRulersRefutation.Core.hasBit (DisjointGolombRulersRefutation.Core)",
+      "DisjointGolombRulersRefutation.Core.isForb10 (DisjointGolombRulersRefutation.Core)",
+      "DisjointGolombRulersRefutation.Core.isForbB (DisjointGolombRulersRefutation.Core)",
+      "DisjointGolombRulersRefutation.Core.listDiffs (DisjointGolombRulersRefutation.Core)",
+      "DisjointGolombRulersRefutation.Core.listDiffs._f (DisjointGolombRulersRefutation.Core)",
+      "DisjointGolombRulersRefutation.Core.listDiffs.match_1 (DisjointGolombRulersRefutation.Core)",
+      "DisjointGolombRulersRefutation.HasDGRIn (DisjointGolombRulersRefutation.Defs)",
+      "DisjointGolombRulersRefutation.IsDGRFamily (DisjointGolombRulersRefutation.Defs)",
+      "DisjointGolombRulersRefutation.IsLeastDGRScope (DisjointGolombRulersRefutation.Defs)",
+      "DisjointGolombRulersRefutation.IsSidon (DisjointGolombRulersRefutation.Defs)",
+      "DisjointGolombRulersRefutation.dgrA0 (DisjointGolombRulersRefutation.Defs)",
+      "DisjointGolombRulersRefutation.dgrA1 (DisjointGolombRulersRefutation.Defs)",
+      "DisjointGolombRulersRefutation.reflect10 (DisjointGolombRulersRefutation.Refute110)",
+      "DisjointGolombRulersRefutation.reflect10._proof_1 (DisjointGolombRulersRefutation.Refute110)",
+      "DisjointGolombRulersRefutation.ruler0A (DisjointGolombRulersRefutation.Defs)",
+      "DisjointGolombRulersRefutation.ruler0B (DisjointGolombRulersRefutation.Defs)"
+    ],
+    "custom_definition_count": 32,
+    "spec_comparator_checked": 18,
+    "spec_mismatches": []
+  },
+  "kernel_fidelity": {
+    "ok": true,
+    "errors": [],
+    "spec_module": "Challenge",
+    "statements": {
+      "DisjointGolombRulersRefutation.not_disjoint_golomb_rulers": "¬∀ (I J : ℕ), 0 < I → 0 < J → ∃ (N : ℕ), DisjointGolombRulersRefutation.IsLeastDGRScope I J N ∧ ∀ (A : Finset ℕ), (∀ a ∈ A, 0 < a) → A.card = N → DisjointGolombRulersRefutation.HasDGRIn I J A",
+      "DisjointGolombRulersRefutation.counterexample_two_nine": "∃ N ≤ 46, DisjointGolombRulersRefutation.IsLeastDGRScope 2 9 N ∧ ∃ (A : Finset ℕ), (∀ a ∈ A, 0 < a) ∧ A.card = N ∧ ¬DisjointGolombRulersRefutation.HasDGRIn 2 9 A",
+      "DisjointGolombRulersRefutation.counterexample_one_ten": "DisjointGolombRulersRefutation.IsLeastDGRScope 1 10 56 ∧ (∀ a ∈ DisjointGolombRulersRefutation.dgrA1, 0 < a) ∧ DisjointGolombRulersRefutation.dgrA1.card = 56 ∧ ¬DisjointGolombRulersRefutation.HasDGRIn 1 10 DisjointGolombRulersRefutation.dgrA1",
+      "DisjointGolombRulersRefutation.hasDGRIn_two_nine_Icc46": "DisjointGolombRulersRefutation.HasDGRIn 2 9 (Finset.Icc 1 46)",
+      "DisjointGolombRulersRefutation.not_hasDGRIn_two_nine_dgrA0": "¬DisjointGolombRulersRefutation.HasDGRIn 2 9 DisjointGolombRulersRefutation.dgrA0",
+      "DisjointGolombRulersRefutation.classify_sidon9_Icc0_44": "∀ {s : Finset ℕ}, s ⊆ Finset.Icc 0 44 → s.card = 9 → DisjointGolombRulersRefutation.IsSidon ↑s → s = DisjointGolombRulersRefutation.ruler0A ∨ s = DisjointGolombRulersRefutation.ruler0B",
+      "DisjointGolombRulersRefutation.isLeastDGRScope_one_nine": "DisjointGolombRulersRefutation.IsLeastDGRScope 1 9 45",
+      "DisjointGolombRulersRefutation.isLeastDGRScope_one_ten": "DisjointGolombRulersRefutation.IsLeastDGRScope 1 10 56",
+      "DisjointGolombRulersRefutation.not_hasDGRIn_one_ten_dgrA1": "¬DisjointGolombRulersRefutation.HasDGRIn 1 10 DisjointGolombRulersRefutation.dgrA1",
+      "DisjointGolombRulersRefutation.isLeastDGRScope_two_nine": "DisjointGolombRulersRefutation.IsLeastDGRScope 2 9 46"
+    },
+    "statement_sha256": {
+      "DisjointGolombRulersRefutation.not_disjoint_golomb_rulers": "ae337a16c70fe90c9f312500ffdc0c9750443855e251579314bb6a2ea0f309ec",
+      "DisjointGolombRulersRefutation.counterexample_two_nine": "79dbac476f266db919c42fe4147348887571c0e9bbcd1884978b974da91709f1",
+      "DisjointGolombRulersRefutation.counterexample_one_ten": "9eaa58216526175501988acd3f9a49a1bdca79cd21e86367e4acbdb754f6f7a9",
+      "DisjointGolombRulersRefutation.hasDGRIn_two_nine_Icc46": "32568d4e097ed249624f2debe74cbf9f3fb037ece8ed09c03d841a9f4545e284",
+      "DisjointGolombRulersRefutation.not_hasDGRIn_two_nine_dgrA0": "b16f3ca22f2ec905880211d5a755f95eca586db369e57741153a4cfec92d7c63",
+      "DisjointGolombRulersRefutation.classify_sidon9_Icc0_44": "a73faf73010b620227a7a38bdaa99f700a80a3883bd45821e674d9a8887f4820",
+      "DisjointGolombRulersRefutation.isLeastDGRScope_one_nine": "ac4e04925e3580f341166b708ee581a5a2925ee54dd1840407b01265b63eee5a",
+      "DisjointGolombRulersRefutation.isLeastDGRScope_one_ten": "87ebc0c4167e26f655d850297026e0a8c934e07b55ace9e30be4c3830918de02",
+      "DisjointGolombRulersRefutation.not_hasDGRIn_one_ten_dgrA1": "2794911bfeab7e4de1fce952a74ddeba4c3495a3542d539742fbb07e7efe9faf",
+      "DisjointGolombRulersRefutation.isLeastDGRScope_two_nine": "f74dcfd5ab9cdbf49116861f255b209a4dbe5cdcc3f2d4e6cc9bd3529b8076ec"
+    },
+    "binders": {
+      "DisjointGolombRulersRefutation.not_disjoint_golomb_rulers": 0,
+      "DisjointGolombRulersRefutation.counterexample_two_nine": 0,
+      "DisjointGolombRulersRefutation.counterexample_one_ten": 0,
+      "DisjointGolombRulersRefutation.hasDGRIn_two_nine_Icc46": 0,
+      "DisjointGolombRulersRefutation.not_hasDGRIn_two_nine_dgrA0": 0,
+      "DisjointGolombRulersRefutation.classify_sidon9_Icc0_44": 4,
+      "DisjointGolombRulersRefutation.isLeastDGRScope_one_nine": 0,
+      "DisjointGolombRulersRefutation.isLeastDGRScope_one_ten": 0,
+      "DisjointGolombRulersRefutation.not_hasDGRIn_one_ten_dgrA1": 0,
+      "DisjointGolombRulersRefutation.isLeastDGRScope_two_nine": 0
+    },
+    "nonvacuity": {
+      "DisjointGolombRulersRefutation.not_disjoint_golomb_rulers": "True",
+      "DisjointGolombRulersRefutation.counterexample_two_nine": "True",
+      "DisjointGolombRulersRefutation.counterexample_one_ten": "True",
+      "DisjointGolombRulersRefutation.hasDGRIn_two_nine_Icc46": "True",
+      "DisjointGolombRulersRefutation.not_hasDGRIn_two_nine_dgrA0": "True",
+      "DisjointGolombRulersRefutation.classify_sidon9_Icc0_44": "∃ (s : Finset ℕ) (_ : s ⊆ Finset.Icc 0 44) (_ : s.card = 9) (_ : DisjointGolombRulersRefutation.IsSidon ↑s), True",
+      "DisjointGolombRulersRefutation.isLeastDGRScope_one_nine": "True",
+      "DisjointGolombRulersRefutation.isLeastDGRScope_one_ten": "True",
+      "DisjointGolombRulersRefutation.not_hasDGRIn_one_ten_dgrA1": "True",
+      "DisjointGolombRulersRefutation.isLeastDGRScope_two_nine": "True"
+    },
+    "witnesses": {
+      "DisjointGolombRulersRefutation.classify_sidon9_Icc0_44": [
+        "DisjointGolombRulersRefutation.Sanity.classify_sidon9_Icc0_44_nonvacuous"
+      ],
+      "DisjointGolombRulersRefutation.counterexample_one_ten": [],
+      "DisjointGolombRulersRefutation.counterexample_two_nine": [],
+      "DisjointGolombRulersRefutation.hasDGRIn_two_nine_Icc46": [],
+      "DisjointGolombRulersRefutation.isLeastDGRScope_one_nine": [],
+      "DisjointGolombRulersRefutation.isLeastDGRScope_one_ten": [],
+      "DisjointGolombRulersRefutation.isLeastDGRScope_two_nine": [],
+      "DisjointGolombRulersRefutation.not_disjoint_golomb_rulers": [],
+      "DisjointGolombRulersRefutation.not_hasDGRIn_one_ten_dgrA1": [],
+      "DisjointGolombRulersRefutation.not_hasDGRIn_two_nine_dgrA0": []
+    },
+    "surface": [
+      "DisjointGolombRulersRefutation.HasDGRIn",
+      "DisjointGolombRulersRefutation.IsDGRFamily",
+      "DisjointGolombRulersRefutation.IsSidon",
+      "DisjointGolombRulersRefutation.IsLeastDGRScope",
+      "DisjointGolombRulersRefutation.dgrA1",
+      "DisjointGolombRulersRefutation.dgrA0",
+      "DisjointGolombRulersRefutation.ruler0B",
+      "DisjointGolombRulersRefutation.ruler0A"
+    ],
+    "domain_model_surface": [
+      "DisjointGolombRulersRefutation.HasDGRIn",
+      "DisjointGolombRulersRefutation.IsDGRFamily",
+      "DisjointGolombRulersRefutation.IsSidon",
+      "DisjointGolombRulersRefutation.IsLeastDGRScope",
+      "DisjointGolombRulersRefutation.dgrA1",
+      "DisjointGolombRulersRefutation.dgrA0",
+      "DisjointGolombRulersRefutation.ruler0B",
+      "DisjointGolombRulersRefutation.ruler0A"
+    ],
+    "footguns": [],
+    "orphan_instances": [],
+    "sanity_theorems": [
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "DisjointGolombRulersRefutation.IsDGRFamily"
+        ],
+        "name": "DisjointGolombRulersRefutation.Sanity.sanity_neg_isDGRFamily_overlap",
+        "statement": "¬DisjointGolombRulersRefutation.IsDGRFamily 2 2 {1, 2, 3} {{1, 2}, {2, 3}}"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "DisjointGolombRulersRefutation.HasDGRIn"
+        ],
+        "name": "DisjointGolombRulersRefutation.Sanity.sanity_neg_hasDGRIn_one_three_Icc3",
+        "statement": "¬DisjointGolombRulersRefutation.HasDGRIn 1 3 (Finset.Icc 1 3)"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "DisjointGolombRulersRefutation.IsSidon"
+        ],
+        "name": "DisjointGolombRulersRefutation.Sanity.classify_sidon9_Icc0_44_nonvacuous",
+        "statement": "∃ (s : Finset ℕ) (_ : s ⊆ Finset.Icc 0 44) (_ : s.card = 9) (_ : DisjointGolombRulersRefutation.IsSidon ↑s), True"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "DisjointGolombRulersRefutation.IsSidon"
+        ],
+        "name": "DisjointGolombRulersRefutation.Sanity.sanity_pos_isSidon_four",
+        "statement": "DisjointGolombRulersRefutation.IsSidon ↑{1, 2, 5, 7}"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "DisjointGolombRulersRefutation.dgrA1"
+        ],
+        "name": "DisjointGolombRulersRefutation.Sanity.sanity_neg_dgrA1_ne_Icc",
+        "statement": "DisjointGolombRulersRefutation.dgrA1 ≠ Finset.Icc 1 56"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "DisjointGolombRulersRefutation.dgrA0"
+        ],
+        "name": "DisjointGolombRulersRefutation.Sanity.sanity_neg_dgrA0_ne_Icc",
+        "statement": "DisjointGolombRulersRefutation.dgrA0 ≠ Finset.Icc 1 46"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "DisjointGolombRulersRefutation.ruler0A",
+          "DisjointGolombRulersRefutation.ruler0B"
+        ],
+        "name": "DisjointGolombRulersRefutation.Sanity.sanity_pos_rulers_card",
+        "statement": "DisjointGolombRulersRefutation.ruler0A.card = 9 ∧ DisjointGolombRulersRefutation.ruler0B.card = 9 ∧ 0 ∈ DisjointGolombRulersRefutation.ruler0A ∧ 44 ∈ DisjointGolombRulersRefutation.ruler0B"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "DisjointGolombRulersRefutation.dgrA0"
+        ],
+        "name": "DisjointGolombRulersRefutation.Sanity.sanity_pos_dgrA0_card",
+        "statement": "DisjointGolombRulersRefutation.dgrA0.card = 46 ∧ 2 ∉ DisjointGolombRulersRefutation.dgrA0"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "DisjointGolombRulersRefutation.ruler0A",
+          "DisjointGolombRulersRefutation.ruler0B"
+        ],
+        "name": "DisjointGolombRulersRefutation.Sanity.sanity_neg_rulers_distinct",
+        "statement": "DisjointGolombRulersRefutation.ruler0A ≠ DisjointGolombRulersRefutation.ruler0B"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "DisjointGolombRulersRefutation.IsDGRFamily"
+        ],
+        "name": "DisjointGolombRulersRefutation.Sanity.sanity_pos_isDGRFamily_two_two",
+        "statement": "DisjointGolombRulersRefutation.IsDGRFamily 2 2 {1, 2, 3, 4} {{1, 2}, {3, 4}}"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "DisjointGolombRulersRefutation.HasDGRIn"
+        ],
+        "name": "DisjointGolombRulersRefutation.Sanity.sanity_pos_hasDGRIn_one_three",
+        "statement": "DisjointGolombRulersRefutation.HasDGRIn 1 3 (Finset.Icc 1 4)"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "DisjointGolombRulersRefutation.IsLeastDGRScope"
+        ],
+        "name": "DisjointGolombRulersRefutation.Sanity.sanity_neg_isLeastDGRScope_one_three_3",
+        "statement": "¬DisjointGolombRulersRefutation.IsLeastDGRScope 1 3 3"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "DisjointGolombRulersRefutation.dgrA1"
+        ],
+        "name": "DisjointGolombRulersRefutation.Sanity.sanity_pos_dgrA1_card",
+        "statement": "DisjointGolombRulersRefutation.dgrA1.card = 56 ∧ 3 ∉ DisjointGolombRulersRefutation.dgrA1 ∧ 56 ∉ DisjointGolombRulersRefutation.dgrA1"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "DisjointGolombRulersRefutation.IsLeastDGRScope"
+        ],
+        "name": "DisjointGolombRulersRefutation.Sanity.sanity_pos_isLeastDGRScope_one_three",
+        "statement": "DisjointGolombRulersRefutation.IsLeastDGRScope 1 3 4"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "DisjointGolombRulersRefutation.IsSidon"
+        ],
+        "name": "DisjointGolombRulersRefutation.Sanity.sanity_neg_isSidon_ap3",
+        "statement": "¬DisjointGolombRulersRefutation.IsSidon ↑{1, 2, 3}"
+      }
+    ],
+    "definition_tests": {
+      "affirmative": [
+        "DisjointGolombRulersRefutation.Sanity.sanity_pos_dgrA0_card",
+        "DisjointGolombRulersRefutation.Sanity.sanity_pos_dgrA1_card",
+        "DisjointGolombRulersRefutation.Sanity.sanity_pos_hasDGRIn_one_three",
+        "DisjointGolombRulersRefutation.Sanity.sanity_pos_isDGRFamily_two_two",
+        "DisjointGolombRulersRefutation.Sanity.sanity_pos_isLeastDGRScope_one_three",
+        "DisjointGolombRulersRefutation.Sanity.sanity_pos_isSidon_four",
+        "DisjointGolombRulersRefutation.Sanity.sanity_pos_rulers_card"
+      ],
+      "negative": [
+        "DisjointGolombRulersRefutation.Sanity.sanity_neg_dgrA0_ne_Icc",
+        "DisjointGolombRulersRefutation.Sanity.sanity_neg_dgrA1_ne_Icc",
+        "DisjointGolombRulersRefutation.Sanity.sanity_neg_hasDGRIn_one_three_Icc3",
+        "DisjointGolombRulersRefutation.Sanity.sanity_neg_isDGRFamily_overlap",
+        "DisjointGolombRulersRefutation.Sanity.sanity_neg_isLeastDGRScope_one_three_3",
+        "DisjointGolombRulersRefutation.Sanity.sanity_neg_isSidon_ap3",
+        "DisjointGolombRulersRefutation.Sanity.sanity_neg_rulers_distinct"
+      ]
+    }
+  },
   "target": "DisjointGolombRulersRefutation",
   "spec_file": "Challenge.lean",
   "sanity_file": "DisjointGolombRulersRefutation/Sanity.lean",
   "source_files": 93,
-  "sources_sha256": "9d34b843e1fd671b79714fa768756627bfd1aa3ca3b89fe46e8d3a27b25d8533",
+  "sources_sha256": "32a9469d9dd9f2f06fc5c3cfc002bd6ea6f5e30cc8a0fecb2938ea028aaaac51",
   "per_file_sha256": {
     "DisjointGolombRulersRefutation.lean": "909ce9c809e148936a216ac1eab7d59f5c0ea0b1a15d4278d6442b0dc16b6173",
     "DisjointGolombRulersRefutation/Certs/A_42_43rest.lean": "b3b3815deb592c59a29b055bfa1248a1c256b4f62c5a98d3b4da9935b01525ba",
@@ -115,10 +723,10 @@
     "DisjointGolombRulersRefutation/Certs/C10_m2_57_33.lean": "2b58014a8c067624260531fc95d2f5c4a8a310569140353d7c3ac5b921568942",
     "DisjointGolombRulersRefutation/Certs/C10_m2_57_34.lean": "a403be73a2658a73f6d6bd9d41eb7ec36cd6322411763e63891a66af15c8689b",
     "DisjointGolombRulersRefutation/Core.lean": "c4d8268fa041302885fb29d1c4ac7771c37e9aea8b9816e7692036cd4c46110b",
-    "DisjointGolombRulersRefutation/Defs.lean": "7ff7bd119baa9a520f44b78394655a2b2c6579fed1aa65015c4b2b4920edb5b5",
+    "DisjointGolombRulersRefutation/Defs.lean": "a6bca1442a73214e35ba933096ba87a9dc861e03f76a400e049844747b0ecaa8",
     "DisjointGolombRulersRefutation/Refute110.lean": "faa5fd9ba8e6be1994be568f9984db6f6d3ccd04a45ba7e979ea2310d0972bc0",
     "DisjointGolombRulersRefutation/Refute29.lean": "01c494cea0ed1af7957c27175e524f2059fce5d24468cbc9110f5a9c3cabe297",
-    "DisjointGolombRulersRefutation/Sanity.lean": "92523c03473d7e8a31790d674a9799f497098a7a9d4994294edf8304be09434b",
+    "DisjointGolombRulersRefutation/Sanity.lean": "36e67346fee5935ba8080e914e227ebd1606fab68fc038702ef779618726fa69",
     "DisjointGolombRulersRefutation/Verify.lean": "e2f0bb75dba2d9e343986bf7112b22623609d9f1414eaab1c1ea28ab08203397"
   },
   "inputs_sha256": {
@@ -211,7 +819,7 @@
     "DisjointGolombRulersRefutation/Certs/C10_m2_57_33.lean": "2b58014a8c067624260531fc95d2f5c4a8a310569140353d7c3ac5b921568942",
     "DisjointGolombRulersRefutation/Certs/C10_m2_57_34.lean": "a403be73a2658a73f6d6bd9d41eb7ec36cd6322411763e63891a66af15c8689b",
     "DisjointGolombRulersRefutation/Core.lean": "c4d8268fa041302885fb29d1c4ac7771c37e9aea8b9816e7692036cd4c46110b",
-    "DisjointGolombRulersRefutation/Defs.lean": "7ff7bd119baa9a520f44b78394655a2b2c6579fed1aa65015c4b2b4920edb5b5",
+    "DisjointGolombRulersRefutation/Defs.lean": "a6bca1442a73214e35ba933096ba87a9dc861e03f76a400e049844747b0ecaa8",
     "DisjointGolombRulersRefutation/Refute110.lean": "faa5fd9ba8e6be1994be568f9984db6f6d3ccd04a45ba7e979ea2310d0972bc0",
     "DisjointGolombRulersRefutation/Refute29.lean": "01c494cea0ed1af7957c27175e524f2059fce5d24468cbc9110f5a9c3cabe297",
     "lean-toolchain": "ca5f1f601d34c49079e38d7e7041eb0f2a9c227fbc1df0f404820069a052330c",
@@ -1279,615 +1887,6 @@
     "positive_tests": 7,
     "negative_tests": 7,
     "errors": []
-  },
-  "declarations_verified": 242,
-  "axioms_stdout_sha256": "fb614e25ec4f534e794334213703da3e1092a6b1b0adcb261bcb2f3d3708aca4",
-  "kernel_audit": {
-    "ok": true,
-    "theorem_types": {
-      "DisjointGolombRulersRefutation.Core.isForb10_one": "∀ (x : Nat),   Eq (DisjointGolombRulersRefutation.Core.isForb10 1 x)     ((instBEqOfDecidableEq.beq x 1).or (instBEqOfDecidableEq.beq x 54))",
-      "DisjointGolombRulersRefutation.Core.isForb10_two": "∀ (x : Nat),   Eq (DisjointGolombRulersRefutation.Core.isForb10 2 x)     ((instBEqOfDecidableEq.beq x 2).or (instBEqOfDecidableEq.beq x 55))",
-      "DisjointGolombRulersRefutation.Core.isForb10_zero": "∀ (x : Nat), Eq (DisjointGolombRulersRefutation.Core.isForb10 0 x) Bool.false",
-      "DisjointGolombRulersRefutation.Certs.c10_0_52_1_2": "Eq (DisjointGolombRulersRefutation.Core.allRange 1 2 (DisjointGolombRulersRefutation.Core.check10ForLg1g9g2 0 52 1 2))   Bool.true",
-      "DisjointGolombRulersRefutation.Certs.c10_0_53_1_2": "Eq (DisjointGolombRulersRefutation.Core.allRange 1 8 (DisjointGolombRulersRefutation.Core.check10ForLg1g9g2 0 53 1 2))   Bool.true",
-      "DisjointGolombRulersRefutation.Certs.c10_0_53_1_3": "Eq (DisjointGolombRulersRefutation.Core.allRange 1 5 (DisjointGolombRulersRefutation.Core.check10ForLg1g9g2 0 53 1 3))   Bool.true",
-      "DisjointGolombRulersRefutation.Certs.c10_0_53_1_4": "Eq (DisjointGolombRulersRefutation.Core.allRange 1 2 (DisjointGolombRulersRefutation.Core.check10ForLg1g9g2 0 53 1 4))   Bool.true",
-      "DisjointGolombRulersRefutation.Certs.c10_0_53_2_3": "Eq (DisjointGolombRulersRefutation.Core.allRange 1 2 (DisjointGolombRulersRefutation.Core.check10ForLg1g9g2 0 53 2 3))   Bool.true",
-      "DisjointGolombRulersRefutation.Certs.c10_0_54_1_2": "Eq (DisjointGolombRulersRefutation.Core.allRange 1 14 (DisjointGolombRulersRefutation.Core.check10ForLg1g9g2 0 54 1 2))   Bool.true",
-      "DisjointGolombRulersRefutation.Certs.c10_0_54_1_3": "Eq (DisjointGolombRulersRefutation.Core.allRange 1 11 (DisjointGolombRulersRefutation.Core.check10ForLg1g9g2 0 54 1 3))   Bool.true",
-      "DisjointGolombRulersRefutation.Certs.c10_0_54_1_4": "Eq (DisjointGolombRulersRefutation.Core.allRange 1 8 (DisjointGolombRulersRefutation.Core.check10ForLg1g9g2 0 54 1 4))   Bool.true",
-      "DisjointGolombRulersRefutation.Certs.c10_0_54_1_5": "Eq (DisjointGolombRulersRefutation.Core.allRange 1 5 (DisjointGolombRulersRefutation.Core.check10ForLg1g9g2 0 54 1 5))   Bool.true",
-      "DisjointGolombRulersRefutation.Certs.c10_0_54_1_6": "Eq (DisjointGolombRulersRefutation.Core.allRange 1 2 (DisjointGolombRulersRefutation.Core.check10ForLg1g9g2 0 54 1 6))   Bool.true",
-      "DisjointGolombRulersRefutation.Certs.c10_0_54_2_3": "Eq (DisjointGolombRulersRefutation.Core.allRange 1 8 (DisjointGolombRulersRefutation.Core.check10ForLg1g9g2 0 54 2 3))   Bool.true",
-      "DisjointGolombRulersRefutation.Certs.c10_0_54_2_4": "Eq (DisjointGolombRulersRefutation.Core.allRange 1 5 (DisjointGolombRulersRefutation.Core.check10ForLg1g9g2 0 54 2 4))   Bool.true",
-      "DisjointGolombRulersRefutation.Certs.c10_0_54_2_5": "Eq (DisjointGolombRulersRefutation.Core.allRange 1 2 (DisjointGolombRulersRefutation.Core.check10ForLg1g9g2 0 54 2 5))   Bool.true",
-      "DisjointGolombRulersRefutation.Certs.c10_0_54_3_4": "Eq (DisjointGolombRulersRefutation.Core.allRange 1 2 (DisjointGolombRulersRefutation.Core.check10ForLg1g9g2 0 54 3 4))   Bool.true",
-      "DisjointGolombRulersRefutation.Certs.c10_1_55_1_2": "Eq (DisjointGolombRulersRefutation.Core.allRange 1 20 (DisjointGolombRulersRefutation.Core.check10ForLg1g9g2 1 55 1 2))   Bool.true",
-      "DisjointGolombRulersRefutation.Certs.c10_1_55_1_3": "Eq (DisjointGolombRulersRefutation.Core.allRange 1 17 (DisjointGolombRulersRefutation.Core.check10ForLg1g9g2 1 55 1 3))   Bool.true",
-      "DisjointGolombRulersRefutation.Certs.c10_1_55_1_4": "Eq (DisjointGolombRulersRefutation.Core.allRange 1 14 (DisjointGolombRulersRefutation.Core.check10ForLg1g9g2 1 55 1 4))   Bool.true",
-      "DisjointGolombRulersRefutation.Certs.c10_1_55_1_5": "Eq (DisjointGolombRulersRefutation.Core.allRange 1 11 (DisjointGolombRulersRefutation.Core.check10ForLg1g9g2 1 55 1 5))   Bool.true",
-      "DisjointGolombRulersRefutation.Certs.c10_1_55_1_6": "Eq (DisjointGolombRulersRefutation.Core.allRange 1 8 (DisjointGolombRulersRefutation.Core.check10ForLg1g9g2 1 55 1 6))   Bool.true",
-      "DisjointGolombRulersRefutation.Certs.c10_1_55_1_7": "Eq (DisjointGolombRulersRefutation.Core.allRange 1 5 (DisjointGolombRulersRefutation.Core.check10ForLg1g9g2 1 55 1 7))   Bool.true",
-      "DisjointGolombRulersRefutation.Certs.c10_1_55_1_8": "Eq (DisjointGolombRulersRefutation.Core.allRange 1 2 (DisjointGolombRulersRefutation.Core.check10ForLg1g9g2 1 55 1 8))   Bool.true",
-      "DisjointGolombRulersRefutation.Certs.c10_1_55_2_3": "Eq (DisjointGolombRulersRefutation.Core.allRange 1 14 (DisjointGolombRulersRefutation.Core.check10ForLg1g9g2 1 55 2 3))   Bool.true",
-      "DisjointGolombRulersRefutation.Certs.c10_1_55_2_4": "Eq (DisjointGolombRulersRefutation.Core.allRange 1 11 (DisjointGolombRulersRefutation.Core.check10ForLg1g9g2 1 55 2 4))   Bool.true",
-      "DisjointGolombRulersRefutation.Certs.c10_1_55_2_5": "Eq (DisjointGolombRulersRefutation.Core.allRange 1 8 (DisjointGolombRulersRefutation.Core.check10ForLg1g9g2 1 55 2 5))   Bool.true",
-      "DisjointGolombRulersRefutation.Certs.c10_1_55_2_6": "Eq (DisjointGolombRulersRefutation.Core.allRange 1 5 (DisjointGolombRulersRefutation.Core.check10ForLg1g9g2 1 55 2 6))   Bool.true",
-      "DisjointGolombRulersRefutation.Certs.c10_1_55_2_7": "Eq (DisjointGolombRulersRefutation.Core.allRange 1 2 (DisjointGolombRulersRefutation.Core.check10ForLg1g9g2 1 55 2 7))   Bool.true",
-      "DisjointGolombRulersRefutation.Certs.c10_1_55_3_4": "Eq (DisjointGolombRulersRefutation.Core.allRange 1 8 (DisjointGolombRulersRefutation.Core.check10ForLg1g9g2 1 55 3 4))   Bool.true",
-      "DisjointGolombRulersRefutation.Certs.c10_1_55_3_5": "Eq (DisjointGolombRulersRefutation.Core.allRange 1 5 (DisjointGolombRulersRefutation.Core.check10ForLg1g9g2 1 55 3 5))   Bool.true",
-      "DisjointGolombRulersRefutation.Certs.c10_1_55_3_6": "Eq (DisjointGolombRulersRefutation.Core.allRange 1 2 (DisjointGolombRulersRefutation.Core.check10ForLg1g9g2 1 55 3 6))   Bool.true",
-      "DisjointGolombRulersRefutation.Certs.c10_1_55_4_5": "Eq (DisjointGolombRulersRefutation.Core.allRange 1 2 (DisjointGolombRulersRefutation.Core.check10ForLg1g9g2 1 55 4 5))   Bool.true",
-      "DisjointGolombRulersRefutation.Certs.c10_2_56_10_1": "Eq (DisjointGolombRulersRefutation.Core.allRange 1 2 (DisjointGolombRulersRefutation.Core.check10ForLg1g9g2 2 56 10 1))   Bool.true",
-      "DisjointGolombRulersRefutation.Certs.c10_2_56_1_1": "Eq (DisjointGolombRulersRefutation.Core.allRange 1 29 (DisjointGolombRulersRefutation.Core.check10ForLg1g9g2 2 56 1 1))   Bool.true",
-      "DisjointGolombRulersRefutation.Certs.c10_2_56_1_10": "Eq (DisjointGolombRulersRefutation.Core.allRange 1 2 (DisjointGolombRulersRefutation.Core.check10ForLg1g9g2 2 56 1 10))   Bool.true",
-      "DisjointGolombRulersRefutation.Certs.c10_2_56_1_2_p0": "Eq (DisjointGolombRulersRefutation.Core.allRange 1 3 (DisjointGolombRulersRefutation.Core.check10ForLg1g9g2 2 56 1 2))   Bool.true",
-      "DisjointGolombRulersRefutation.Certs.c10_2_56_1_2_p1": "Eq (DisjointGolombRulersRefutation.Core.allRange 4 4 (DisjointGolombRulersRefutation.Core.check10ForLg1g9g2 2 56 1 2))   Bool.true",
-      "DisjointGolombRulersRefutation.Certs.c10_2_56_1_2_p2": "Eq (DisjointGolombRulersRefutation.Core.allRange 5 5 (DisjointGolombRulersRefutation.Core.check10ForLg1g9g2 2 56 1 2))   Bool.true",
-      "DisjointGolombRulersRefutation.Certs.c10_2_56_1_2_p3": "Eq (DisjointGolombRulersRefutation.Core.allRange 6 6 (DisjointGolombRulersRefutation.Core.check10ForLg1g9g2 2 56 1 2))   Bool.true",
-      "DisjointGolombRulersRefutation.Certs.c10_2_56_1_2_p4": "Eq (DisjointGolombRulersRefutation.Core.allRange 7 7 (DisjointGolombRulersRefutation.Core.check10ForLg1g9g2 2 56 1 2))   Bool.true",
-      "DisjointGolombRulersRefutation.Certs.c10_2_56_1_2_p5": "Eq (DisjointGolombRulersRefutation.Core.allRange 8 9 (DisjointGolombRulersRefutation.Core.check10ForLg1g9g2 2 56 1 2))   Bool.true",
-      "DisjointGolombRulersRefutation.Certs.c10_2_56_1_2_p6": "Eq (DisjointGolombRulersRefutation.Core.allRange 10 12 (DisjointGolombRulersRefutation.Core.check10ForLg1g9g2 2 56 1 2))   Bool.true",
-      "DisjointGolombRulersRefutation.Certs.c10_2_56_1_2_p7": "Eq (DisjointGolombRulersRefutation.Core.allRange 13 26 (DisjointGolombRulersRefutation.Core.check10ForLg1g9g2 2 56 1 2))   Bool.true",
-      "DisjointGolombRulersRefutation.Certs.c10_2_56_1_3_p0": "Eq (DisjointGolombRulersRefutation.Core.allRange 1 4 (DisjointGolombRulersRefutation.Core.check10ForLg1g9g2 2 56 1 3))   Bool.true",
-      "DisjointGolombRulersRefutation.Certs.c10_2_56_1_3_p1": "Eq (DisjointGolombRulersRefutation.Core.allRange 5 5 (DisjointGolombRulersRefutation.Core.check10ForLg1g9g2 2 56 1 3))   Bool.true",
-      "DisjointGolombRulersRefutation.Certs.c10_2_56_1_3_p2": "Eq (DisjointGolombRulersRefutation.Core.allRange 6 7 (DisjointGolombRulersRefutation.Core.check10ForLg1g9g2 2 56 1 3))   Bool.true",
-      "DisjointGolombRulersRefutation.Certs.c10_2_56_1_3_p3": "Eq (DisjointGolombRulersRefutation.Core.allRange 8 11 (DisjointGolombRulersRefutation.Core.check10ForLg1g9g2 2 56 1 3))   Bool.true",
-      "DisjointGolombRulersRefutation.Certs.c10_2_56_1_3_p4": "Eq (DisjointGolombRulersRefutation.Core.allRange 12 23 (DisjointGolombRulersRefutation.Core.check10ForLg1g9g2 2 56 1 3))   Bool.true",
-      "DisjointGolombRulersRefutation.Certs.c10_2_56_1_4_p0": "Eq (DisjointGolombRulersRefutation.Core.allRange 1 4 (DisjointGolombRulersRefutation.Core.check10ForLg1g9g2 2 56 1 4))   Bool.true",
-      "DisjointGolombRulersRefutation.Certs.c10_2_56_1_4_p1": "Eq (DisjointGolombRulersRefutation.Core.allRange 5 7 (DisjointGolombRulersRefutation.Core.check10ForLg1g9g2 2 56 1 4))   Bool.true",
-      "DisjointGolombRulersRefutation.Certs.c10_2_56_1_4_p2": "Eq (DisjointGolombRulersRefutation.Core.allRange 8 20 (DisjointGolombRulersRefutation.Core.check10ForLg1g9g2 2 56 1 4))   Bool.true",
-      "DisjointGolombRulersRefutation.Certs.c10_2_56_1_5_p0": "Eq (DisjointGolombRulersRefutation.Core.allRange 1 2 (DisjointGolombRulersRefutation.Core.check10ForLg1g9g2 2 56 1 5))   Bool.true",
-      "DisjointGolombRulersRefutation.Certs.c10_2_56_1_5_p1": "Eq (DisjointGolombRulersRefutation.Core.allRange 3 10 (DisjointGolombRulersRefutation.Core.check10ForLg1g9g2 2 56 1 5))   Bool.true",
-      "DisjointGolombRulersRefutation.Certs.c10_2_56_1_5_p2": "Eq (DisjointGolombRulersRefutation.Core.allRange 11 17 (DisjointGolombRulersRefutation.Core.check10ForLg1g9g2 2 56 1 5))   Bool.true",
-      "DisjointGolombRulersRefutation.Certs.c10_2_56_1_6": "Eq (DisjointGolombRulersRefutation.Core.allRange 1 14 (DisjointGolombRulersRefutation.Core.check10ForLg1g9g2 2 56 1 6))   Bool.true",
-      "DisjointGolombRulersRefutation.Certs.c10_2_56_1_7": "Eq (DisjointGolombRulersRefutation.Core.allRange 1 11 (DisjointGolombRulersRefutation.Core.check10ForLg1g9g2 2 56 1 7))   Bool.true",
-      "DisjointGolombRulersRefutation.Certs.c10_2_56_1_8": "Eq (DisjointGolombRulersRefutation.Core.allRange 1 8 (DisjointGolombRulersRefutation.Core.check10ForLg1g9g2 2 56 1 8))   Bool.true",
-      "DisjointGolombRulersRefutation.Certs.c10_2_56_1_9": "Eq (DisjointGolombRulersRefutation.Core.allRange 1 5 (DisjointGolombRulersRefutation.Core.check10ForLg1g9g2 2 56 1 9))   Bool.true",
-      "DisjointGolombRulersRefutation.Certs.c10_2_56_2_1": "Eq (DisjointGolombRulersRefutation.Core.allRange 1 26 (DisjointGolombRulersRefutation.Core.check10ForLg1g9g2 2 56 2 1))   Bool.true",
-      "DisjointGolombRulersRefutation.Certs.c10_2_56_2_2": "Eq (DisjointGolombRulersRefutation.Core.allRange 1 23 (DisjointGolombRulersRefutation.Core.check10ForLg1g9g2 2 56 2 2))   Bool.true",
-      "DisjointGolombRulersRefutation.Certs.c10_2_56_2_3": "Eq (DisjointGolombRulersRefutation.Core.allRange 1 20 (DisjointGolombRulersRefutation.Core.check10ForLg1g9g2 2 56 2 3))   Bool.true",
-      "DisjointGolombRulersRefutation.Certs.c10_2_56_2_4": "Eq (DisjointGolombRulersRefutation.Core.allRange 1 17 (DisjointGolombRulersRefutation.Core.check10ForLg1g9g2 2 56 2 4))   Bool.true",
-      "DisjointGolombRulersRefutation.Certs.c10_2_56_2_5": "Eq (DisjointGolombRulersRefutation.Core.allRange 1 14 (DisjointGolombRulersRefutation.Core.check10ForLg1g9g2 2 56 2 5))   Bool.true",
-      "DisjointGolombRulersRefutation.Certs.c10_2_56_2_6": "Eq (DisjointGolombRulersRefutation.Core.allRange 1 11 (DisjointGolombRulersRefutation.Core.check10ForLg1g9g2 2 56 2 6))   Bool.true",
-      "DisjointGolombRulersRefutation.Certs.c10_2_56_2_7": "Eq (DisjointGolombRulersRefutation.Core.allRange 1 8 (DisjointGolombRulersRefutation.Core.check10ForLg1g9g2 2 56 2 7))   Bool.true",
-      "DisjointGolombRulersRefutation.Certs.c10_2_56_2_8": "Eq (DisjointGolombRulersRefutation.Core.allRange 1 5 (DisjointGolombRulersRefutation.Core.check10ForLg1g9g2 2 56 2 8))   Bool.true",
-      "DisjointGolombRulersRefutation.Certs.c10_2_56_2_9": "Eq (DisjointGolombRulersRefutation.Core.allRange 1 2 (DisjointGolombRulersRefutation.Core.check10ForLg1g9g2 2 56 2 9))   Bool.true",
-      "DisjointGolombRulersRefutation.Certs.c10_2_56_3_1": "Eq (DisjointGolombRulersRefutation.Core.allRange 1 23 (DisjointGolombRulersRefutation.Core.check10ForLg1g9g2 2 56 3 1))   Bool.true",
-      "DisjointGolombRulersRefutation.Certs.c10_2_56_3_2_p0": "Eq (DisjointGolombRulersRefutation.Core.allRange 1 3 (DisjointGolombRulersRefutation.Core.check10ForLg1g9g2 2 56 3 2))   Bool.true",
-      "DisjointGolombRulersRefutation.Certs.c10_2_56_3_2_p1": "Eq (DisjointGolombRulersRefutation.Core.allRange 4 7 (DisjointGolombRulersRefutation.Core.check10ForLg1g9g2 2 56 3 2))   Bool.true",
-      "DisjointGolombRulersRefutation.Certs.c10_2_56_3_2_p2": "Eq (DisjointGolombRulersRefutation.Core.allRange 8 20 (DisjointGolombRulersRefutation.Core.check10ForLg1g9g2 2 56 3 2))   Bool.true",
-      "DisjointGolombRulersRefutation.Certs.c10_2_56_3_3": "Eq (DisjointGolombRulersRefutation.Core.allRange 1 17 (DisjointGolombRulersRefutation.Core.check10ForLg1g9g2 2 56 3 3))   Bool.true",
-      "DisjointGolombRulersRefutation.Certs.c10_2_56_3_4": "Eq (DisjointGolombRulersRefutation.Core.allRange 1 14 (DisjointGolombRulersRefutation.Core.check10ForLg1g9g2 2 56 3 4))   Bool.true",
-      "DisjointGolombRulersRefutation.Certs.c10_2_56_3_5": "Eq (DisjointGolombRulersRefutation.Core.allRange 1 11 (DisjointGolombRulersRefutation.Core.check10ForLg1g9g2 2 56 3 5))   Bool.true",
-      "DisjointGolombRulersRefutation.Certs.c10_2_56_3_6": "Eq (DisjointGolombRulersRefutation.Core.allRange 1 8 (DisjointGolombRulersRefutation.Core.check10ForLg1g9g2 2 56 3 6))   Bool.true",
-      "DisjointGolombRulersRefutation.Certs.c10_2_56_3_7": "Eq (DisjointGolombRulersRefutation.Core.allRange 1 5 (DisjointGolombRulersRefutation.Core.check10ForLg1g9g2 2 56 3 7))   Bool.true",
-      "DisjointGolombRulersRefutation.Certs.c10_2_56_3_8": "Eq (DisjointGolombRulersRefutation.Core.allRange 1 2 (DisjointGolombRulersRefutation.Core.check10ForLg1g9g2 2 56 3 8))   Bool.true",
-      "DisjointGolombRulersRefutation.Certs.c10_2_56_4_1": "Eq (DisjointGolombRulersRefutation.Core.allRange 1 20 (DisjointGolombRulersRefutation.Core.check10ForLg1g9g2 2 56 4 1))   Bool.true",
-      "DisjointGolombRulersRefutation.Certs.c10_2_56_4_2_p0": "Eq (DisjointGolombRulersRefutation.Core.allRange 1 5 (DisjointGolombRulersRefutation.Core.check10ForLg1g9g2 2 56 4 2))   Bool.true",
-      "DisjointGolombRulersRefutation.Certs.c10_2_56_4_2_p1": "Eq (DisjointGolombRulersRefutation.Core.allRange 6 17 (DisjointGolombRulersRefutation.Core.check10ForLg1g9g2 2 56 4 2))   Bool.true",
-      "DisjointGolombRulersRefutation.Certs.c10_2_56_4_3": "Eq (DisjointGolombRulersRefutation.Core.allRange 1 14 (DisjointGolombRulersRefutation.Core.check10ForLg1g9g2 2 56 4 3))   Bool.true",
-      "DisjointGolombRulersRefutation.Certs.c10_2_56_4_4": "Eq (DisjointGolombRulersRefutation.Core.allRange 1 11 (DisjointGolombRulersRefutation.Core.check10ForLg1g9g2 2 56 4 4))   Bool.true",
-      "DisjointGolombRulersRefutation.Certs.c10_2_56_4_5": "Eq (DisjointGolombRulersRefutation.Core.allRange 1 8 (DisjointGolombRulersRefutation.Core.check10ForLg1g9g2 2 56 4 5))   Bool.true",
-      "DisjointGolombRulersRefutation.Certs.c10_2_56_4_6": "Eq (DisjointGolombRulersRefutation.Core.allRange 1 5 (DisjointGolombRulersRefutation.Core.check10ForLg1g9g2 2 56 4 6))   Bool.true",
-      "DisjointGolombRulersRefutation.Certs.c10_2_56_4_7": "Eq (DisjointGolombRulersRefutation.Core.allRange 1 2 (DisjointGolombRulersRefutation.Core.check10ForLg1g9g2 2 56 4 7))   Bool.true",
-      "DisjointGolombRulersRefutation.Certs.c10_2_56_5_1": "Eq (DisjointGolombRulersRefutation.Core.allRange 1 17 (DisjointGolombRulersRefutation.Core.check10ForLg1g9g2 2 56 5 1))   Bool.true",
-      "DisjointGolombRulersRefutation.Certs.c10_2_56_5_2": "Eq (DisjointGolombRulersRefutation.Core.allRange 1 14 (DisjointGolombRulersRefutation.Core.check10ForLg1g9g2 2 56 5 2))   Bool.true",
-      "DisjointGolombRulersRefutation.Certs.c10_2_56_5_3": "Eq (DisjointGolombRulersRefutation.Core.allRange 1 11 (DisjointGolombRulersRefutation.Core.check10ForLg1g9g2 2 56 5 3))   Bool.true",
-      "DisjointGolombRulersRefutation.Certs.c10_2_56_5_4": "Eq (DisjointGolombRulersRefutation.Core.allRange 1 8 (DisjointGolombRulersRefutation.Core.check10ForLg1g9g2 2 56 5 4))   Bool.true",
-      "DisjointGolombRulersRefutation.Certs.c10_2_56_5_5": "Eq (DisjointGolombRulersRefutation.Core.allRange 1 5 (DisjointGolombRulersRefutation.Core.check10ForLg1g9g2 2 56 5 5))   Bool.true",
-      "DisjointGolombRulersRefutation.Certs.c10_2_56_5_6": "Eq (DisjointGolombRulersRefutation.Core.allRange 1 2 (DisjointGolombRulersRefutation.Core.check10ForLg1g9g2 2 56 5 6))   Bool.true",
-      "DisjointGolombRulersRefutation.Certs.c10_2_56_6_1": "Eq (DisjointGolombRulersRefutation.Core.allRange 1 14 (DisjointGolombRulersRefutation.Core.check10ForLg1g9g2 2 56 6 1))   Bool.true",
-      "DisjointGolombRulersRefutation.Certs.c10_2_56_6_2": "Eq (DisjointGolombRulersRefutation.Core.allRange 1 11 (DisjointGolombRulersRefutation.Core.check10ForLg1g9g2 2 56 6 2))   Bool.true",
-      "DisjointGolombRulersRefutation.Certs.c10_2_56_6_3": "Eq (DisjointGolombRulersRefutation.Core.allRange 1 8 (DisjointGolombRulersRefutation.Core.check10ForLg1g9g2 2 56 6 3))   Bool.true",
-      "DisjointGolombRulersRefutation.Certs.c10_2_56_6_4": "Eq (DisjointGolombRulersRefutation.Core.allRange 1 5 (DisjointGolombRulersRefutation.Core.check10ForLg1g9g2 2 56 6 4))   Bool.true",
-      "DisjointGolombRulersRefutation.Certs.c10_2_56_6_5": "Eq (DisjointGolombRulersRefutation.Core.allRange 1 2 (DisjointGolombRulersRefutation.Core.check10ForLg1g9g2 2 56 6 5))   Bool.true",
-      "DisjointGolombRulersRefutation.Certs.c10_2_56_7_1": "Eq (DisjointGolombRulersRefutation.Core.allRange 1 11 (DisjointGolombRulersRefutation.Core.check10ForLg1g9g2 2 56 7 1))   Bool.true",
-      "DisjointGolombRulersRefutation.Certs.c10_2_56_7_2": "Eq (DisjointGolombRulersRefutation.Core.allRange 1 8 (DisjointGolombRulersRefutation.Core.check10ForLg1g9g2 2 56 7 2))   Bool.true",
-      "DisjointGolombRulersRefutation.Certs.c10_2_56_7_3": "Eq (DisjointGolombRulersRefutation.Core.allRange 1 5 (DisjointGolombRulersRefutation.Core.check10ForLg1g9g2 2 56 7 3))   Bool.true",
-      "DisjointGolombRulersRefutation.Certs.c10_2_56_7_4": "Eq (DisjointGolombRulersRefutation.Core.allRange 1 2 (DisjointGolombRulersRefutation.Core.check10ForLg1g9g2 2 56 7 4))   Bool.true",
-      "DisjointGolombRulersRefutation.Certs.c10_2_56_8_1": "Eq (DisjointGolombRulersRefutation.Core.allRange 1 8 (DisjointGolombRulersRefutation.Core.check10ForLg1g9g2 2 56 8 1))   Bool.true",
-      "DisjointGolombRulersRefutation.Certs.c10_2_56_8_2": "Eq (DisjointGolombRulersRefutation.Core.allRange 1 5 (DisjointGolombRulersRefutation.Core.check10ForLg1g9g2 2 56 8 2))   Bool.true",
-      "DisjointGolombRulersRefutation.Certs.c10_2_56_8_3": "Eq (DisjointGolombRulersRefutation.Core.allRange 1 2 (DisjointGolombRulersRefutation.Core.check10ForLg1g9g2 2 56 8 3))   Bool.true",
-      "DisjointGolombRulersRefutation.Certs.c10_2_56_9_1": "Eq (DisjointGolombRulersRefutation.Core.allRange 1 5 (DisjointGolombRulersRefutation.Core.check10ForLg1g9g2 2 56 9 1))   Bool.true",
-      "DisjointGolombRulersRefutation.Certs.c10_2_56_9_2": "Eq (DisjointGolombRulersRefutation.Core.allRange 1 2 (DisjointGolombRulersRefutation.Core.check10ForLg1g9g2 2 56 9 2))   Bool.true",
-      "DisjointGolombRulersRefutation.Certs.c10_2_57_1_10": "Eq (DisjointGolombRulersRefutation.Core.allRange 1 8 (DisjointGolombRulersRefutation.Core.check10ForLg1g9g2 2 57 1 10))   Bool.true",
-      "DisjointGolombRulersRefutation.Certs.c10_2_57_1_11": "Eq (DisjointGolombRulersRefutation.Core.allRange 1 5 (DisjointGolombRulersRefutation.Core.check10ForLg1g9g2 2 57 1 11))   Bool.true",
-      "DisjointGolombRulersRefutation.Certs.c10_2_57_1_12": "Eq (DisjointGolombRulersRefutation.Core.allRange 1 2 (DisjointGolombRulersRefutation.Core.check10ForLg1g9g2 2 57 1 12))   Bool.true",
-      "DisjointGolombRulersRefutation.Certs.c10_2_57_1_2": "Eq (DisjointGolombRulersRefutation.Core.allRange 1 32 (DisjointGolombRulersRefutation.Core.check10ForLg1g9g2 2 57 1 2))   Bool.true",
-      "DisjointGolombRulersRefutation.Certs.c10_2_57_1_3_p0": "Eq (DisjointGolombRulersRefutation.Core.allRange 1 4 (DisjointGolombRulersRefutation.Core.check10ForLg1g9g2 2 57 1 3))   Bool.true",
-      "DisjointGolombRulersRefutation.Certs.c10_2_57_1_3_p1": "Eq (DisjointGolombRulersRefutation.Core.allRange 5 5 (DisjointGolombRulersRefutation.Core.check10ForLg1g9g2 2 57 1 3))   Bool.true",
-      "DisjointGolombRulersRefutation.Certs.c10_2_57_1_3_p2": "Eq (DisjointGolombRulersRefutation.Core.allRange 6 6 (DisjointGolombRulersRefutation.Core.check10ForLg1g9g2 2 57 1 3))   Bool.true",
-      "DisjointGolombRulersRefutation.Certs.c10_2_57_1_3_p3": "Eq (DisjointGolombRulersRefutation.Core.allRange 7 7 (DisjointGolombRulersRefutation.Core.check10ForLg1g9g2 2 57 1 3))   Bool.true",
-      "DisjointGolombRulersRefutation.Certs.c10_2_57_1_3_p4": "Eq (DisjointGolombRulersRefutation.Core.allRange 8 8 (DisjointGolombRulersRefutation.Core.check10ForLg1g9g2 2 57 1 3))   Bool.true",
-      "DisjointGolombRulersRefutation.Certs.c10_2_57_1_3_p5": "Eq (DisjointGolombRulersRefutation.Core.allRange 9 9 (DisjointGolombRulersRefutation.Core.check10ForLg1g9g2 2 57 1 3))   Bool.true",
-      "DisjointGolombRulersRefutation.Certs.c10_2_57_1_3_p6": "Eq (DisjointGolombRulersRefutation.Core.allRange 10 11 (DisjointGolombRulersRefutation.Core.check10ForLg1g9g2 2 57 1 3))   Bool.true",
-      "DisjointGolombRulersRefutation.Certs.c10_2_57_1_3_p7": "Eq (DisjointGolombRulersRefutation.Core.allRange 12 14 (DisjointGolombRulersRefutation.Core.check10ForLg1g9g2 2 57 1 3))   Bool.true",
-      "DisjointGolombRulersRefutation.Certs.c10_2_57_1_3_p8": "Eq (DisjointGolombRulersRefutation.Core.allRange 15 29 (DisjointGolombRulersRefutation.Core.check10ForLg1g9g2 2 57 1 3))   Bool.true",
-      "DisjointGolombRulersRefutation.Certs.c10_2_57_1_4_p0": "Eq (DisjointGolombRulersRefutation.Core.allRange 1 2 (DisjointGolombRulersRefutation.Core.check10ForLg1g9g2 2 57 1 4))   Bool.true",
-      "DisjointGolombRulersRefutation.Certs.c10_2_57_1_4_p1": "Eq (DisjointGolombRulersRefutation.Core.allRange 3 5 (DisjointGolombRulersRefutation.Core.check10ForLg1g9g2 2 57 1 4))   Bool.true",
-      "DisjointGolombRulersRefutation.Certs.c10_2_57_1_4_p2": "Eq (DisjointGolombRulersRefutation.Core.allRange 6 6 (DisjointGolombRulersRefutation.Core.check10ForLg1g9g2 2 57 1 4))   Bool.true",
-      "DisjointGolombRulersRefutation.Certs.c10_2_57_1_4_p3": "Eq (DisjointGolombRulersRefutation.Core.allRange 7 7 (DisjointGolombRulersRefutation.Core.check10ForLg1g9g2 2 57 1 4))   Bool.true",
-      "DisjointGolombRulersRefutation.Certs.c10_2_57_1_4_p4": "Eq (DisjointGolombRulersRefutation.Core.allRange 8 9 (DisjointGolombRulersRefutation.Core.check10ForLg1g9g2 2 57 1 4))   Bool.true",
-      "DisjointGolombRulersRefutation.Certs.c10_2_57_1_4_p5": "Eq (DisjointGolombRulersRefutation.Core.allRange 10 12 (DisjointGolombRulersRefutation.Core.check10ForLg1g9g2 2 57 1 4))   Bool.true",
-      "DisjointGolombRulersRefutation.Certs.c10_2_57_1_4_p6": "Eq (DisjointGolombRulersRefutation.Core.allRange 13 26 (DisjointGolombRulersRefutation.Core.check10ForLg1g9g2 2 57 1 4))   Bool.true",
-      "DisjointGolombRulersRefutation.Certs.c10_2_57_1_5_p0": "Eq (DisjointGolombRulersRefutation.Core.allRange 1 2 (DisjointGolombRulersRefutation.Core.check10ForLg1g9g2 2 57 1 5))   Bool.true",
-      "DisjointGolombRulersRefutation.Certs.c10_2_57_1_5_p1": "Eq (DisjointGolombRulersRefutation.Core.allRange 3 5 (DisjointGolombRulersRefutation.Core.check10ForLg1g9g2 2 57 1 5))   Bool.true",
-      "DisjointGolombRulersRefutation.Certs.c10_2_57_1_5_p2": "Eq (DisjointGolombRulersRefutation.Core.allRange 6 8 (DisjointGolombRulersRefutation.Core.check10ForLg1g9g2 2 57 1 5))   Bool.true",
-      "DisjointGolombRulersRefutation.Certs.c10_2_57_1_5_p3": "Eq (DisjointGolombRulersRefutation.Core.allRange 9 23 (DisjointGolombRulersRefutation.Core.check10ForLg1g9g2 2 57 1 5))   Bool.true",
-      "DisjointGolombRulersRefutation.Certs.c10_2_57_1_6_p0": "Eq (DisjointGolombRulersRefutation.Core.allRange 1 2 (DisjointGolombRulersRefutation.Core.check10ForLg1g9g2 2 57 1 6))   Bool.true",
-      "DisjointGolombRulersRefutation.Certs.c10_2_57_1_6_p1": "Eq (DisjointGolombRulersRefutation.Core.allRange 3 3 (DisjointGolombRulersRefutation.Core.check10ForLg1g9g2 2 57 1 6))   Bool.true",
-      "DisjointGolombRulersRefutation.Certs.c10_2_57_1_6_p2": "Eq (DisjointGolombRulersRefutation.Core.allRange 4 10 (DisjointGolombRulersRefutation.Core.check10ForLg1g9g2 2 57 1 6))   Bool.true",
-      "DisjointGolombRulersRefutation.Certs.c10_2_57_1_6_p3": "Eq (DisjointGolombRulersRefutation.Core.allRange 11 20 (DisjointGolombRulersRefutation.Core.check10ForLg1g9g2 2 57 1 6))   Bool.true",
-      "DisjointGolombRulersRefutation.Certs.c10_2_57_1_7_p0": "Eq (DisjointGolombRulersRefutation.Core.allRange 1 3 (DisjointGolombRulersRefutation.Core.check10ForLg1g9g2 2 57 1 7))   Bool.true",
-      "DisjointGolombRulersRefutation.Certs.c10_2_57_1_7_p1": "Eq (DisjointGolombRulersRefutation.Core.allRange 4 17 (DisjointGolombRulersRefutation.Core.check10ForLg1g9g2 2 57 1 7))   Bool.true",
-      "DisjointGolombRulersRefutation.Certs.c10_2_57_1_8": "Eq (DisjointGolombRulersRefutation.Core.allRange 1 14 (DisjointGolombRulersRefutation.Core.check10ForLg1g9g2 2 57 1 8))   Bool.true",
-      "DisjointGolombRulersRefutation.Certs.c10_2_57_1_9": "Eq (DisjointGolombRulersRefutation.Core.allRange 1 11 (DisjointGolombRulersRefutation.Core.check10ForLg1g9g2 2 57 1 9))   Bool.true",
-      "DisjointGolombRulersRefutation.Certs.c10_2_57_2_10": "Eq (DisjointGolombRulersRefutation.Core.allRange 1 5 (DisjointGolombRulersRefutation.Core.check10ForLg1g9g2 2 57 2 10))   Bool.true",
-      "DisjointGolombRulersRefutation.Certs.c10_2_57_2_11": "Eq (DisjointGolombRulersRefutation.Core.allRange 1 2 (DisjointGolombRulersRefutation.Core.check10ForLg1g9g2 2 57 2 11))   Bool.true",
-      "DisjointGolombRulersRefutation.Certs.c10_2_57_2_3": "Eq (DisjointGolombRulersRefutation.Core.allRange 1 26 (DisjointGolombRulersRefutation.Core.check10ForLg1g9g2 2 57 2 3))   Bool.true",
-      "DisjointGolombRulersRefutation.Certs.c10_2_57_2_4": "Eq (DisjointGolombRulersRefutation.Core.allRange 1 23 (DisjointGolombRulersRefutation.Core.check10ForLg1g9g2 2 57 2 4))   Bool.true",
-      "DisjointGolombRulersRefutation.Certs.c10_2_57_2_5": "Eq (DisjointGolombRulersRefutation.Core.allRange 1 20 (DisjointGolombRulersRefutation.Core.check10ForLg1g9g2 2 57 2 5))   Bool.true",
-      "DisjointGolombRulersRefutation.Certs.c10_2_57_2_6": "Eq (DisjointGolombRulersRefutation.Core.allRange 1 17 (DisjointGolombRulersRefutation.Core.check10ForLg1g9g2 2 57 2 6))   Bool.true",
-      "DisjointGolombRulersRefutation.Certs.c10_2_57_2_7": "Eq (DisjointGolombRulersRefutation.Core.allRange 1 14 (DisjointGolombRulersRefutation.Core.check10ForLg1g9g2 2 57 2 7))   Bool.true",
-      "DisjointGolombRulersRefutation.Certs.c10_2_57_2_8": "Eq (DisjointGolombRulersRefutation.Core.allRange 1 11 (DisjointGolombRulersRefutation.Core.check10ForLg1g9g2 2 57 2 8))   Bool.true",
-      "DisjointGolombRulersRefutation.Certs.c10_2_57_2_9": "Eq (DisjointGolombRulersRefutation.Core.allRange 1 8 (DisjointGolombRulersRefutation.Core.check10ForLg1g9g2 2 57 2 9))   Bool.true",
-      "DisjointGolombRulersRefutation.Certs.c10_2_57_3_10": "Eq (DisjointGolombRulersRefutation.Core.allRange 1 2 (DisjointGolombRulersRefutation.Core.check10ForLg1g9g2 2 57 3 10))   Bool.true",
-      "DisjointGolombRulersRefutation.Certs.c10_2_57_3_4_p0": "Eq (DisjointGolombRulersRefutation.Core.allRange 1 5 (DisjointGolombRulersRefutation.Core.check10ForLg1g9g2 2 57 3 4))   Bool.true",
-      "DisjointGolombRulersRefutation.Certs.c10_2_57_3_4_p1": "Eq (DisjointGolombRulersRefutation.Core.allRange 6 9 (DisjointGolombRulersRefutation.Core.check10ForLg1g9g2 2 57 3 4))   Bool.true",
-      "DisjointGolombRulersRefutation.Certs.c10_2_57_3_4_p2": "Eq (DisjointGolombRulersRefutation.Core.allRange 10 20 (DisjointGolombRulersRefutation.Core.check10ForLg1g9g2 2 57 3 4))   Bool.true",
-      "DisjointGolombRulersRefutation.Certs.c10_2_57_3_5_p0": "Eq (DisjointGolombRulersRefutation.Core.allRange 1 5 (DisjointGolombRulersRefutation.Core.check10ForLg1g9g2 2 57 3 5))   Bool.true",
-      "DisjointGolombRulersRefutation.Certs.c10_2_57_3_5_p1": "Eq (DisjointGolombRulersRefutation.Core.allRange 6 17 (DisjointGolombRulersRefutation.Core.check10ForLg1g9g2 2 57 3 5))   Bool.true",
-      "DisjointGolombRulersRefutation.Certs.c10_2_57_3_6_p0": "Eq (DisjointGolombRulersRefutation.Core.allRange 1 8 (DisjointGolombRulersRefutation.Core.check10ForLg1g9g2 2 57 3 6))   Bool.true",
-      "DisjointGolombRulersRefutation.Certs.c10_2_57_3_6_p1": "Eq (DisjointGolombRulersRefutation.Core.allRange 9 14 (DisjointGolombRulersRefutation.Core.check10ForLg1g9g2 2 57 3 6))   Bool.true",
-      "DisjointGolombRulersRefutation.Certs.c10_2_57_3_7": "Eq (DisjointGolombRulersRefutation.Core.allRange 1 11 (DisjointGolombRulersRefutation.Core.check10ForLg1g9g2 2 57 3 7))   Bool.true",
-      "DisjointGolombRulersRefutation.Certs.c10_2_57_3_8": "Eq (DisjointGolombRulersRefutation.Core.allRange 1 8 (DisjointGolombRulersRefutation.Core.check10ForLg1g9g2 2 57 3 8))   Bool.true",
-      "DisjointGolombRulersRefutation.Certs.c10_2_57_3_9": "Eq (DisjointGolombRulersRefutation.Core.allRange 1 5 (DisjointGolombRulersRefutation.Core.check10ForLg1g9g2 2 57 3 9))   Bool.true",
-      "DisjointGolombRulersRefutation.Certs.c10_2_57_4_5": "Eq (DisjointGolombRulersRefutation.Core.allRange 1 14 (DisjointGolombRulersRefutation.Core.check10ForLg1g9g2 2 57 4 5))   Bool.true",
-      "DisjointGolombRulersRefutation.Certs.c10_2_57_4_6": "Eq (DisjointGolombRulersRefutation.Core.allRange 1 11 (DisjointGolombRulersRefutation.Core.check10ForLg1g9g2 2 57 4 6))   Bool.true",
-      "DisjointGolombRulersRefutation.Certs.c10_2_57_4_7": "Eq (DisjointGolombRulersRefutation.Core.allRange 1 8 (DisjointGolombRulersRefutation.Core.check10ForLg1g9g2 2 57 4 7))   Bool.true",
-      "DisjointGolombRulersRefutation.Certs.c10_2_57_4_8": "Eq (DisjointGolombRulersRefutation.Core.allRange 1 5 (DisjointGolombRulersRefutation.Core.check10ForLg1g9g2 2 57 4 8))   Bool.true",
-      "DisjointGolombRulersRefutation.Certs.c10_2_57_4_9": "Eq (DisjointGolombRulersRefutation.Core.allRange 1 2 (DisjointGolombRulersRefutation.Core.check10ForLg1g9g2 2 57 4 9))   Bool.true",
-      "DisjointGolombRulersRefutation.Certs.c10_2_57_5_6": "Eq (DisjointGolombRulersRefutation.Core.allRange 1 8 (DisjointGolombRulersRefutation.Core.check10ForLg1g9g2 2 57 5 6))   Bool.true",
-      "DisjointGolombRulersRefutation.Certs.c10_2_57_5_7": "Eq (DisjointGolombRulersRefutation.Core.allRange 1 5 (DisjointGolombRulersRefutation.Core.check10ForLg1g9g2 2 57 5 7))   Bool.true",
-      "DisjointGolombRulersRefutation.Certs.c10_2_57_5_8": "Eq (DisjointGolombRulersRefutation.Core.allRange 1 2 (DisjointGolombRulersRefutation.Core.check10ForLg1g9g2 2 57 5 8))   Bool.true",
-      "DisjointGolombRulersRefutation.Certs.c10_2_57_6_7": "Eq (DisjointGolombRulersRefutation.Core.allRange 1 2 (DisjointGolombRulersRefutation.Core.check10ForLg1g9g2 2 57 6 7))   Bool.true",
-      "DisjointGolombRulersRefutation.Certs.cert10_55_all": "∀ {L g1 g9 g2 : Nat},   instLENat.le 55 L →     instLENat.le L 55 →       instLENat.le 1 g1 →         instLENat.le 1 g9 →           instLTNat.lt g1 g9 →             instLENat.le (instHAdd.hAdd g1 g9) (instHSub.hSub (instHMul.hMul 3 L) 153) →               instLTNat.lt (instHAdd.hAdd g1 g9) L →                 instLENat.le (instHAdd.hAdd (instHMul.hMul 3 (instHAdd.hAdd g1 g9)) 2)                     (instHSub.hSub (instHMul.hMul 6 L) 300) →                   instLENat.le 1 g2 →                     instLENat.le (instHAdd.hAdd g2 1)                         (instHSub.hSub (instHSub.hSub (instHMul.hMul 6 L) 300)                           (instHMul.hMul 3 (instHAdd.hAdd g1 g9))) →                       instLENat.le (instHAdd.hAdd g2 1)                           (instHSub.hSub (instHMul.hMul 3 (instHSub.hSub (instHSub.hSub L g9) g1)) 91) →                         Eq (DisjointGolombRulersRefutation.Core.check10ForLg1g9g2 1 L g1 g9 g2) Bool.true",
-      "DisjointGolombRulersRefutation.Certs.cert10_56_all": "∀ {L g1 g9 g2 : Nat},   instLENat.le 56 L →     instLENat.le L 56 →       instLENat.le 1 g1 →         instLENat.le 1 g9 →           instLENat.le (instHAdd.hAdd g1 g9) (instHSub.hSub (instHMul.hMul 3 L) 153) →             instLTNat.lt (instHAdd.hAdd g1 g9) L →               instLENat.le (instHAdd.hAdd (instHMul.hMul 3 (instHAdd.hAdd g1 g9)) 2)                   (instHSub.hSub (instHMul.hMul 6 L) 300) →                 instLENat.le 1 g2 →                   instLENat.le (instHAdd.hAdd g2 1)                       (instHSub.hSub (instHSub.hSub (instHMul.hMul 6 L) 300) (instHMul.hMul 3 (instHAdd.hAdd g1 g9))) →                     instLENat.le (instHAdd.hAdd g2 1)                         (instHSub.hSub (instHMul.hMul 3 (instHSub.hSub (instHSub.hSub L g9) g1)) 91) →                       Eq (DisjointGolombRulersRefutation.Core.check10ForLg1g9g2 2 L g1 g9 g2) Bool.true",
-      "DisjointGolombRulersRefutation.Certs.cert10_57_all": "∀ {L g1 g9 g2 : Nat},   instLENat.le 57 L →     instLENat.le L 57 →       instLENat.le 1 g1 →         instLENat.le 1 g9 →           instLTNat.lt g1 g9 →             instLENat.le (instHAdd.hAdd g1 g9) (instHSub.hSub (instHMul.hMul 3 L) 153) →               instLTNat.lt (instHAdd.hAdd g1 g9) L →                 instLENat.le (instHAdd.hAdd (instHMul.hMul 3 (instHAdd.hAdd g1 g9)) 2)                     (instHSub.hSub (instHMul.hMul 6 L) 300) →                   instLENat.le 1 g2 →                     instLENat.le (instHAdd.hAdd g2 1)                         (instHSub.hSub (instHSub.hSub (instHMul.hMul 6 L) 300)                           (instHMul.hMul 3 (instHAdd.hAdd g1 g9))) →                       instLENat.le (instHAdd.hAdd g2 1)                           (instHSub.hSub (instHMul.hMul 3 (instHSub.hSub (instHSub.hSub L g9) g1)) 91) →                         Eq (DisjointGolombRulersRefutation.Core.check10ForLg1g9g2 2 L g1 g9 g2) Bool.true",
-      "DisjointGolombRulersRefutation.Certs.cert10_le54_all": "∀ {L g1 g9 g2 : Nat},   instLENat.le 52 L →     instLENat.le L 54 →       instLENat.le 1 g1 →         instLENat.le 1 g9 →           instLTNat.lt g1 g9 →             instLENat.le (instHAdd.hAdd g1 g9) (instHSub.hSub (instHMul.hMul 3 L) 153) →               instLTNat.lt (instHAdd.hAdd g1 g9) L →                 instLENat.le (instHAdd.hAdd (instHMul.hMul 3 (instHAdd.hAdd g1 g9)) 2)                     (instHSub.hSub (instHMul.hMul 6 L) 300) →                   instLENat.le 1 g2 →                     instLENat.le (instHAdd.hAdd g2 1)                         (instHSub.hSub (instHSub.hSub (instHMul.hMul 6 L) 300)                           (instHMul.hMul 3 (instHAdd.hAdd g1 g9))) →                       instLENat.le (instHAdd.hAdd g2 1)                           (instHSub.hSub (instHMul.hMul 3 (instHSub.hSub (instHSub.hSub L g9) g1)) 91) →                         Eq (DisjointGolombRulersRefutation.Core.check10ForLg1g9g2 0 L g1 g9 g2) Bool.true",
-      "DisjointGolombRulersRefutation.Certs.certA_42_1": "Eq (DisjointGolombRulersRefutation.Core.checkAForLg1 42 1) Bool.true",
-      "DisjointGolombRulersRefutation.Certs.certA_42_2": "Eq (DisjointGolombRulersRefutation.Core.checkAForLg1 42 2) Bool.true",
-      "DisjointGolombRulersRefutation.Certs.certA_43_1": "Eq (DisjointGolombRulersRefutation.Core.checkAForLg1 43 1) Bool.true",
-      "DisjointGolombRulersRefutation.Certs.certA_43_2": "Eq (DisjointGolombRulersRefutation.Core.checkAForLg1 43 2) Bool.true",
-      "DisjointGolombRulersRefutation.Certs.certA_43_3": "Eq (DisjointGolombRulersRefutation.Core.checkAForLg1 43 3) Bool.true",
-      "DisjointGolombRulersRefutation.Certs.certA_43_4": "Eq (DisjointGolombRulersRefutation.Core.checkAForLg1 43 4) Bool.true",
-      "DisjointGolombRulersRefutation.Certs.certA_44_1_2a": "Eq (DisjointGolombRulersRefutation.Core.allRange 1 6 (DisjointGolombRulersRefutation.Core.checkAForLg1g8g2 44 1 2))   Bool.true",
-      "DisjointGolombRulersRefutation.Certs.certA_44_1_2b": "Eq (DisjointGolombRulersRefutation.Core.allRange 7 25 (DisjointGolombRulersRefutation.Core.checkAForLg1g8g2 44 1 2))   Bool.true",
-      "DisjointGolombRulersRefutation.Certs.certA_44_1_3": "Eq (DisjointGolombRulersRefutation.Core.checkAForLg1g8 44 1 3) Bool.true",
-      "DisjointGolombRulersRefutation.Certs.certA_44_1_4": "Eq (DisjointGolombRulersRefutation.Core.checkAForLg1g8 44 1 4) Bool.true",
-      "DisjointGolombRulersRefutation.Certs.certA_44_1_rest": "Eq (DisjointGolombRulersRefutation.Core.allRange 5 11 (DisjointGolombRulersRefutation.Core.checkAForLg1g8 44 1))   Bool.true",
-      "DisjointGolombRulersRefutation.Certs.certA_44_2_3": "Eq (DisjointGolombRulersRefutation.Core.checkAForLg1g8 44 2 3) Bool.true",
-      "DisjointGolombRulersRefutation.Certs.certA_44_2_rest": "Eq (DisjointGolombRulersRefutation.Core.allRange 4 10 (DisjointGolombRulersRefutation.Core.checkAForLg1g8 44 2))   Bool.true",
-      "DisjointGolombRulersRefutation.Certs.certA_44_3": "Eq (DisjointGolombRulersRefutation.Core.checkAForLg1 44 3) Bool.true",
-      "DisjointGolombRulersRefutation.Certs.certA_44_4": "Eq (DisjointGolombRulersRefutation.Core.checkAForLg1 44 4) Bool.true",
-      "DisjointGolombRulersRefutation.Certs.certA_44_5": "Eq (DisjointGolombRulersRefutation.Core.checkAForLg1 44 5) Bool.true",
-      "DisjointGolombRulersRefutation.Certs.certA_all": "∀ {L g1 g8 g2 : Nat},   instLENat.le 42 L →     instLENat.le L 44 →       instLENat.le 1 g1 →         instLTNat.lt g1 g8 →           instLENat.le (instHAdd.hAdd g1 g8) (instHSub.hSub (instHMul.hMul 3 L) 120) →             instLENat.le 1 g2 →               instLENat.le (instHAdd.hAdd g2 1)                   (instHSub.hSub (instHSub.hSub (instHMul.hMul 6 L) 231) (instHMul.hMul 3 (instHAdd.hAdd g1 g8))) →                 Eq (DisjointGolombRulersRefutation.Core.checkAForLg1g8g2 L g1 g8 g2) Bool.true",
-      "DisjointGolombRulersRefutation.Certs.certB_10": "Eq (DisjointGolombRulersRefutation.Core.checkBForG1 10) Bool.true",
-      "DisjointGolombRulersRefutation.Certs.certB_11": "Eq (DisjointGolombRulersRefutation.Core.checkBForG1 11) Bool.true",
-      "DisjointGolombRulersRefutation.Certs.certB_12": "Eq (DisjointGolombRulersRefutation.Core.checkBForG1 12) Bool.true",
-      "DisjointGolombRulersRefutation.Certs.certB_13": "Eq (DisjointGolombRulersRefutation.Core.checkBForG1 13) Bool.true",
-      "DisjointGolombRulersRefutation.Certs.certB_14": "Eq (DisjointGolombRulersRefutation.Core.checkBForG1 14) Bool.true",
-      "DisjointGolombRulersRefutation.Certs.certB_4": "Eq (DisjointGolombRulersRefutation.Core.checkBForG1 4) Bool.true",
-      "DisjointGolombRulersRefutation.Certs.certB_5": "Eq (DisjointGolombRulersRefutation.Core.checkBForG1 5) Bool.true",
-      "DisjointGolombRulersRefutation.Certs.certB_6": "Eq (DisjointGolombRulersRefutation.Core.checkBForG1 6) Bool.true",
-      "DisjointGolombRulersRefutation.Certs.certB_7": "Eq (DisjointGolombRulersRefutation.Core.checkBForG1 7) Bool.true",
-      "DisjointGolombRulersRefutation.Certs.certB_8": "Eq (DisjointGolombRulersRefutation.Core.checkBForG1 8) Bool.true",
-      "DisjointGolombRulersRefutation.Certs.certB_9": "Eq (DisjointGolombRulersRefutation.Core.checkBForG1 9) Bool.true",
-      "DisjointGolombRulersRefutation.Certs.certB_all": "∀ {g1 g8 : Nat},   instLENat.le 4 g1 →     instLENat.le 1 g8 →       instLENat.le (instHAdd.hAdd g1 g8) 15 → Eq (DisjointGolombRulersRefutation.Core.checkBForG1g8 g1 g8) Bool.true",
-      "DisjointGolombRulersRefutation.Core.absDiff_comm": "∀ (a b : Nat), Eq (DisjointGolombRulersRefutation.Core.absDiff a b) (DisjointGolombRulersRefutation.Core.absDiff b a)",
-      "DisjointGolombRulersRefutation.Core.absDiff_eq_sub": "∀ {a b : Nat}, instLENat.le a b → Eq (DisjointGolombRulersRefutation.Core.absDiff a b) (instHSub.hSub b a)",
-      "DisjointGolombRulersRefutation.Core.addMark_aux": "∀ {S : Set Nat},   DisjointGolombRulersRefutation.IsSidon S →     ∀ {x : Nat},       Set.instMembership.mem S x →         ∀ (rem : List Nat) (u : Nat) (P : Nat → Prop),           rem.Nodup →             (∀ (m : Nat), List.instMembership.mem rem m → Set.instMembership.mem S m) →               Not (List.instMembership.mem rem x) →                 (∀ (d : Nat), Iff (Eq (DisjointGolombRulersRefutation.Core.hasBit u d) Bool.true) (P d)) →                   (∀ (m : Nat),                       List.instMembership.mem rem m → Not (P (DisjointGolombRulersRefutation.Core.absDiff x m))) →                     Exists fun u' =>                       And (Eq (DisjointGolombRulersRefutation.Core.addMark x rem u) (Option.some u'))                         (∀ (d : Nat),                           Iff (Eq (DisjointGolombRulersRefutation.Core.hasBit u' d) Bool.true)                             (Or (P d)                               (Exists fun m =>                                 And (List.instMembership.mem rem m)                                   (Eq (DisjointGolombRulersRefutation.Core.absDiff x m) d))))",
-      "DisjointGolombRulersRefutation.Core.addMark_sound": "∀ {S : Set Nat},   DisjointGolombRulersRefutation.IsSidon S →     ∀ {ms : List Nat} {x u : Nat},       ms.Nodup →         (∀ (m : Nat), List.instMembership.mem ms m → Set.instMembership.mem S m) →           Set.instMembership.mem S x →             Not (List.instMembership.mem ms x) →               DisjointGolombRulersRefutation.Core.MaskExact ms u →                 Exists fun u' =>                   And (Eq (DisjointGolombRulersRefutation.Core.addMark x ms u) (Option.some u'))                     (DisjointGolombRulersRefutation.Core.MaskExact (List.cons x ms) u')",
-      "DisjointGolombRulersRefutation.Core.allRange_eq_true": "∀ {lo hi : Nat} {f : Nat → Bool},   Eq (DisjointGolombRulersRefutation.Core.allRange lo hi f) Bool.true →     ∀ {x : Nat}, instLENat.le lo x → instLENat.le x hi → Eq (f x) Bool.true",
-      "DisjointGolombRulersRefutation.Core.allRange_go_eq_true": "∀ (n cur : Nat) (f : Nat → Bool),   Eq (DisjointGolombRulersRefutation.Core.allRangeGo n cur f) Bool.true →     ∀ (x : Nat), instLENat.le cur x → instLTNat.lt x (instHAdd.hAdd cur n) → Eq (f x) Bool.true",
-      "DisjointGolombRulersRefutation.Core.hasBit_add_pow2": "∀ {u d : Nat},   Eq (DisjointGolombRulersRefutation.Core.hasBit u d) Bool.false →     ∀ (k : Nat),       Eq (DisjointGolombRulersRefutation.Core.hasBit (instHAdd.hAdd u (instHPow.hPow 2 d)) k)         ((instBEqOfDecidableEq.beq k d).or (DisjointGolombRulersRefutation.Core.hasBit u k))",
-      "DisjointGolombRulersRefutation.Core.hasBit_false_of_fresh": "∀ {S : Set Nat},   DisjointGolombRulersRefutation.IsSidon S →     ∀ {ms : List Nat} {u x y : Nat},       (∀ (m : Nat), List.instMembership.mem ms m → Set.instMembership.mem S m) →         DisjointGolombRulersRefutation.Core.MaskExact ms u →           Set.instMembership.mem S x →             Set.instMembership.mem S y →               Ne x y →                 Not (List.instMembership.mem ms x) →                   Eq (DisjointGolombRulersRefutation.Core.hasBit u (DisjointGolombRulersRefutation.Core.absDiff x y))                     Bool.false",
-      "DisjointGolombRulersRefutation.Core.hasBit_pow2": "∀ (L d : Nat), Eq (DisjointGolombRulersRefutation.Core.hasBit (instHPow.hPow 2 L) d) (instBEqOfDecidableEq.beq d L)",
-      "DisjointGolombRulersRefutation.Core.isSidon_of_listDiffs_nodup": "∀ {l : List Nat},   List.Pairwise (fun x1 x2 => instLTNat.lt x1 x2) l →     (DisjointGolombRulersRefutation.Core.listDiffs l).Nodup →       DisjointGolombRulersRefutation.IsSidon (Finset.instSetLike.coe l.toFinset)",
-      "DisjointGolombRulersRefutation.Core.listDiffs_nodup_inj": "∀ {l : List Nat},   List.Pairwise (fun x1 x2 => instLTNat.lt x1 x2) l →     (DisjointGolombRulersRefutation.Core.listDiffs l).Nodup →       ∀ {a b c d : Nat},         List.instMembership.mem l a →           List.instMembership.mem l b →             List.instMembership.mem l c →               List.instMembership.mem l d →                 instLTNat.lt a b → instLTNat.lt c d → Eq (instHSub.hSub b a) (instHSub.hSub d c) → And (Eq a c) (Eq b d)",
-      "DisjointGolombRulersRefutation.Core.maskExact_pair": "∀ {L : Nat},   instLTNat.lt 0 L →     DisjointGolombRulersRefutation.Core.MaskExact (List.cons 0 (List.cons L List.nil)) (instHPow.hPow 2 L)",
-      "DisjointGolombRulersRefutation.Core.mem_listDiffs_of_lt": "∀ {l : List Nat},   List.Pairwise (fun x1 x2 => instLTNat.lt x1 x2) l →     ∀ {a b : Nat},       List.instMembership.mem l a →         List.instMembership.mem l b →           instLTNat.lt a b →             List.instMembership.mem (DisjointGolombRulersRefutation.Core.listDiffs l) (instHSub.hSub b a)",
-      "DisjointGolombRulersRefutation.Core.sidon10_linear_bounds": "∀ {a : Fin 10 → Nat},   StrictMono a →     DisjointGolombRulersRefutation.IsSidon (Set.range a) →       Eq (a 0) 0 →         And (instLENat.le 31 (instHSub.hSub (a 8) (a 1)))           (And (instLENat.le 15 (instHSub.hSub (a 7) (a 2)))             (And (instLENat.le 6 (instHSub.hSub (a 6) (a 3)))               (And (instLENat.le 3 (instHAdd.hAdd (instHSub.hSub (a 1) (a 0)) (instHSub.hSub (a 9) (a 8))))                 (And                   (instLENat.le                     (instHAdd.hAdd (instHAdd.hAdd 153 (instHSub.hSub (a 1) (a 0))) (instHSub.hSub (a 9) (a 8)))                     (instHMul.hMul 3 (a 9)))                   (And                     (instLENat.le                       (instHAdd.hAdd                         (instHAdd.hAdd 300                           (instHMul.hMul 3 (instHAdd.hAdd (instHSub.hSub (a 1) (a 0)) (instHSub.hSub (a 9) (a 8)))))                         (instHAdd.hAdd (instHSub.hSub (a 2) (a 1)) (instHSub.hSub (a 8) (a 7))))                       (instHMul.hMul 6 (a 9)))                     (And                       (instLENat.le                         (instHAdd.hAdd                           (instHAdd.hAdd                             (instHAdd.hAdd 465                               (instHMul.hMul 6 (instHAdd.hAdd (instHSub.hSub (a 1) (a 0)) (instHSub.hSub (a 9) (a 8)))))                             (instHMul.hMul 3 (instHAdd.hAdd (instHSub.hSub (a 2) (a 1)) (instHSub.hSub (a 8) (a 7)))))                           (instHAdd.hAdd (instHSub.hSub (a 3) (a 2)) (instHSub.hSub (a 7) (a 6))))                         (instHMul.hMul 10 (a 9)))                       (And                         (instLENat.le                           (instHAdd.hAdd                             (instHAdd.hAdd                               (instHAdd.hAdd                                 (instHAdd.hAdd 630                                   (instHMul.hMul 10                                     (instHAdd.hAdd (instHSub.hSub (a 1) (a 0)) (instHSub.hSub (a 9) (a 8)))))                                 (instHMul.hMul 6                                   (instHAdd.hAdd (instHSub.hSub (a 2) (a 1)) (instHSub.hSub (a 8) (a 7)))))                               (instHMul.hMul 3 (instHAdd.hAdd (instHSub.hSub (a 3) (a 2)) (instHSub.hSub (a 7) (a 6)))))                             (instHAdd.hAdd (instHSub.hSub (a 4) (a 3)) (instHSub.hSub (a 6) (a 5))))                           (instHMul.hMul 15 (a 9)))                         (And                           (instLENat.le                             (instHAdd.hAdd 91 (instHAdd.hAdd (instHSub.hSub (a 2) (a 1)) (instHSub.hSub (a 8) (a 7))))                             (instHMul.hMul 3 (instHSub.hSub (a 8) (a 1))))                           (And                             (instLENat.le                               (instHAdd.hAdd                                 (instHAdd.hAdd 171                                   (instHMul.hMul 3                                     (instHAdd.hAdd (instHSub.hSub (a 2) (a 1)) (instHSub.hSub (a 8) (a 7)))))                                 (instHAdd.hAdd (instHSub.hSub (a 3) (a 2)) (instHSub.hSub (a 7) (a 6))))                               (instHMul.hMul 6 (instHSub.hSub (a 8) (a 1))))                             (And                               (instLENat.le                                 (instHAdd.hAdd                                   (instHAdd.hAdd                                     (instHAdd.hAdd 253                                       (instHMul.hMul 6                                         (instHAdd.hAdd (instHSub.hSub (a 2) (a 1)) (instHSub.hSub (a 8) (a 7)))))                                     (instHMul.hMul 3                                       (instHAdd.hAdd (instHSub.hSub (a 3) (a 2)) (instHSub.hSub (a 7) (a 6)))))                                   (instHAdd.hAdd (instHSub.hSub (a 4) (a 3)) (instHSub.hSub (a 6) (a 5))))                                 (instHMul.hMul 10 (instHSub.hSub (a 8) (a 1))))                               (And                                 (instLENat.le                                   (instHAdd.hAdd 45                                     (instHAdd.hAdd (instHSub.hSub (a 3) (a 2)) (instHSub.hSub (a 7) (a 6))))                                   (instHMul.hMul 3 (instHSub.hSub (a 7) (a 2))))                                 (instLENat.le                                   (instHAdd.hAdd                                     (instHAdd.hAdd 78                                       (instHMul.hMul 3                                         (instHAdd.hAdd (instHSub.hSub (a 3) (a 2)) (instHSub.hSub (a 7) (a 6)))))                                     (instHAdd.hAdd (instHSub.hSub (a 4) (a 3)) (instHSub.hSub (a 6) (a 5))))                                   (instHMul.hMul 6 (instHSub.hSub (a 7) (a 2)))))))))))))))",
-      "DisjointGolombRulersRefutation.Core.sidon9_linear_bounds": "∀ {a : Fin 9 → Nat},   StrictMono a →     DisjointGolombRulersRefutation.IsSidon (Set.range a) →       Eq (a 0) 0 →         And (instLENat.le 21 (instHSub.hSub (a 7) (a 1)))           (And (instLENat.le 10 (instHSub.hSub (a 6) (a 2)))             (And (instLENat.le 3 (instHSub.hSub (a 5) (a 3)))               (And (instLENat.le 3 (instHAdd.hAdd (instHSub.hSub (a 1) (a 0)) (instHSub.hSub (a 8) (a 7))))                 (And                   (instLENat.le 10                     (instHAdd.hAdd                       (instHAdd.hAdd (instHAdd.hAdd (instHSub.hSub (a 1) (a 0)) (instHSub.hSub (a 8) (a 7)))                         (instHSub.hSub (a 2) (a 1)))                       (instHSub.hSub (a 7) (a 6))))                   (And                     (instLENat.le                       (instHAdd.hAdd (instHAdd.hAdd 120 (instHSub.hSub (a 1) (a 0))) (instHSub.hSub (a 8) (a 7)))                       (instHMul.hMul 3 (a 8)))                     (And                       (instLENat.le                         (instHAdd.hAdd                           (instHAdd.hAdd 231                             (instHMul.hMul 3 (instHAdd.hAdd (instHSub.hSub (a 1) (a 0)) (instHSub.hSub (a 8) (a 7)))))                           (instHAdd.hAdd (instHSub.hSub (a 2) (a 1)) (instHSub.hSub (a 7) (a 6))))                         (instHMul.hMul 6 (a 8)))                       (instLENat.le                         (instHAdd.hAdd                           (instHAdd.hAdd                             (instHAdd.hAdd 351                               (instHMul.hMul 6 (instHAdd.hAdd (instHSub.hSub (a 1) (a 0)) (instHSub.hSub (a 8) (a 7)))))                             (instHMul.hMul 3 (instHAdd.hAdd (instHSub.hSub (a 2) (a 1)) (instHSub.hSub (a 7) (a 6)))))                           (instHAdd.hAdd (instHSub.hSub (a 3) (a 2)) (instHSub.hSub (a 6) (a 5))))                         (instHMul.hMul 10 (a 8)))))))))",
-      "DisjointGolombRulersRefutation.Core.sidon_diff_inj": "∀ {S : Set Nat},   DisjointGolombRulersRefutation.IsSidon S →     ∀ {a b c d : Nat},       Set.instMembership.mem S a →         Set.instMembership.mem S b →           Set.instMembership.mem S c →             Set.instMembership.mem S d →               Ne a b →                 Ne c d →                   Eq (DisjointGolombRulersRefutation.Core.absDiff a b)                       (DisjointGolombRulersRefutation.Core.absDiff c d) →                     Or (And (Eq a c) (Eq b d)) (And (Eq a d) (Eq b c))",
-      "DisjointGolombRulersRefutation.Core.sidon_list_sum_lb": "∀ {n : Nat} {a : Fin n → Nat},   StrictMono a →     DisjointGolombRulersRefutation.IsSidon (Set.range a) →       ∀ (E : List (Prod (Fin n) (Fin n))),         E.Nodup →           (∀ (p : Prod (Fin n) (Fin n)), List.instMembership.mem E p → instLTFin.lt p.fst p.snd) →             instLENat.le (instHMul.hMul E.length (instHAdd.hAdd E.length 1))               (instHMul.hMul 2 (List.map (fun p => instHSub.hSub (a p.snd) (a p.fst)) E).sum)",
-      "DisjointGolombRulersRefutation.Core.sum_distinct_pos": "∀ (n : Nat) (D : Finset Nat),   Eq D.card n →     (∀ (d : Nat), SetLike.instMembership.mem D d → instLTNat.lt 0 d) →       instLENat.le (instHMul.hMul n (instHAdd.hAdd n 1)) (instHMul.hMul 2 (D.sum id))",
-      "DisjointGolombRulersRefutation.classify_sidon9_Icc0_44": "∀ {s : Finset Nat},   Finset.instPartialOrder.le s (Finset.Icc 0 44) →     Eq s.card 9 →       DisjointGolombRulersRefutation.IsSidon (Finset.instSetLike.coe s) →         Or (Eq s DisjointGolombRulersRefutation.ruler0A) (Eq s DisjointGolombRulersRefutation.ruler0B)",
-      "DisjointGolombRulersRefutation.classify_sidon9_shift": "∀ {k : Nat} {r : Finset Nat},   Finset.instPartialOrder.le r (Finset.Icc k (instHAdd.hAdd k 44)) →     Eq r.card 9 →       DisjointGolombRulersRefutation.IsSidon (Finset.instSetLike.coe r) →         Or (Eq r (Finset.image (fun x => instHAdd.hAdd x k) DisjointGolombRulersRefutation.ruler0A))           (Eq r (Finset.image (fun x => instHAdd.hAdd x k) DisjointGolombRulersRefutation.ruler0B))",
-      "DisjointGolombRulersRefutation.counterexample_one_ten": "And (DisjointGolombRulersRefutation.IsLeastDGRScope 1 10 56)   (And (∀ (a : Nat), SetLike.instMembership.mem DisjointGolombRulersRefutation.dgrA1 a → instLTNat.lt 0 a)     (And (Eq DisjointGolombRulersRefutation.dgrA1.card 56)       (Not (DisjointGolombRulersRefutation.HasDGRIn 1 10 DisjointGolombRulersRefutation.dgrA1))))",
-      "DisjointGolombRulersRefutation.counterexample_two_nine": "Exists fun N =>   And (instLENat.le N 46)     (And (DisjointGolombRulersRefutation.IsLeastDGRScope 2 9 N)       (Exists fun A =>         And (∀ (a : Nat), SetLike.instMembership.mem A a → instLTNat.lt 0 a)           (And (Eq A.card N) (Not (DisjointGolombRulersRefutation.HasDGRIn 2 9 A)))))",
-      "DisjointGolombRulersRefutation.dgrA0_card": "Eq DisjointGolombRulersRefutation.dgrA0.card 46",
-      "DisjointGolombRulersRefutation.dgrA0_pos": "∀ (a : Nat), SetLike.instMembership.mem DisjointGolombRulersRefutation.dgrA0 a → instLTNat.lt 0 a",
-      "DisjointGolombRulersRefutation.dgrA1_card": "Eq DisjointGolombRulersRefutation.dgrA1.card 56",
-      "DisjointGolombRulersRefutation.dgrA1_pos": "∀ (a : Nat), SetLike.instMembership.mem DisjointGolombRulersRefutation.dgrA1 a → instLTNat.lt 0 a",
-      "DisjointGolombRulersRefutation.fact10_seq": "∀ {mode : Nat} {a : Fin 10 → Nat},   StrictMono a →     DisjointGolombRulersRefutation.IsSidon (Set.range a) →       Eq (a 0) 0 →         (∀ (i : Fin 10), Eq (DisjointGolombRulersRefutation.Core.isForb10 mode (a i)) Bool.false) →           Eq               (DisjointGolombRulersRefutation.Core.check10ForLg1g9g2 mode (a 9) (a 1) (instHSub.hSub (a 9) (a 8))                 (instHSub.hSub (a 2) (a 1)))               Bool.true →             False",
-      "DisjointGolombRulersRefutation.factA_seq": "∀ {a : Fin 9 → Nat},   StrictMono a →     DisjointGolombRulersRefutation.IsSidon (Set.range a) →       Eq (a 0) 0 →         instLENat.le (a 8) 44 →           instLTNat.lt (a 1) (instHSub.hSub (a 8) (a 7)) →             And (Eq (a 8) 44)               (And (Eq (a 1) 1)                 (And (Eq (a 2) 5)                   (And (Eq (a 3) 12) (And (Eq (a 4) 25) (And (Eq (a 5) 27) (And (Eq (a 6) 35) (Eq (a 7) 41)))))))",
-      "DisjointGolombRulersRefutation.factB_seq": "∀ {a : Fin 9 → Nat},   StrictMono a →     DisjointGolombRulersRefutation.IsSidon (Set.range a) →       Eq (a 0) 0 →         Eq (a 8) 45 → (∀ (i : Fin 9), Eq (DisjointGolombRulersRefutation.Core.isForbB (a i)) Bool.false) → False",
-      "DisjointGolombRulersRefutation.hasDGRIn_mono": "∀ {I J : Nat} {A B : Finset Nat},   Finset.instPartialOrder.le A B →     DisjointGolombRulersRefutation.HasDGRIn I J A → DisjointGolombRulersRefutation.HasDGRIn I J B",
-      "DisjointGolombRulersRefutation.hasDGRIn_two_nine_Icc46": "DisjointGolombRulersRefutation.HasDGRIn 2 9 (Finset.Icc 1 46)",
-      "DisjointGolombRulersRefutation.isLeastDGRScope_one_nine": "DisjointGolombRulersRefutation.IsLeastDGRScope 1 9 45",
-      "DisjointGolombRulersRefutation.isLeastDGRScope_one_ten": "DisjointGolombRulersRefutation.IsLeastDGRScope 1 10 56",
-      "DisjointGolombRulersRefutation.isLeastDGRScope_two_nine": "DisjointGolombRulersRefutation.IsLeastDGRScope 2 9 46",
-      "DisjointGolombRulersRefutation.isSidon_reflect": "∀ {S : Set Nat},   DisjointGolombRulersRefutation.IsSidon S →     ∀ {M : Nat},       (∀ (x : Nat), Set.instMembership.mem S x → instLENat.le x M) →         DisjointGolombRulersRefutation.IsSidon (Set.image (fun x => instHSub.hSub M x) S)",
-      "DisjointGolombRulersRefutation.isSidon_sub_const": "∀ {S : Set Nat},   DisjointGolombRulersRefutation.IsSidon S →     ∀ {c : Nat},       (∀ (x : Nat), Set.instMembership.mem S x → instLENat.le c x) →         DisjointGolombRulersRefutation.IsSidon (Set.image (fun x => instHSub.hSub x c) S)",
-      "DisjointGolombRulersRefutation.no_sidon10_le54": "∀ {a : Fin 10 → Nat},   StrictMono a → DisjointGolombRulersRefutation.IsSidon (Set.range a) → Eq (a 0) 0 → instLENat.le (a 9) 54 → False",
-      "DisjointGolombRulersRefutation.not_disjoint_golomb_rulers": "Not   (∀ (I J : Nat),     instLTNat.lt 0 I →       instLTNat.lt 0 J →         Exists fun N =>           And (DisjointGolombRulersRefutation.IsLeastDGRScope I J N)             (∀ (A : Finset Nat),               (∀ (a : Nat), SetLike.instMembership.mem A a → instLTNat.lt 0 a) →                 Eq A.card N → DisjointGolombRulersRefutation.HasDGRIn I J A))",
-      "DisjointGolombRulersRefutation.not_hasDGRIn_one_ten_dgrA1": "Not (DisjointGolombRulersRefutation.HasDGRIn 1 10 DisjointGolombRulersRefutation.dgrA1)",
-      "DisjointGolombRulersRefutation.not_hasDGRIn_two_nine_dgrA0": "Not (DisjointGolombRulersRefutation.HasDGRIn 2 9 DisjointGolombRulersRefutation.dgrA0)",
-      "DisjointGolombRulersRefutation.sidon10_outer_gaps_ne": "∀ {a : Fin 10 → Nat},   StrictMono a →     DisjointGolombRulersRefutation.IsSidon (Set.range a) → Eq (a 0) 0 → Ne (a 1) (instHSub.hSub (a 9) (a 8))",
-      "DisjointGolombRulersRefutation.sidon10_reflect_seq": "∀ {a : Fin 10 → Nat},   StrictMono a →     DisjointGolombRulersRefutation.IsSidon (Set.range a) →       Eq (a 0) 0 →         And (StrictMono (DisjointGolombRulersRefutation.reflect10 a))           (And (DisjointGolombRulersRefutation.IsSidon (Set.range (DisjointGolombRulersRefutation.reflect10 a)))             (And (Eq (DisjointGolombRulersRefutation.reflect10 a 0) 0)               (And (Eq (DisjointGolombRulersRefutation.reflect10 a 9) (a 9))                 (And (Eq (DisjointGolombRulersRefutation.reflect10 a 1) (instHSub.hSub (a 9) (a 8)))                   (Eq                     (instHSub.hSub (DisjointGolombRulersRefutation.reflect10 a 9)                       (DisjointGolombRulersRefutation.reflect10 a 8))                     (a 1))))))"
-    },
-    "trusted_definition_surface": [
-      "DisjointGolombRulersRefutation.Core.MaskExact (DisjointGolombRulersRefutation.Core)",
-      "DisjointGolombRulersRefutation.Core.absDiff (DisjointGolombRulersRefutation.Core)",
-      "DisjointGolombRulersRefutation.Core.addMark (DisjointGolombRulersRefutation.Core)",
-      "DisjointGolombRulersRefutation.Core.addMark._f (DisjointGolombRulersRefutation.Core)",
-      "DisjointGolombRulersRefutation.Core.addMark.match_1 (DisjointGolombRulersRefutation.Core)",
-      "DisjointGolombRulersRefutation.Core.allRange (DisjointGolombRulersRefutation.Core)",
-      "DisjointGolombRulersRefutation.Core.allRangeGo (DisjointGolombRulersRefutation.Core)",
-      "DisjointGolombRulersRefutation.Core.allRangeGo._f (DisjointGolombRulersRefutation.Core)",
-      "DisjointGolombRulersRefutation.Core.allRangeGo.match_1 (DisjointGolombRulersRefutation.Core)",
-      "DisjointGolombRulersRefutation.Core.check10ForLg1g9g2 (DisjointGolombRulersRefutation.Core)",
-      "DisjointGolombRulersRefutation.Core.checkAForLg1 (DisjointGolombRulersRefutation.Core)",
-      "DisjointGolombRulersRefutation.Core.checkAForLg1g8 (DisjointGolombRulersRefutation.Core)",
-      "DisjointGolombRulersRefutation.Core.checkAForLg1g8g2 (DisjointGolombRulersRefutation.Core)",
-      "DisjointGolombRulersRefutation.Core.checkAForLg1g8g2.match_1 (DisjointGolombRulersRefutation.Core)",
-      "DisjointGolombRulersRefutation.Core.checkBForG1 (DisjointGolombRulersRefutation.Core)",
-      "DisjointGolombRulersRefutation.Core.checkBForG1g8 (DisjointGolombRulersRefutation.Core)",
-      "DisjointGolombRulersRefutation.Core.hasBit (DisjointGolombRulersRefutation.Core)",
-      "DisjointGolombRulersRefutation.Core.isForb10 (DisjointGolombRulersRefutation.Core)",
-      "DisjointGolombRulersRefutation.Core.isForbB (DisjointGolombRulersRefutation.Core)",
-      "DisjointGolombRulersRefutation.Core.listDiffs (DisjointGolombRulersRefutation.Core)",
-      "DisjointGolombRulersRefutation.Core.listDiffs._f (DisjointGolombRulersRefutation.Core)",
-      "DisjointGolombRulersRefutation.Core.listDiffs.match_1 (DisjointGolombRulersRefutation.Core)",
-      "DisjointGolombRulersRefutation.HasDGRIn (DisjointGolombRulersRefutation.Defs)",
-      "DisjointGolombRulersRefutation.IsDGRFamily (DisjointGolombRulersRefutation.Defs)",
-      "DisjointGolombRulersRefutation.IsLeastDGRScope (DisjointGolombRulersRefutation.Defs)",
-      "DisjointGolombRulersRefutation.IsSidon (DisjointGolombRulersRefutation.Defs)",
-      "DisjointGolombRulersRefutation.dgrA0 (DisjointGolombRulersRefutation.Defs)",
-      "DisjointGolombRulersRefutation.dgrA1 (DisjointGolombRulersRefutation.Defs)",
-      "DisjointGolombRulersRefutation.reflect10 (DisjointGolombRulersRefutation.Refute110)",
-      "DisjointGolombRulersRefutation.reflect10._proof_1 (DisjointGolombRulersRefutation.Refute110)",
-      "DisjointGolombRulersRefutation.ruler0A (DisjointGolombRulersRefutation.Defs)",
-      "DisjointGolombRulersRefutation.ruler0B (DisjointGolombRulersRefutation.Defs)"
-    ],
-    "custom_definition_count": 32,
-    "spec_comparator_checked": 18,
-    "spec_mismatches": []
-  },
-  "kernel_fidelity": {
-    "ok": true,
-    "errors": [],
-    "spec_module": "Challenge",
-    "statements": {
-      "DisjointGolombRulersRefutation.not_disjoint_golomb_rulers": "¬∀ (I J : ℕ), 0 < I → 0 < J → ∃ (N : ℕ), DisjointGolombRulersRefutation.IsLeastDGRScope I J N ∧ ∀ (A : Finset ℕ), (∀ a ∈ A, 0 < a) → A.card = N → DisjointGolombRulersRefutation.HasDGRIn I J A",
-      "DisjointGolombRulersRefutation.counterexample_two_nine": "∃ N ≤ 46, DisjointGolombRulersRefutation.IsLeastDGRScope 2 9 N ∧ ∃ (A : Finset ℕ), (∀ a ∈ A, 0 < a) ∧ A.card = N ∧ ¬DisjointGolombRulersRefutation.HasDGRIn 2 9 A",
-      "DisjointGolombRulersRefutation.counterexample_one_ten": "DisjointGolombRulersRefutation.IsLeastDGRScope 1 10 56 ∧ (∀ a ∈ DisjointGolombRulersRefutation.dgrA1, 0 < a) ∧ DisjointGolombRulersRefutation.dgrA1.card = 56 ∧ ¬DisjointGolombRulersRefutation.HasDGRIn 1 10 DisjointGolombRulersRefutation.dgrA1",
-      "DisjointGolombRulersRefutation.hasDGRIn_two_nine_Icc46": "DisjointGolombRulersRefutation.HasDGRIn 2 9 (Finset.Icc 1 46)",
-      "DisjointGolombRulersRefutation.not_hasDGRIn_two_nine_dgrA0": "¬DisjointGolombRulersRefutation.HasDGRIn 2 9 DisjointGolombRulersRefutation.dgrA0",
-      "DisjointGolombRulersRefutation.classify_sidon9_Icc0_44": "∀ {s : Finset ℕ}, s ⊆ Finset.Icc 0 44 → s.card = 9 → DisjointGolombRulersRefutation.IsSidon ↑s → s = DisjointGolombRulersRefutation.ruler0A ∨ s = DisjointGolombRulersRefutation.ruler0B",
-      "DisjointGolombRulersRefutation.isLeastDGRScope_one_nine": "DisjointGolombRulersRefutation.IsLeastDGRScope 1 9 45",
-      "DisjointGolombRulersRefutation.isLeastDGRScope_one_ten": "DisjointGolombRulersRefutation.IsLeastDGRScope 1 10 56",
-      "DisjointGolombRulersRefutation.not_hasDGRIn_one_ten_dgrA1": "¬DisjointGolombRulersRefutation.HasDGRIn 1 10 DisjointGolombRulersRefutation.dgrA1",
-      "DisjointGolombRulersRefutation.isLeastDGRScope_two_nine": "DisjointGolombRulersRefutation.IsLeastDGRScope 2 9 46"
-    },
-    "statement_sha256": {
-      "DisjointGolombRulersRefutation.not_disjoint_golomb_rulers": "ae337a16c70fe90c9f312500ffdc0c9750443855e251579314bb6a2ea0f309ec",
-      "DisjointGolombRulersRefutation.counterexample_two_nine": "79dbac476f266db919c42fe4147348887571c0e9bbcd1884978b974da91709f1",
-      "DisjointGolombRulersRefutation.counterexample_one_ten": "9eaa58216526175501988acd3f9a49a1bdca79cd21e86367e4acbdb754f6f7a9",
-      "DisjointGolombRulersRefutation.hasDGRIn_two_nine_Icc46": "32568d4e097ed249624f2debe74cbf9f3fb037ece8ed09c03d841a9f4545e284",
-      "DisjointGolombRulersRefutation.not_hasDGRIn_two_nine_dgrA0": "b16f3ca22f2ec905880211d5a755f95eca586db369e57741153a4cfec92d7c63",
-      "DisjointGolombRulersRefutation.classify_sidon9_Icc0_44": "a73faf73010b620227a7a38bdaa99f700a80a3883bd45821e674d9a8887f4820",
-      "DisjointGolombRulersRefutation.isLeastDGRScope_one_nine": "ac4e04925e3580f341166b708ee581a5a2925ee54dd1840407b01265b63eee5a",
-      "DisjointGolombRulersRefutation.isLeastDGRScope_one_ten": "87ebc0c4167e26f655d850297026e0a8c934e07b55ace9e30be4c3830918de02",
-      "DisjointGolombRulersRefutation.not_hasDGRIn_one_ten_dgrA1": "2794911bfeab7e4de1fce952a74ddeba4c3495a3542d539742fbb07e7efe9faf",
-      "DisjointGolombRulersRefutation.isLeastDGRScope_two_nine": "f74dcfd5ab9cdbf49116861f255b209a4dbe5cdcc3f2d4e6cc9bd3529b8076ec"
-    },
-    "binders": {
-      "DisjointGolombRulersRefutation.not_disjoint_golomb_rulers": 0,
-      "DisjointGolombRulersRefutation.counterexample_two_nine": 0,
-      "DisjointGolombRulersRefutation.counterexample_one_ten": 0,
-      "DisjointGolombRulersRefutation.hasDGRIn_two_nine_Icc46": 0,
-      "DisjointGolombRulersRefutation.not_hasDGRIn_two_nine_dgrA0": 0,
-      "DisjointGolombRulersRefutation.classify_sidon9_Icc0_44": 4,
-      "DisjointGolombRulersRefutation.isLeastDGRScope_one_nine": 0,
-      "DisjointGolombRulersRefutation.isLeastDGRScope_one_ten": 0,
-      "DisjointGolombRulersRefutation.not_hasDGRIn_one_ten_dgrA1": 0,
-      "DisjointGolombRulersRefutation.isLeastDGRScope_two_nine": 0
-    },
-    "nonvacuity": {
-      "DisjointGolombRulersRefutation.not_disjoint_golomb_rulers": "True",
-      "DisjointGolombRulersRefutation.counterexample_two_nine": "True",
-      "DisjointGolombRulersRefutation.counterexample_one_ten": "True",
-      "DisjointGolombRulersRefutation.hasDGRIn_two_nine_Icc46": "True",
-      "DisjointGolombRulersRefutation.not_hasDGRIn_two_nine_dgrA0": "True",
-      "DisjointGolombRulersRefutation.classify_sidon9_Icc0_44": "∃ (s : Finset ℕ) (_ : s ⊆ Finset.Icc 0 44) (_ : s.card = 9) (_ : DisjointGolombRulersRefutation.IsSidon ↑s), True",
-      "DisjointGolombRulersRefutation.isLeastDGRScope_one_nine": "True",
-      "DisjointGolombRulersRefutation.isLeastDGRScope_one_ten": "True",
-      "DisjointGolombRulersRefutation.not_hasDGRIn_one_ten_dgrA1": "True",
-      "DisjointGolombRulersRefutation.isLeastDGRScope_two_nine": "True"
-    },
-    "witnesses": {
-      "DisjointGolombRulersRefutation.classify_sidon9_Icc0_44": [
-        "DisjointGolombRulersRefutation.Sanity.classify_sidon9_Icc0_44_nonvacuous"
-      ],
-      "DisjointGolombRulersRefutation.counterexample_one_ten": [],
-      "DisjointGolombRulersRefutation.counterexample_two_nine": [],
-      "DisjointGolombRulersRefutation.hasDGRIn_two_nine_Icc46": [],
-      "DisjointGolombRulersRefutation.isLeastDGRScope_one_nine": [],
-      "DisjointGolombRulersRefutation.isLeastDGRScope_one_ten": [],
-      "DisjointGolombRulersRefutation.isLeastDGRScope_two_nine": [],
-      "DisjointGolombRulersRefutation.not_disjoint_golomb_rulers": [],
-      "DisjointGolombRulersRefutation.not_hasDGRIn_one_ten_dgrA1": [],
-      "DisjointGolombRulersRefutation.not_hasDGRIn_two_nine_dgrA0": []
-    },
-    "surface": [
-      "DisjointGolombRulersRefutation.HasDGRIn",
-      "DisjointGolombRulersRefutation.IsDGRFamily",
-      "DisjointGolombRulersRefutation.IsSidon",
-      "DisjointGolombRulersRefutation.IsLeastDGRScope",
-      "DisjointGolombRulersRefutation.dgrA1",
-      "DisjointGolombRulersRefutation.dgrA0",
-      "DisjointGolombRulersRefutation.ruler0B",
-      "DisjointGolombRulersRefutation.ruler0A"
-    ],
-    "domain_model_surface": [
-      "DisjointGolombRulersRefutation.HasDGRIn",
-      "DisjointGolombRulersRefutation.IsDGRFamily",
-      "DisjointGolombRulersRefutation.IsSidon",
-      "DisjointGolombRulersRefutation.IsLeastDGRScope",
-      "DisjointGolombRulersRefutation.dgrA1",
-      "DisjointGolombRulersRefutation.dgrA0",
-      "DisjointGolombRulersRefutation.ruler0B",
-      "DisjointGolombRulersRefutation.ruler0A"
-    ],
-    "footguns": [],
-    "orphan_instances": [],
-    "sanity_theorems": [
-      {
-        "axioms": [
-          "propext",
-          "Classical.choice",
-          "Quot.sound"
-        ],
-        "bad_axioms": [],
-        "class": "negative",
-        "constants": [
-          "DisjointGolombRulersRefutation.IsDGRFamily"
-        ],
-        "name": "DisjointGolombRulersRefutation.Sanity.sanity_neg_isDGRFamily_overlap",
-        "statement": "¬DisjointGolombRulersRefutation.IsDGRFamily 2 2 {1, 2, 3} {{1, 2}, {2, 3}}"
-      },
-      {
-        "axioms": [
-          "propext",
-          "Classical.choice",
-          "Quot.sound"
-        ],
-        "bad_axioms": [],
-        "class": "negative",
-        "constants": [
-          "DisjointGolombRulersRefutation.HasDGRIn"
-        ],
-        "name": "DisjointGolombRulersRefutation.Sanity.sanity_neg_hasDGRIn_one_three_Icc3",
-        "statement": "¬DisjointGolombRulersRefutation.HasDGRIn 1 3 (Finset.Icc 1 3)"
-      },
-      {
-        "axioms": [
-          "propext",
-          "Classical.choice",
-          "Quot.sound"
-        ],
-        "bad_axioms": [],
-        "class": "affirmative",
-        "constants": [
-          "DisjointGolombRulersRefutation.IsSidon"
-        ],
-        "name": "DisjointGolombRulersRefutation.Sanity.classify_sidon9_Icc0_44_nonvacuous",
-        "statement": "∃ (s : Finset ℕ) (_ : s ⊆ Finset.Icc 0 44) (_ : s.card = 9) (_ : DisjointGolombRulersRefutation.IsSidon ↑s), True"
-      },
-      {
-        "axioms": [
-          "propext",
-          "Classical.choice",
-          "Quot.sound"
-        ],
-        "bad_axioms": [],
-        "class": "affirmative",
-        "constants": [
-          "DisjointGolombRulersRefutation.IsSidon"
-        ],
-        "name": "DisjointGolombRulersRefutation.Sanity.sanity_pos_isSidon_four",
-        "statement": "DisjointGolombRulersRefutation.IsSidon ↑{1, 2, 5, 7}"
-      },
-      {
-        "axioms": [
-          "propext",
-          "Classical.choice",
-          "Quot.sound"
-        ],
-        "bad_axioms": [],
-        "class": "negative",
-        "constants": [
-          "DisjointGolombRulersRefutation.dgrA1"
-        ],
-        "name": "DisjointGolombRulersRefutation.Sanity.sanity_neg_dgrA1_ne_Icc",
-        "statement": "DisjointGolombRulersRefutation.dgrA1 ≠ Finset.Icc 1 56"
-      },
-      {
-        "axioms": [
-          "propext",
-          "Classical.choice",
-          "Quot.sound"
-        ],
-        "bad_axioms": [],
-        "class": "negative",
-        "constants": [
-          "DisjointGolombRulersRefutation.dgrA0"
-        ],
-        "name": "DisjointGolombRulersRefutation.Sanity.sanity_neg_dgrA0_ne_Icc",
-        "statement": "DisjointGolombRulersRefutation.dgrA0 ≠ Finset.Icc 1 46"
-      },
-      {
-        "axioms": [
-          "propext",
-          "Classical.choice",
-          "Quot.sound"
-        ],
-        "bad_axioms": [],
-        "class": "affirmative",
-        "constants": [
-          "DisjointGolombRulersRefutation.ruler0A",
-          "DisjointGolombRulersRefutation.ruler0B"
-        ],
-        "name": "DisjointGolombRulersRefutation.Sanity.sanity_pos_rulers_card",
-        "statement": "DisjointGolombRulersRefutation.ruler0A.card = 9 ∧ DisjointGolombRulersRefutation.ruler0B.card = 9 ∧ 0 ∈ DisjointGolombRulersRefutation.ruler0A ∧ 44 ∈ DisjointGolombRulersRefutation.ruler0B"
-      },
-      {
-        "axioms": [
-          "propext",
-          "Classical.choice",
-          "Quot.sound"
-        ],
-        "bad_axioms": [],
-        "class": "affirmative",
-        "constants": [
-          "DisjointGolombRulersRefutation.dgrA0"
-        ],
-        "name": "DisjointGolombRulersRefutation.Sanity.sanity_pos_dgrA0_card",
-        "statement": "DisjointGolombRulersRefutation.dgrA0.card = 46 ∧ 2 ∉ DisjointGolombRulersRefutation.dgrA0"
-      },
-      {
-        "axioms": [
-          "propext",
-          "Classical.choice",
-          "Quot.sound"
-        ],
-        "bad_axioms": [],
-        "class": "negative",
-        "constants": [
-          "DisjointGolombRulersRefutation.ruler0A",
-          "DisjointGolombRulersRefutation.ruler0B"
-        ],
-        "name": "DisjointGolombRulersRefutation.Sanity.sanity_neg_rulers_distinct",
-        "statement": "DisjointGolombRulersRefutation.ruler0A ≠ DisjointGolombRulersRefutation.ruler0B"
-      },
-      {
-        "axioms": [
-          "propext",
-          "Classical.choice",
-          "Quot.sound"
-        ],
-        "bad_axioms": [],
-        "class": "affirmative",
-        "constants": [
-          "DisjointGolombRulersRefutation.IsDGRFamily"
-        ],
-        "name": "DisjointGolombRulersRefutation.Sanity.sanity_pos_isDGRFamily_two_two",
-        "statement": "DisjointGolombRulersRefutation.IsDGRFamily 2 2 {1, 2, 3, 4} {{1, 2}, {3, 4}}"
-      },
-      {
-        "axioms": [
-          "propext",
-          "Classical.choice",
-          "Quot.sound"
-        ],
-        "bad_axioms": [],
-        "class": "affirmative",
-        "constants": [
-          "DisjointGolombRulersRefutation.HasDGRIn"
-        ],
-        "name": "DisjointGolombRulersRefutation.Sanity.sanity_pos_hasDGRIn_one_three",
-        "statement": "DisjointGolombRulersRefutation.HasDGRIn 1 3 (Finset.Icc 1 4)"
-      },
-      {
-        "axioms": [
-          "propext",
-          "Classical.choice",
-          "Quot.sound"
-        ],
-        "bad_axioms": [],
-        "class": "negative",
-        "constants": [
-          "DisjointGolombRulersRefutation.IsLeastDGRScope"
-        ],
-        "name": "DisjointGolombRulersRefutation.Sanity.sanity_neg_isLeastDGRScope_one_three_3",
-        "statement": "¬DisjointGolombRulersRefutation.IsLeastDGRScope 1 3 3"
-      },
-      {
-        "axioms": [
-          "propext",
-          "Classical.choice",
-          "Quot.sound"
-        ],
-        "bad_axioms": [],
-        "class": "affirmative",
-        "constants": [
-          "DisjointGolombRulersRefutation.dgrA1"
-        ],
-        "name": "DisjointGolombRulersRefutation.Sanity.sanity_pos_dgrA1_card",
-        "statement": "DisjointGolombRulersRefutation.dgrA1.card = 56 ∧ 3 ∉ DisjointGolombRulersRefutation.dgrA1 ∧ 56 ∉ DisjointGolombRulersRefutation.dgrA1"
-      },
-      {
-        "axioms": [
-          "propext",
-          "Classical.choice",
-          "Quot.sound"
-        ],
-        "bad_axioms": [],
-        "class": "affirmative",
-        "constants": [
-          "DisjointGolombRulersRefutation.IsLeastDGRScope"
-        ],
-        "name": "DisjointGolombRulersRefutation.Sanity.sanity_pos_isLeastDGRScope_one_three",
-        "statement": "DisjointGolombRulersRefutation.IsLeastDGRScope 1 3 4"
-      },
-      {
-        "axioms": [
-          "propext",
-          "Classical.choice",
-          "Quot.sound"
-        ],
-        "bad_axioms": [],
-        "class": "negative",
-        "constants": [
-          "DisjointGolombRulersRefutation.IsSidon"
-        ],
-        "name": "DisjointGolombRulersRefutation.Sanity.sanity_neg_isSidon_ap3",
-        "statement": "¬DisjointGolombRulersRefutation.IsSidon ↑{1, 2, 3}"
-      }
-    ],
-    "definition_tests": {
-      "affirmative": [
-        "DisjointGolombRulersRefutation.Sanity.sanity_pos_dgrA0_card",
-        "DisjointGolombRulersRefutation.Sanity.sanity_pos_dgrA1_card",
-        "DisjointGolombRulersRefutation.Sanity.sanity_pos_hasDGRIn_one_three",
-        "DisjointGolombRulersRefutation.Sanity.sanity_pos_isDGRFamily_two_two",
-        "DisjointGolombRulersRefutation.Sanity.sanity_pos_isLeastDGRScope_one_three",
-        "DisjointGolombRulersRefutation.Sanity.sanity_pos_isSidon_four",
-        "DisjointGolombRulersRefutation.Sanity.sanity_pos_rulers_card"
-      ],
-      "negative": [
-        "DisjointGolombRulersRefutation.Sanity.sanity_neg_dgrA0_ne_Icc",
-        "DisjointGolombRulersRefutation.Sanity.sanity_neg_dgrA1_ne_Icc",
-        "DisjointGolombRulersRefutation.Sanity.sanity_neg_hasDGRIn_one_three_Icc3",
-        "DisjointGolombRulersRefutation.Sanity.sanity_neg_isDGRFamily_overlap",
-        "DisjointGolombRulersRefutation.Sanity.sanity_neg_isLeastDGRScope_one_three_3",
-        "DisjointGolombRulersRefutation.Sanity.sanity_neg_isSidon_ap3",
-        "DisjointGolombRulersRefutation.Sanity.sanity_neg_rulers_distinct"
-      ]
-    }
   },
   "reader_copy_rewrites": {
     "lake-manifest.json": {

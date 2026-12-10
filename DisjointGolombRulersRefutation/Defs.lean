@@ -1,7 +1,17 @@
 /-
+Copyright 2026 The Formal Conjectures Authors.
 Copyright (c) 2026 Tyler B. Hughes. All rights reserved.
 Released under Apache 2.0 license as described in the file LICENSE.
-Authors: Tyler B. Hughes
+Authors: The Formal Conjectures Authors, Tyler B. Hughes
+
+Notice of modifications (Apache License, Version 2.0, Section 4(b)-(c)):
+The definitions `IsDGRFamily`, `HasDGRIn`, and `IsLeastDGRScope` are adapted from
+`google-deepmind/formal-conjectures`
+(`FormalConjectures/Arxiv/1405.4535/DisjointGolombRulers.lean`, commit
+`599cfdfc8758`, Apache-2.0). Local additions and modifications place them in
+`namespace DisjointGolombRulersRefutation` with self-contained `IsSidon` and add
+the explicit counterexample sets (`dgrA0`, `dgrA1`), optimal rulers (`ruler0A`,
+`ruler0B`), and monotonicity/translation/reflection lemmas.
 -/
 module
 
@@ -14,7 +24,10 @@ public import Mathlib.Order.Interval.Finset.Nat
 # Definitions for Disjoint Golomb Rulers (`DisjointGolombRulersRefutation.Defs`)
 
 Core definitions matching Xiu–Fan–Liang (2014, arXiv:1405.4535, Conjecture 1) and
-Xu–Xiu–Fan–Liang (2024, arXiv:2409.14409, Conjecture 1):
+Xu–Xiu–Fan–Liang (2024, arXiv:2409.14409, Conjecture 1), with `IsDGRFamily`, `HasDGRIn`,
+and `IsLeastDGRScope` adapted from the upstream Google DeepMind Formal Conjectures
+specification (`google-deepmind/formal-conjectures`, commit `599cfdfc8758`,
+`FormalConjectures/Arxiv/1405.4535/DisjointGolombRulers.lean`, Apache-2.0; zero imports):
 * `IsSidon` (Golomb ruler / Sidon set predicate on `Set ℕ`),
 * `IsDGRFamily` (a family of `I` pairwise disjoint `J`-mark Golomb rulers inside `A`),
 * `HasDGRIn` (existence of such a family in `A`),

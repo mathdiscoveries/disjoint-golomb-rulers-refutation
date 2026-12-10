@@ -10,9 +10,11 @@ public import DisjointGolombRulersRefutation
 /-!
 # Sanity and Non-Vacuity Checks (`DisjointGolombRulersRefutation.Sanity`)
 
-Affirmative tests, negative tests, and concrete non-vacuity witnesses exercising every
-public definition (`IsSidon`, `IsDGRFamily`, `HasDGRIn`, `IsLeastDGRScope`, `dgrA0`,
-`dgrA1`, `ruler0A`, `ruler0B`) and every compared theorem's hypotheses.
+Affirmative tests, negative tests, and concrete non-vacuity witnesses exercising the
+eight listed definitions shared by `Challenge.lean` and `Solution.lean` (`IsSidon`,
+`IsDGRFamily`, `HasDGRIn`, `IsLeastDGRScope`, `dgrA0`, `dgrA1`, `ruler0A`, `ruler0B`)
+and every compared theorem's hypotheses (internal proof-engine definitions such as
+`Core.MaskExact` lie outside this test set).
 -/
 
 @[expose] public section

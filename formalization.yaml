@@ -55,7 +55,7 @@ sources:
     location: "https://doi.org/10.5281/zenodo.24712274"
     relationship: background
     author_endorsement: n/a
-    note: "Concurrent, unrefereed Zenodo preprint (2026-12-01; API metadata/abstract only; written proof produced by AI systems, not formalized in Lean): states Conjecture 1 holds for J >= 3 and I >= I_0(J) (plus trivial J <= 2), noting the full conjecture remains open; excludes (2, 9) and (1, 10)."
+    note: "Concurrent Zenodo preprint (2026-12-01; API metadata/abstract only; written proof produced by AI systems, not formalized in Lean): states Conjecture 1 holds for J >= 3 and I >= I_0(J) (plus trivial J <= 2), noting the full conjecture remains open; excludes (2, 9) and (1, 10)."
   - title: "Xiu–Fan–Liang Conjecture Holds for J ≥ 3 and I ≥ 1000J²: Disjoint Golomb rulers (arXiv:1405.4535, Conjecture 1): a quadratic sufficient threshold and a uniform counting estimate"
     authors:
       - "Yi Yu"
@@ -64,7 +64,7 @@ sources:
     location: "https://doi.org/10.5281/zenodo.24727787"
     relationship: background
     author_endorsement: n/a
-    note: "Concurrent, unrefereed Zenodo preprint (2026-12-01; API metadata/abstract only; written proof produced by AI systems, not formalized in Lean): states Conjecture 1 holds for J >= 3 and I >= 1000 J^2, noting the full conjecture remains open; excludes (2, 9) and (1, 10)."
+    note: "Concurrent Zenodo preprint (2026-12-01; API metadata/abstract only; written proof produced by AI systems, not formalized in Lean): states Conjecture 1 holds for J >= 3 and I >= 1000 J^2, noting the full conjecture remains open; excludes (2, 9) and (1, 10)."
   - title: "Xiu–Fan–Liang Conjecture Holds for J ≥ 3 and I ≥ 10⁴J²: The disjoint Golomb ruler conjecture (arXiv:1405.4535): a uniform log-probability estimate for arbitrary sets"
     authors:
       - "Yi Yu"
@@ -73,7 +73,7 @@ sources:
     location: "https://doi.org/10.5281/zenodo.24750211"
     relationship: background
     author_endorsement: n/a
-    note: "Concurrent, unrefereed Zenodo preprint (2026-12-02; API metadata/abstract only; written proof produced by AI systems, not formalized in Lean): states Conjecture 1 holds for J >= 3 and I >= 10^4 J^2, noting the full conjecture remains open; excludes (2, 9) and (1, 10)."
+    note: "Concurrent Zenodo preprint (2026-12-02; API metadata/abstract only; written proof produced by AI systems, not formalized in Lean): states Conjecture 1 holds for J >= 3 and I >= 10^4 J^2, noting the full conjecture remains open; excludes (2, 9) and (1, 10)."
   - title: "Xiu–Fan–Liang Conjecture Holds for J≤3, (I,J)=(1,4), or J≥4 with I≥12(J−1)(J−2)+1: The Disjoint Golomb Ruler Conjecture of arXiv:1405.4535: Universal Packing for Large I"
     authors:
       - "Yi Yu"
@@ -82,7 +82,7 @@ sources:
     location: "https://doi.org/10.5281/zenodo.24801610"
     relationship: background
     author_endorsement: n/a
-    note: "Concurrent, unrefereed Zenodo preprint (2026-12-03; API metadata/abstract only; written proof produced by AI systems, not formalized in Lean): states Conjecture 1 holds for J <= 3, (I, J) = (1, 4), or J >= 4 with I >= 12(J - 1)(J - 2) + 1 (I >= 673 at J = 9, I >= 865 at J = 10), noting the full conjecture remains open; excludes (2, 9) and (1, 10)."
+    note: "Concurrent Zenodo preprint (2026-12-03; API metadata/abstract only; written proof produced by AI systems, not formalized in Lean): states Conjecture 1 holds for J <= 3, (I, J) = (1, 4), or J >= 4 with I >= 12(J - 1)(J - 2) + 1 (I >= 673 at J = 9, I >= 865 at J = 10), noting the full conjecture remains open; excludes (2, 9) and (1, 10)."
   - title: "Bounds and constructions of disjoint sets of distinct difference sets"
     authors:
       - "Torleiv Kløve"
@@ -263,10 +263,13 @@ sources:
     author_endorsement: n/a
     note: "Proc. CPP 2020, 367-381, doi:10.1145/3372885.3373824, arXiv:1910.09336; Mathlib formalization library."
 
-related_formalizations: []
+related_formalizations:
+  - id: "https://github.com/google-deepmind/formal-conjectures/blob/599cfdfc8758/FormalConjectures/Arxiv/1405.4535/DisjointGolombRulers.lean"
+    relationship: adapts
+    note: "Upstream Lean 4 specification of Conjecture 1 of arXiv:1405.4535 in google-deepmind/formal-conjectures (commit 599cfdfc8758, Copyright The Formal Conjectures Authors, Apache-2.0) defining IsDGRFamily, HasDGRIn, and IsLeastDGRScope and posing the conjecture as open. The statement being refuted and those three definitions come from upstream (re-stated self-contained in Challenge.lean and DisjointGolombRulersRefutation/Defs.lean with zero imports of formal-conjectures); the counterexample sets (dgrA0, dgrA1), optimal-ruler definitions (ruler0A, ruler0B), and all pure-kernel refutation and counterexample proofs (with C01 not_disjoint_golomb_rulers directly negating the upstream conjecture statement at (2, 9) and (1, 10)) are contributed by this package."
 
 status:
-  scope: "Complete refutation of Conjecture 1 of Xiu-Fan-Liang (2014) and Xu-Xiu-Fan-Liang (2024) at both (I, J) = (2, 9) and (I, J) = (1, 10). All 10 compared theorems in comparator.json (10 of 10 claims; companion archive https://mathdiscoveries.org/results/disjoint-golomb-rulers-refutation) are proved in Solution.lean and the audited DisjointGolombRulersRefutation library (242 public theorems and lemmas explicitly listed in DisjointGolombRulersRefutation/Verify.lean) with zero sorry, zero native_decide, and standard axioms only. Challenge.lean intentionally holds 10 sorry specification placeholders per the Palomar Comparator interface."
+  scope: "Complete refutation of Conjecture 1 of Xiu-Fan-Liang (2014) and Xu-Xiu-Fan-Liang (2024) at both (I, J) = (2, 9) and (I, J) = (1, 10), adapting IsDGRFamily, HasDGRIn, IsLeastDGRScope, and the refuted conjecture statement from google-deepmind/formal-conjectures (commit 599cfdfc8758, Apache-2.0, zero imports) while contributing all counterexample sets and pure-kernel refutation proofs. All 10 compared theorems in comparator.json (10 of 10 claims; companion archive https://mathdiscoveries.org/results/disjoint-golomb-rulers-refutation) are proved in Solution.lean and the audited DisjointGolombRulersRefutation library (242 public theorems and lemmas explicitly listed in DisjointGolombRulersRefutation/Verify.lean) with zero sorry, zero native_decide, and standard axioms only. Challenge.lean intentionally holds 10 sorry specification placeholders per the Palomar Comparator interface."
   sorry_count: 0
   sorry_in_definitions: 0
   axioms: ["propext", "Quot.sound", "Classical.choice"]

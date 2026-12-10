@@ -1,7 +1,20 @@
 /-
+Copyright 2026 The Formal Conjectures Authors.
 Copyright (c) 2026 Tyler B. Hughes. All rights reserved.
 Released under Apache 2.0 license as described in the file LICENSE.
-Authors: Tyler B. Hughes
+Authors: The Formal Conjectures Authors, Tyler B. Hughes
+
+Notice of modifications (Apache License, Version 2.0, Section 4(b)-(c)):
+The definitions `IsDGRFamily`, `HasDGRIn`, and `IsLeastDGRScope` and the open
+conjecture statement negated by `not_disjoint_golomb_rulers` are adapted from
+`google-deepmind/formal-conjectures`
+(`FormalConjectures/Arxiv/1405.4535/DisjointGolombRulers.lean`, commit
+`599cfdfc8758`, Apache-2.0). Local additions and modifications place them in
+`namespace DisjointGolombRulersRefutation`, supply self-contained `IsSidon`,
+negate the upstream conjecture statement as `not_disjoint_golomb_rulers`, and
+add the package-specific counterexample sets and optimal rulers (`dgrA0`,
+`dgrA1`, `ruler0A`, `ruler0B`) together with all counterexample and refutation
+statements and proofs.
 -/
 module
 
@@ -18,12 +31,17 @@ B. Xiu, C. Fan, and M. Liang (*On Disjoint Golomb Rulers*, arXiv:1405.4535, 2014
 X. Xu, B. Xiu, C. Fan, and M. Liang (*Some constructive results on Disjoint Golomb Rulers*,
 arXiv:2409.14409, 2024).
 
-The general definitions (`IsSidon`, `IsDGRFamily`, `HasDGRIn`, `IsLeastDGRScope`) are
-self-contained Mathlib formalizations of the notions from those two primary-source papers
-(which pose Conjecture 1 as open). The remaining four definitions (`dgrA0`, `dgrA1`,
-`ruler0A`, `ruler0B`) are introduced by this submission: `dgrA0` and `dgrA1` are our
-explicit counterexample sets at `(2, 9)` and `(1, 10)`, and `ruler0A`, `ruler0B` name
-the two optimal 9-mark Golomb rulers in `{0, ..., 44}` classified in `classify_sidon9_Icc0_44`.
+The definitions `IsDGRFamily`, `HasDGRIn`, and `IsLeastDGRScope` and the conjecture
+statement negated by `not_disjoint_golomb_rulers` come from the upstream Google DeepMind
+Formal Conjectures specification (`google-deepmind/formal-conjectures`, commit
+`599cfdfc8758`, `FormalConjectures/Arxiv/1405.4535/DisjointGolombRulers.lean`, Apache-2.0;
+re-stated self-contained with zero imports of that repository), alongside self-contained
+`IsSidon`. The remaining four definitions (`dgrA0`, `dgrA1`, `ruler0A`, `ruler0B`) and all
+counterexample and refutation proofs (`not_disjoint_golomb_rulers`, `counterexample_two_nine`,
+`counterexample_one_ten`, and supporting theorems) are introduced by this submission: `dgrA0`
+and `dgrA1` are our explicit counterexample sets at `(2, 9)` and `(1, 10)`, and `ruler0A`,
+`ruler0B` name the two optimal 9-mark Golomb rulers in `{0, ..., 44}` classified in
+`classify_sidon9_Icc0_44`.
 -/
 
 @[expose] public section

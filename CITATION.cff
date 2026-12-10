@@ -15,8 +15,13 @@ abstract: >-
   Pure-kernel Lean 4 (v4.35.0) formalization refuting Conjecture 1 of Xiu, Fan,
   and Liang (arXiv:1405.4535) and Xu, Xiu, Fan, and Liang (arXiv:2409.14409) on
   disjoint Golomb rulers at both (I, J) = (2, 9) and (I, J) = (1, 10), proving
-  Y(2, 9) >= 47 > 46 >= H(2, 9) and Y(1, 10) >= 57 > 56 = H(1, 10). Generated
-  and checked by AI systems; no human mathematician has yet refereed the proof.
+  Y(2, 9) >= 47 > 46 >= H(2, 9) and Y(1, 10) >= 57 > 56 = H(1, 10). The
+  definitions IsDGRFamily, HasDGRIn, and IsLeastDGRScope and the refuted
+  conjecture statement come from google-deepmind/formal-conjectures
+  (commit 599cfdfc8758, FormalConjectures/Arxiv/1405.4535/DisjointGolombRulers.lean,
+  Apache-2.0); all counterexample sets and refutation proofs are contributed by
+  this package. Generated and checked by AI systems; no human mathematician has
+  yet refereed the proof.
 keywords:
   - "Golomb rulers"
   - "disjoint Golomb rulers"
@@ -24,3 +29,13 @@ keywords:
   - "combinatorial number theory"
   - "Lean 4"
   - "formal verification"
+references:
+  - type: software
+    title: "Formal Conjectures: FormalConjectures/Arxiv/1405.4535/DisjointGolombRulers.lean"
+    authors:
+      - name: "The Formal Conjectures Authors"
+    repository-code: "https://github.com/google-deepmind/formal-conjectures"
+    url: "https://github.com/google-deepmind/formal-conjectures/blob/599cfdfc8758/FormalConjectures/Arxiv/1405.4535/DisjointGolombRulers.lean"
+    commit: "599cfdfc8758"
+    license: Apache-2.0
+    notes: "Upstream Lean 4 specification of IsDGRFamily, HasDGRIn, IsLeastDGRScope, and the open Disjoint Golomb Rulers Conjecture statement negated by C01 (not_disjoint_golomb_rulers)."
