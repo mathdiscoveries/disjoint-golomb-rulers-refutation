@@ -276,14 +276,14 @@ automation:
     - method: agent
       models: []
       framework: "AI systems"
-      tool_setup: "Human-directed automated research and Lean 4 formalization workflow using AI systems paired with the Lean 4 kernel (lake build on an ephemeral cloud machine and Verify.lean axiom checks); individual AI model versions and session logs are unrecorded in this archive."
+      tool_setup: "Human-directed automated research and Lean 4 formalization workflow using AI systems paired with the Lean 4 kernel (lake build on an ephemeral cloud machine and Verify.lean axiom checks); specific AI model identities are omitted from the public export, alongside prompt transcripts and session logs."
       cost:
         wall_time: "not tracked"
         spend_usd: "not tracked"
         hardware: "local machine and ephemeral cloud build"
       prompting_notes: "The human author selected the problem scope, built and operated the automated workflow, and curated the repository; AI systems carried out proof drafting, Lean 4 formalization, and automated statement-fidelity checks."
   spend_usd: "not tracked"
-  notes: "Generated and checked by AI systems."
+  notes: "Generated and checked by AI systems. Specific AI model identities are omitted from the public export, alongside prompt transcripts and session logs."
 
 fidelity:
   divergences: "IsSidon is formulated via distinct unordered pairwise sums (matching Xu-Xiu-Fan-Liang 2024 Section 1 and equivalent over N to distinct positive pairwise differences). Conjecture 1 is negated directly via IsLeastDGRScope and HasDGRIn over arbitrary finite subsets of positive integers, matching Section II.A of arXiv:1405.4535 and Section 2.1 of arXiv:2409.14409 (where Y(I, J) is defined in Section II.C of arXiv:1405.4535 and Section 2.3 of arXiv:2409.14409, giving the equivalent equality Y(I, J) = H(I, J))."
