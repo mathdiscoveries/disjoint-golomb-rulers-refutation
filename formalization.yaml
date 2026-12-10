@@ -47,6 +47,42 @@ sources:
     relationship: background
     author_endorsement: n/a
     note: "Xu, Xiu, Fan, and Liang (2024): Section 2.1 restates Conjecture 1 as open; Section 2.3 defines Y(I, J) and writes Conjecture 1 equivalently as Y(I, J) = H(I, J) for all positive integers I, J."
+  - title: "Xiu–Fan–Liang's Golomb Ruler Conjecture Holds for Each Fixed J≥3 and Sufficiently Large I: The Disjoint Golomb Ruler Conjecture (arXiv:1405.4535) for Large Numbers of Rulers: A Uniform Counting Formula"
+    authors:
+      - "Yi Yu"
+    id: "https://doi.org/10.5281/zenodo.24712274"
+    type: paper
+    location: "https://doi.org/10.5281/zenodo.24712274"
+    relationship: background
+    author_endorsement: n/a
+    note: "Concurrent, unrefereed Zenodo preprint (2026-12-01; API metadata/abstract only; written proof produced by AI systems, not formalized in Lean): states Conjecture 1 holds for J >= 3 and I >= I_0(J) (plus trivial J <= 2), noting the full conjecture remains open; excludes (2, 9) and (1, 10)."
+  - title: "Xiu–Fan–Liang Conjecture Holds for J ≥ 3 and I ≥ 1000J²: Disjoint Golomb rulers (arXiv:1405.4535, Conjecture 1): a quadratic sufficient threshold and a uniform counting estimate"
+    authors:
+      - "Yi Yu"
+    id: "https://doi.org/10.5281/zenodo.24727787"
+    type: paper
+    location: "https://doi.org/10.5281/zenodo.24727787"
+    relationship: background
+    author_endorsement: n/a
+    note: "Concurrent, unrefereed Zenodo preprint (2026-12-01; API metadata/abstract only; written proof produced by AI systems, not formalized in Lean): states Conjecture 1 holds for J >= 3 and I >= 1000 J^2, noting the full conjecture remains open; excludes (2, 9) and (1, 10)."
+  - title: "Xiu–Fan–Liang Conjecture Holds for J ≥ 3 and I ≥ 10⁴J²: The disjoint Golomb ruler conjecture (arXiv:1405.4535): a uniform log-probability estimate for arbitrary sets"
+    authors:
+      - "Yi Yu"
+    id: "https://doi.org/10.5281/zenodo.24750211"
+    type: paper
+    location: "https://doi.org/10.5281/zenodo.24750211"
+    relationship: background
+    author_endorsement: n/a
+    note: "Concurrent, unrefereed Zenodo preprint (2026-12-02; API metadata/abstract only; written proof produced by AI systems, not formalized in Lean): states Conjecture 1 holds for J >= 3 and I >= 10^4 J^2, noting the full conjecture remains open; excludes (2, 9) and (1, 10)."
+  - title: "Xiu–Fan–Liang Conjecture Holds for J≤3, (I,J)=(1,4), or J≥4 with I≥12(J−1)(J−2)+1: The Disjoint Golomb Ruler Conjecture of arXiv:1405.4535: Universal Packing for Large I"
+    authors:
+      - "Yi Yu"
+    id: "https://doi.org/10.5281/zenodo.24801610"
+    type: paper
+    location: "https://doi.org/10.5281/zenodo.24801610"
+    relationship: background
+    author_endorsement: n/a
+    note: "Concurrent, unrefereed Zenodo preprint (2026-12-03; API metadata/abstract only; written proof produced by AI systems, not formalized in Lean): states Conjecture 1 holds for J <= 3, (I, J) = (1, 4), or J >= 4 with I >= 12(J - 1)(J - 2) + 1 (I >= 673 at J = 9, I >= 865 at J = 10), noting the full conjecture remains open; excludes (2, 9) and (1, 10)."
   - title: "Bounds and constructions of disjoint sets of distinct difference sets"
     authors:
       - "Torleiv Kløve"
@@ -245,7 +281,7 @@ automation:
         wall_time: "not tracked"
         spend_usd: "not tracked"
         hardware: "local machine and ephemeral cloud build"
-      prompting_notes: "The human author selected the problem scope, built and operated the automated workflow, and curated the repository; AI systems carried out proof drafting, Lean 4 formalization, and independent statement-fidelity checks."
+      prompting_notes: "The human author selected the problem scope, built and operated the automated workflow, and curated the repository; AI systems carried out proof drafting, Lean 4 formalization, and automated statement-fidelity checks."
   spend_usd: "not tracked"
   notes: "Generated and checked by AI systems."
 
@@ -256,7 +292,7 @@ review:
   status: agent-reviewed
   reviewers:
     - "AI systems (automated statement-fidelity assessment)"
-  notes: "Verified by a full-kernel Lean 4.35 build of DisjointGolombRulersRefutation/Verify.lean (242 public theorems and lemmas explicitly listed in DisjointGolombRulersRefutation/Verify.lean; 10 compared theorems in Solution.lean / comparator.json, with zero sorry outside Challenge.lean's 10 specification placeholders; plus 15 standalone theorems in Sanity.lean built separately from Verify.lean: 7 positive, 7 negative, and 1 non-vacuity witness classify_sidon9_Icc0_44_nonvacuous, matching both declaration prefixes and DisjointGolombRulersRefutation/receipt.json; separately, the companion dossier witness tables track that 1 non-vacuity witness from Sanity.lean together with the 2 closed cardinality equalities dgrA0_card in Refute29.lean and dgrA1_card in Refute110.lean audited directly in axioms.out). An automated statement-fidelity assessment, recorded in DisjointGolombRulersRefutation/fidelity.json (full archive at https://mathdiscoveries.org/results/disjoint-golomb-rulers-refutation), compared the 10 formal theorem statements and shared definitions against both primary-source PDFs (arXiv:1405.4535 and arXiv:2409.14409) using a blind back-translation. No human mathematician has yet refereed the proof."
+  notes: "Verified by a full-kernel Lean 4.35 build of DisjointGolombRulersRefutation/Verify.lean (242 public theorems and lemmas explicitly listed in DisjointGolombRulersRefutation/Verify.lean; 10 compared theorems in Solution.lean / comparator.json, with zero sorry outside Challenge.lean's 10 specification placeholders; plus 15 standalone theorems in Sanity.lean built separately from Verify.lean: 7 positive, 7 negative, and 1 non-vacuity witness classify_sidon9_Icc0_44_nonvacuous, matching both declaration prefixes and DisjointGolombRulersRefutation/receipt.json; separately, the companion dossier witness tables track that 1 non-vacuity witness from Sanity.lean together with the 2 closed cardinality equalities dgrA0_card in Refute29.lean and dgrA1_card in Refute110.lean audited directly in axioms.out). An automated statement-fidelity assessment, recorded in DisjointGolombRulersRefutation/fidelity.json (full archive at https://mathdiscoveries.org/results/disjoint-golomb-rulers-refutation), compared the 10 formal theorem statements and shared definitions against both primary-source PDFs (arXiv:1405.4535 and arXiv:2409.14409) and recorded ten exact-alignment judgments. No human mathematician has yet refereed the proof."
 
 alignment:
   namespace: "DisjointGolombRulersRefutation"

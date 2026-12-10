@@ -6,8 +6,8 @@
       "path": ".zenodo.json",
       "source_sha256": "0958435cc92c6ca07e4deaf42c2b16d5b965ee3e9202a52e031324f6f773a8cc",
       "source_lines": 32,
-      "reader_sha256": "3937cbc58df8a7bca0c5bbf602f4a2429bf5717f65c46f33e3e615a6270d1504",
-      "reader_lines": 102,
+      "reader_sha256": "a369cf9431adb4253901a47992c432a5c4582a2af29596ed29dc984185cdad21",
+      "reader_lines": 122,
       "summary": "standalone reader metadata export"
     },
     {
@@ -36,10 +36,10 @@
     },
     {
       "path": "README.md",
-      "source_sha256": "288df0f4292d326460626f2368a70e95698c5e73891fba573e153602460590f1",
-      "source_lines": 131,
-      "reader_sha256": "2dbbac6cf658bb4cef16e0bc4c1d4b559ec1f7a36a597f5de9138f152a02b4ce",
-      "reader_lines": 133,
+      "source_sha256": "942e8b9a91630607167a67ceaf0d4850a52c6ec8e098f7124737242b73b5699d",
+      "source_lines": 132,
+      "reader_sha256": "63721c0add5c30495a4750c1b6d9b83fcd1fc7eecf678107e7a7f939e49e6710",
+      "reader_lines": 134,
       "summary": "reader checksum note added"
     },
     {

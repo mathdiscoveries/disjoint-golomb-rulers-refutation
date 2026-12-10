@@ -29,6 +29,26 @@
       "scheme": "arxiv"
     },
     {
+      "identifier": "https://doi.org/10.5281/zenodo.24712274",
+      "relation": "references",
+      "resource_type": "publication-article"
+    },
+    {
+      "identifier": "https://doi.org/10.5281/zenodo.24727787",
+      "relation": "references",
+      "resource_type": "publication-article"
+    },
+    {
+      "identifier": "https://doi.org/10.5281/zenodo.24750211",
+      "relation": "references",
+      "resource_type": "publication-article"
+    },
+    {
+      "identifier": "https://doi.org/10.5281/zenodo.24801610",
+      "relation": "references",
+      "resource_type": "publication-article"
+    },
+    {
       "identifier": "https://doi.org/10.1109/18.50389",
       "relation": "references",
       "resource_type": "publication-article"
