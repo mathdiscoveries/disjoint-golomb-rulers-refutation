@@ -1,0 +1,22 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "Solution",
+  "theorem_names": [
+    "DisjointGolombRulersRefutation.not_disjoint_golomb_rulers",
+    "DisjointGolombRulersRefutation.counterexample_two_nine",
+    "DisjointGolombRulersRefutation.counterexample_one_ten",
+    "DisjointGolombRulersRefutation.hasDGRIn_two_nine_Icc46",
+    "DisjointGolombRulersRefutation.not_hasDGRIn_two_nine_dgrA0",
+    "DisjointGolombRulersRefutation.classify_sidon9_Icc0_44",
+    "DisjointGolombRulersRefutation.isLeastDGRScope_one_nine",
+    "DisjointGolombRulersRefutation.isLeastDGRScope_one_ten",
+    "DisjointGolombRulersRefutation.not_hasDGRIn_one_ten_dgrA1",
+    "DisjointGolombRulersRefutation.isLeastDGRScope_two_nine"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "enable_nanoda": false
+}

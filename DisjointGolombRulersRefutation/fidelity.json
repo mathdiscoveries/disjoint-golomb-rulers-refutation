@@ -1,0 +1,100 @@
+{
+  "schema_version": 2,
+  "target": "DisjointGolombRulersRefutation",
+  "spec_module": "Challenge",
+  "sources_sha256": "75df62ee792968ad37c987df755cdd17f66ff0b54064f4a91a5ff70a9c690a3f",
+  "claims": [
+    {
+      "claim_id": "C01",
+      "informal_statement": "Conjecture 1 of Xiu–Fan–Liang (2014) and Xu–Xiu–Fan–Liang (2024) is false: it is NOT true that for all positive integers $I, J$, there exists $N = H(I, J)$ (`IsLeastDGRScope I J N`) such that every $N$-element set $A$ of positive integers contains $I$ pairwise disjoint $J$-mark Golomb rulers (`HasDGRIn I J A`).",
+      "fidelity": "exact",
+      "lean_theorem": "DisjointGolombRulersRefutation.not_disjoint_golomb_rulers",
+      "counts_as_lean": true,
+      "is_main": true,
+      "lean_statement_sha256": "ae337a16c70fe90c9f312500ffdc0c9750443855e251579314bb6a2ea0f309ec"
+    },
+    {
+      "claim_id": "C02",
+      "informal_statement": "At $(I, J) = (2, 9)$, there exists a positive integer $N \\le 46$ with $N = H(2, 9)$ (`IsLeastDGRScope 2 9 N`) and a set $A$ of $N$ positive integers containing no two pairwise disjoint $9$-mark Golomb rulers (`¬ HasDGRIn 2 9 A`).",
+      "fidelity": "exact",
+      "lean_theorem": "DisjointGolombRulersRefutation.counterexample_two_nine",
+      "counts_as_lean": true,
+      "is_main": true,
+      "lean_statement_sha256": "79dbac476f266db919c42fe4147348887571c0e9bbcd1884978b974da91709f1"
+    },
+    {
+      "claim_id": "C03",
+      "informal_statement": "At $(I, J) = (1, 10)$, $H(1, 10) = 56$ (`IsLeastDGRScope 1 10 56`), yet the set $\\mathrm{dgrA1} = \\{1, \\dots, 58\\} \\setminus \\{3, 56\\}$ consists of $56$ positive integers and contains no $10$-mark Golomb ruler (`¬ HasDGRIn 1 10 dgrA1`).",
+      "fidelity": "exact",
+      "lean_theorem": "DisjointGolombRulersRefutation.counterexample_one_ten",
+      "counts_as_lean": true,
+      "is_main": true,
+      "lean_statement_sha256": "9eaa58216526175501988acd3f9a49a1bdca79cd21e86367e4acbdb754f6f7a9"
+    },
+    {
+      "claim_id": "C04",
+      "informal_statement": "The interval $\\{1, \\dots, 46\\}$ contains two pairwise disjoint $9$-mark Golomb rulers (`HasDGRIn 2 9 (Icc 1 46)`), establishing $H(2, 9) \\le 46$.",
+      "fidelity": "exact",
+      "lean_theorem": "DisjointGolombRulersRefutation.hasDGRIn_two_nine_Icc46",
+      "counts_as_lean": true,
+      "is_main": false,
+      "lean_statement_sha256": "32568d4e097ed249624f2debe74cbf9f3fb037ece8ed09c03d841a9f4545e284"
+    },
+    {
+      "claim_id": "C05",
+      "informal_statement": "The $46$-element positive set $\\mathrm{dgrA0} = \\{1, \\dots, 47\\} \\setminus \\{2\\}$ contains no two pairwise disjoint $9$-mark Golomb rulers (`¬ HasDGRIn 2 9 dgrA0`), establishing $Y(2, 9) \\ge 47$.",
+      "fidelity": "exact",
+      "lean_theorem": "DisjointGolombRulersRefutation.not_hasDGRIn_two_nine_dgrA0",
+      "counts_as_lean": true,
+      "is_main": false,
+      "lean_statement_sha256": "b16f3ca22f2ec905880211d5a755f95eca586db369e57741153a4cfec92d7c63"
+    },
+    {
+      "claim_id": "C06",
+      "informal_statement": "C06 (Classification of optimal 9-mark rulers): Every 9-mark Golomb ruler contained in {0, ..., 44} equals either ruler0A = {0, 1, 5, 12, 25, 27, 35, 41, 44} or its reflection ruler0B = {0, 3, 9, 17, 19, 32, 39, 43, 44}.",
+      "fidelity": "exact",
+      "lean_theorem": "DisjointGolombRulersRefutation.classify_sidon9_Icc0_44",
+      "counts_as_lean": true,
+      "is_main": false,
+      "lean_statement_sha256": "a73faf73010b620227a7a38bdaa99f700a80a3883bd45821e674d9a8887f4820",
+      "nonvacuous_witness": "DisjointGolombRulersRefutation.Sanity.classify_sidon9_Icc0_44_nonvacuous"
+    },
+    {
+      "claim_id": "C07",
+      "informal_statement": "The least positive interval size containing a $9$-mark Golomb ruler is $H(1, 9) = 45$ (`IsLeastDGRScope 1 9 45`).",
+      "fidelity": "exact",
+      "lean_theorem": "DisjointGolombRulersRefutation.isLeastDGRScope_one_nine",
+      "counts_as_lean": true,
+      "is_main": false,
+      "lean_statement_sha256": "ac4e04925e3580f341166b708ee581a5a2925ee54dd1840407b01265b63eee5a"
+    },
+    {
+      "claim_id": "C08",
+      "informal_statement": "The least positive interval size containing a $10$-mark Golomb ruler is $H(1, 10) = 56$ (`IsLeastDGRScope 1 10 56`).",
+      "fidelity": "exact",
+      "lean_theorem": "DisjointGolombRulersRefutation.isLeastDGRScope_one_ten",
+      "counts_as_lean": true,
+      "is_main": false,
+      "lean_statement_sha256": "87ebc0c4167e26f655d850297026e0a8c934e07b55ace9e30be4c3830918de02"
+    },
+    {
+      "claim_id": "C09",
+      "informal_statement": "The $56$-element positive set $\\mathrm{dgrA1} = \\{1, \\dots, 58\\} \\setminus \\{3, 56\\}$ contains no $10$-mark Golomb ruler (`¬ HasDGRIn 1 10 dgrA1`), establishing $Y(1, 10) \\ge 57$.",
+      "fidelity": "exact",
+      "lean_theorem": "DisjointGolombRulersRefutation.not_hasDGRIn_one_ten_dgrA1",
+      "counts_as_lean": true,
+      "is_main": false,
+      "lean_statement_sha256": "2794911bfeab7e4de1fce952a74ddeba4c3495a3542d539742fbb07e7efe9faf"
+    },
+    {
+      "claim_id": "C10",
+      "informal_statement": "The least positive interval size containing two pairwise disjoint $9$-mark Golomb rulers is $H(2, 9) = 46$ (`IsLeastDGRScope 2 9 46`).",
+      "fidelity": "exact",
+      "lean_theorem": "DisjointGolombRulersRefutation.isLeastDGRScope_two_nine",
+      "counts_as_lean": true,
+      "is_main": false,
+      "lean_statement_sha256": "f74dcfd5ab9cdbf49116861f255b209a4dbe5cdcc3f2d4e6cc9bd3529b8076ec"
+    }
+  ],
+  "footgun_signoffs": []
+}

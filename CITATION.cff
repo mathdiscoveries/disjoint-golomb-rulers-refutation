@@ -1,0 +1,23 @@
+cff-version: 1.2.0
+title: "DisjointGolombRulersRefutation: Pure-Kernel Lean 4 Refutation of the Disjoint Golomb Rulers Conjecture"
+message: "If you use this formalization, please cite it as below."
+type: software
+authors:
+  - given-names: "Tyler B."
+    family-names: "Hughes"
+    orcid: "https://orcid.org/0000-0001-6221-9014"
+license: Apache-2.0
+url: "https://mathdiscoveries.org/results/disjoint-golomb-rulers-refutation"
+abstract: >-
+  Pure-kernel Lean 4 (v4.35.0) formalization refuting Conjecture 1 of Xiu, Fan,
+  and Liang (arXiv:1405.4535) and Xu, Xiu, Fan, and Liang (arXiv:2409.14409) on
+  disjoint Golomb rulers at both (I, J) = (2, 9) and (I, J) = (1, 10), proving
+  Y(2, 9) >= 47 > 46 >= H(2, 9) and Y(1, 10) >= 57 > 56 = H(1, 10). Generated
+  and checked by AI systems; no human mathematician has yet refereed the proof.
+keywords:
+  - "Golomb rulers"
+  - "disjoint Golomb rulers"
+  - "Sidon sets"
+  - "combinatorial number theory"
+  - "Lean 4"
+  - "formal verification"

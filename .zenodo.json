@@ -1,0 +1,102 @@
+{
+  "title": "DisjointGolombRulersRefutation: Pure-Kernel Lean 4 Refutation of the Disjoint Golomb Rulers Conjecture",
+  "upload_type": "software",
+  "license": "Apache-2.0",
+  "creators": [
+    {
+      "name": "Hughes, Tyler B.",
+      "orcid": "0000-0001-6221-9014"
+    }
+  ],
+  "description": "Pure-kernel Lean 4 (v4.35.0) formalization refuting Conjecture 1 of Xiu, Fan, and Liang (arXiv:1405.4535) and Xu, Xiu, Fan, and Liang (arXiv:2409.14409) on disjoint Golomb rulers at both (I, J) = (2, 9) and (I, J) = (1, 10), proving 10 of 10 claims with zero sorry, zero native_decide, and standard axioms only. Generated and checked by AI systems; no human mathematician has yet refereed the proof.",
+  "keywords": [
+    "Golomb rulers",
+    "disjoint Golomb rulers",
+    "Sidon sets",
+    "combinatorial number theory",
+    "Lean 4",
+    "formal verification"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "arXiv:1405.4535",
+      "relation": "cites",
+      "scheme": "arxiv"
+    },
+    {
+      "identifier": "arXiv:2409.14409",
+      "relation": "cites",
+      "scheme": "arxiv"
+    },
+    {
+      "identifier": "https://doi.org/10.1109/18.50389",
+      "relation": "references",
+      "resource_type": "publication-article"
+    },
+    {
+      "identifier": "https://doi.org/10.1109/18.50388",
+      "relation": "references",
+      "resource_type": "publication-article"
+    },
+    {
+      "identifier": "https://doi.org/10.1109/18.651068",
+      "relation": "references",
+      "resource_type": "publication-article"
+    },
+    {
+      "identifier": "https://doi.org/10.1109/18.737546",
+      "relation": "references",
+      "resource_type": "publication-article"
+    },
+    {
+      "identifier": "https://doi.org/10.1007/BF01895954",
+      "relation": "references",
+      "resource_type": "publication-article"
+    },
+    {
+      "identifier": "https://doi.org/10.1016/S0195-6698(85)80027-5",
+      "relation": "references",
+      "resource_type": "publication-article"
+    },
+    {
+      "identifier": "https://doi.org/10.4153/CMB-1990-056-6",
+      "relation": "references",
+      "resource_type": "publication-article"
+    },
+    {
+      "identifier": "https://doi.org/10.4064/aa-72-4-385-397",
+      "relation": "references",
+      "resource_type": "publication-article"
+    },
+    {
+      "identifier": "https://doi.org/10.1007/s10474-022-01246-x",
+      "relation": "references",
+      "resource_type": "publication-article"
+    },
+    {
+      "identifier": "https://doi.org/10.1016/j.ejc.2026.104443",
+      "relation": "references",
+      "resource_type": "publication-article"
+    },
+    {
+      "identifier": "https://doi.org/10.1007/BF01455900",
+      "relation": "references",
+      "resource_type": "publication-article"
+    },
+    {
+      "identifier": "https://doi.org/10.2307/1990067",
+      "relation": "references",
+      "resource_type": "publication-article"
+    },
+    {
+      "identifier": "https://doi.org/10.1112/jlms/s1-16.4.212",
+      "relation": "references",
+      "resource_type": "publication-article"
+    },
+    {
+      "identifier": "https://doi.org/10.1145/3372885.3373824",
+      "relation": "references",
+      "resource_type": "publication-article"
+    }
+  ]
+}

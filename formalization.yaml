@@ -1,0 +1,283 @@
+# yaml-language-server: $schema=https://raw.githubusercontent.com/mathlib-initiative/formalization.yaml/main/schema/formalization.schema.json
+version: "v0.4"
+
+project:
+  name: "Refutation of the Disjoint Golomb Rulers Conjecture"
+  description: "Xiu, Fan, and Liang (2014) and Xu, Xiu, Fan, and Liang (2024) conjectured that H(I, J) = Y(I, J) for all positive integers I and J, where H(I, J) is the least N such that {1, ..., N} contains I disjoint J-mark Golomb rulers and Y(I, J) is the least N such that every N-element set of positive integers does. This Lean 4 package with Mathlib disproves Conjecture 1 at two explicit parameter pairs: at (2, 9), H(2, 9) = 46 while the 46-element set {1, ..., 47} \\ {2} admits no two disjoint 9-mark rulers; and at (1, 10), H(1, 10) = 56 while the 56-element set {1, ..., 58} \\ {3, 56} admits no 10-mark ruler. All 10 claims are verified in the pure kernel with zero sorry and standard axioms only. Generated and checked by AI systems. No human mathematician has yet refereed the proof. https://mathdiscoveries.org/results/disjoint-golomb-rulers-refutation"
+  authors:
+    - "Tyler B. Hughes"
+  license: "Apache-2.0"
+  responsible_maintainers:
+    - "Tyler B. Hughes"
+
+classification:
+  arxiv: ["math.CO", "math.NT"]
+  msc2020: ["05B10", "11B13", "68V20"]
+
+sources:
+  - title: "Refutation of the Disjoint Golomb Rulers Conjecture"
+    authors:
+      - "Tyler B. Hughes"
+    id: "https://mathdiscoveries.org/results/disjoint-golomb-rulers-refutation"
+    type: original-proof
+    location: "https://mathdiscoveries.org/results/disjoint-golomb-rulers-refutation"
+    relationship: other
+    author_endorsement: participated
+    note: "Companion page. Generated and checked by AI systems. No human mathematician has yet refereed the proof."
+  - title: "On Disjoint Golomb Rulers"
+    authors:
+      - "Xiu Baoxin"
+      - "Changjun Fan"
+      - "Meilian Liang"
+    id: "https://arxiv.org/abs/1405.4535"
+    type: paper
+    location: "https://arxiv.org/abs/1405.4535"
+    relationship: background
+    author_endorsement: n/a
+    note: "Xiu, Fan, and Liang (2014): Section II.A poses Conjecture 1 asserting every H(I, J)-element set of positive integers contains I disjoint J-mark Golomb rulers; Section II.C defines Y(I, J) (equivalently Y(I, J) = H(I, J))."
+  - title: "Some constructive results on Disjoint Golomb Rulers"
+    authors:
+      - "Xiaodong Xu"
+      - "Baoxin Xiu"
+      - "Changjun Fan"
+      - "Meilian Liang"
+    id: "https://arxiv.org/abs/2409.14409"
+    type: paper
+    location: "https://arxiv.org/abs/2409.14409"
+    relationship: background
+    author_endorsement: n/a
+    note: "Xu, Xiu, Fan, and Liang (2024): Section 2.1 restates Conjecture 1 as open; Section 2.3 defines Y(I, J) and writes Conjecture 1 equivalently as Y(I, J) = H(I, J) for all positive integers I, J."
+  - title: "Bounds and constructions of disjoint sets of distinct difference sets"
+    authors:
+      - "Torleiv Kløve"
+    id: "https://doi.org/10.1109/18.50389"
+    type: paper
+    location: "https://doi.org/10.1109/18.50389"
+    relationship: background
+    author_endorsement: n/a
+    note: "IEEE Trans. Inform. Theory 36 (1990), no. 1, 184-190, Zbl 0702.94011; interval-scope bounds for disjoint Golomb rulers."
+  - title: "Some new optimum Golomb rulers"
+    authors:
+      - "J. B. Shearer"
+    id: "https://doi.org/10.1109/18.50388"
+    type: paper
+    location: "https://doi.org/10.1109/18.50388"
+    relationship: background
+    author_endorsement: n/a
+    note: "IEEE Trans. Inform. Theory 36 (1990), no. 1, 183-184; classical exhaustive search for optimal single Golomb rulers."
+  - title: "A new algorithm for Golomb ruler derivation and proof of the 19 mark ruler"
+    authors:
+      - "A. Dollas"
+      - "W. T. Rankin"
+      - "D. McCracken"
+    id: "https://doi.org/10.1109/18.651068"
+    type: paper
+    location: "https://doi.org/10.1109/18.651068"
+    relationship: background
+    author_endorsement: n/a
+    note: "IEEE Trans. Inform. Theory 44 (1998), no. 1, 379-382; classical algorithmic derivation and proof of optimal Golomb rulers."
+  - title: "Some new disjoint Golomb rulers"
+    authors:
+      - "James B. Shearer"
+    id: "https://doi.org/10.1109/18.737546"
+    type: paper
+    location: "https://doi.org/10.1109/18.737546"
+    relationship: background
+    author_endorsement: n/a
+    note: "IEEE Trans. Inform. Theory 44 (1998), 3151-3153, Zbl 0930.05019; interval-scope constructions for disjoint Golomb rulers."
+  - title: "Linear problems in combinatorial number theory"
+    authors:
+      - "János Komlós"
+      - "Miklós Sulyok"
+      - "Endre Szemerédi"
+    id: "https://doi.org/10.1007/BF01895954"
+    type: paper
+    location: "https://doi.org/10.1007/BF01895954"
+    relationship: background
+    author_endorsement: n/a
+    note: "Acta Math. Acad. Sci. Hungar. 26 (1975), 113-121, Zbl 0303.10058; Sidon subsets of arbitrary n-element integer sets."
+  - title: "An application of graph theory to additive number theory"
+    authors:
+      - "Noga Alon"
+      - "Paul Erdős"
+    id: "https://doi.org/10.1016/S0195-6698(85)80027-5"
+    type: paper
+    location: "https://doi.org/10.1016/S0195-6698(85)80027-5"
+    relationship: background
+    author_endorsement: n/a
+    note: "European J. Combin. 6 (1985), no. 3, 201-203; studied how many Sidon (B_2) sets are needed to partition a finite B_2*[g] set (quoted in O'Bryant 2004, Section 7, p. 16, ref. [34])."
+  - title: "Sidon sets"
+    authors:
+      - "H. L. Abbott"
+    id: "https://doi.org/10.4153/CMB-1990-056-6"
+    type: paper
+    location: "https://doi.org/10.4153/CMB-1990-056-6"
+    relationship: background
+    author_endorsement: n/a
+    note: "Canad. Math. Bull. 33 (1990), no. 3, 335-341; improves Sidon subset lower bound to c*sqrt(n) for c < 2/25."
+  - title: "Solving a linear equation in a set of integers. II"
+    authors:
+      - "Imre Z. Ruzsa"
+    id: "https://doi.org/10.4064/aa-72-4-385-397"
+    type: paper
+    location: "https://doi.org/10.4064/aa-72-4-385-397"
+    relationship: background
+    author_endorsement: n/a
+    note: "Acta Arith. 72 (1995), 385-397, Zbl 1044.11617; general linear-equation transfer bound quoted in Xu-Xiu-Fan-Liang (2024) as Y(1, J) <= H(1, 5J)."
+  - title: "Sidon sets in a union of intervals"
+    authors:
+      - "Robin Riblet"
+    id: "https://doi.org/10.1007/s10474-022-01246-x"
+    type: paper
+    location: "https://doi.org/10.1007/s10474-022-01246-x"
+    relationship: background
+    author_endorsement: n/a
+    note: "Acta Math. Hungar. 167 (2022), no. 2, 533-547; proves (0.876 + o(1))*sqrt(n) <= s(I_1 union I_2) <= (1 + o(1))*sqrt(n) for two disjoint intervals (quoted in Bailleul-Riblet 2026)."
+  - title: "Largest Sidon subsets in weak Sidon sets"
+    authors:
+      - "Jie Ma"
+      - "Quanyu Tang"
+    id: "https://arxiv.org/abs/2602.23282"
+    type: paper
+    location: "https://arxiv.org/abs/2602.23282"
+    relationship: background
+    author_endorsement: n/a
+    note: "arXiv:2602.23282v2 (2026); exact minimum size ceil((n+1)/2) of a largest Sidon subset inside an n-element weak Sidon set."
+  - title: "On the largest Sidon subset in a finite subset of R^N"
+    authors:
+      - "Alexandre Bailleul"
+      - "Robin Riblet"
+    id: "https://arxiv.org/abs/2605.03181"
+    type: paper
+    location: "https://doi.org/10.1016/j.ejc.2026.104443"
+    relationship: background
+    author_endorsement: n/a
+    note: "arXiv:2605.03181v1 (2026); European J. Combin. 139 (2027), 104443, doi:10.1016/j.ejc.2026.104443; proves H_Sidon(n) >= (1/(3*sqrt(3)) + o(1))*sqrt(n) toward Erdos's worst-case interval conjecture."
+  - title: "Ein Satz über trigonometrische Polynome und seine Anwendung in der Theorie der Fourier-Reihen"
+    authors:
+      - "Simon Sidon"
+    id: "https://doi.org/10.1007/BF01455900"
+    type: paper
+    location: "https://doi.org/10.1007/BF01455900"
+    relationship: background
+    author_endorsement: n/a
+    note: "Math. Ann. 106 (1932), 536-539, Zbl 58.0268.06; origin of Sidon sets."
+  - title: "A theorem in finite projective geometry and some applications to number theory"
+    authors:
+      - "James Singer"
+    id: "https://doi.org/10.2307/1990067"
+    type: paper
+    location: "https://doi.org/10.2307/1990067"
+    relationship: background
+    author_endorsement: n/a
+    note: "Trans. Amer. Math. Soc. 43 (1938), 377-385, Zbl 0019.00502; projective-plane Sidon set constructions."
+  - title: "On a problem of Sidon in additive number theory, and on some related problems"
+    authors:
+      - "Paul Erdős"
+      - "Pál Turán"
+    id: "https://doi.org/10.1112/jlms/s1-16.4.212"
+    type: paper
+    location: "https://doi.org/10.1112/jlms/s1-16.4.212"
+    relationship: background
+    author_endorsement: n/a
+    note: "J. London Math. Soc. s1-16 (1941), 212-215, Zbl 0061.07301; asymptotic upper bound for Sidon sets in {1, ..., N}."
+  - title: "A complete annotated bibliography of work related to Sidon sequences"
+    authors:
+      - "Kevin O'Bryant"
+    id: "https://arxiv.org/abs/math/0407117"
+    type: paper
+    location: "https://arxiv.org/abs/math/0407117"
+    relationship: background
+    author_endorsement: n/a
+    note: "Electron. J. Combin. DS11 (2004), Zbl 1142.11312; survey of Sidon sets and Golomb rulers, including the stride-by-stride triangular-sum bound (Section 4.1, Theorem 5, pp. 10-11) and the complete list of shortest Sidon sequences up to reflection and translation for k <= 10 (Section 4.1, Figure 5, p. 12, citing Martin and O'Bryant, 2004)."
+  - title: "Sequence A003022: Length of shortest (or optimal) Golomb ruler with n marks"
+    authors:
+      - "OEIS Foundation Inc."
+    id: "https://oeis.org/A003022"
+    type: other
+    location: "https://oeis.org/A003022"
+    relationship: background
+    author_endorsement: n/a
+    note: "The On-Line Encyclopedia of Integer Sequences; optimal Golomb ruler spans G(9) = 44 (H(1, 9) = 45) and G(10) = 55 (H(1, 10) = 56)."
+  - title: "Sequence A036501: Number of inequivalent Golomb rulers with n marks and shortest length"
+    authors:
+      - "OEIS Foundation Inc."
+    id: "https://oeis.org/A036501"
+    type: other
+    location: "https://oeis.org/A036501"
+    relationship: background
+    author_endorsement: n/a
+    note: "The On-Line Encyclopedia of Integer Sequences; records uniqueness up to translation and reflection for 9-mark (a(9) = 1) and 10-mark (a(10) = 1) optimal Golomb rulers."
+  - title: "Sequence A106683: Triangle read by rows: row n gives marks on lexicographically earliest n-mark optimal Golomb ruler"
+    authors:
+      - "OEIS Foundation Inc."
+    id: "https://oeis.org/A106683"
+    type: other
+    location: "https://oeis.org/A106683"
+    relationship: background
+    author_endorsement: n/a
+    note: "The On-Line Encyclopedia of Integer Sequences; tabulates lexicographically earliest optimal Golomb ruler representatives."
+  - title: "The Lean Mathematical Library"
+    authors:
+      - "The mathlib Community"
+    id: "https://doi.org/10.1145/3372885.3373824"
+    type: paper
+    location: "https://arxiv.org/abs/1910.09336"
+    relationship: background
+    author_endorsement: n/a
+    note: "Proc. CPP 2020, 367-381, doi:10.1145/3372885.3373824, arXiv:1910.09336; Mathlib formalization library."
+
+related_formalizations: []
+
+status:
+  scope: "Complete refutation of Conjecture 1 of Xiu-Fan-Liang (2014) and Xu-Xiu-Fan-Liang (2024) at both (I, J) = (2, 9) and (I, J) = (1, 10). All 10 compared theorems in comparator.json (10 of 10 claims; companion archive https://mathdiscoveries.org/results/disjoint-golomb-rulers-refutation) are proved in Solution.lean and the audited DisjointGolombRulersRefutation library (242 public theorems and lemmas explicitly listed in DisjointGolombRulersRefutation/Verify.lean) with zero sorry, zero native_decide, and standard axioms only. Challenge.lean intentionally holds 10 sorry specification placeholders per the Palomar Comparator interface."
+  sorry_count: 0
+  sorry_in_definitions: 0
+  axioms: ["propext", "Quot.sound", "Classical.choice"]
+
+automation:
+  methods:
+    - method: agent
+      models: []
+      framework: "AI systems"
+      tool_setup: "Human-directed automated research and Lean 4 formalization workflow using AI systems paired with the Lean 4 kernel (lake build on an ephemeral cloud machine and Verify.lean axiom checks); individual AI model versions and session logs are unrecorded in this archive."
+      cost:
+        wall_time: "not tracked"
+        spend_usd: "not tracked"
+        hardware: "local machine and ephemeral cloud build"
+      prompting_notes: "The human author selected the problem scope, built and operated the automated workflow, and curated the repository; AI systems carried out proof drafting, Lean 4 formalization, and independent statement-fidelity checks."
+  spend_usd: "not tracked"
+  notes: "Generated and checked by AI systems."
+
+fidelity:
+  divergences: "IsSidon is formulated via distinct unordered pairwise sums (matching Xu-Xiu-Fan-Liang 2024 Section 1 and equivalent over N to distinct positive pairwise differences). Conjecture 1 is negated directly via IsLeastDGRScope and HasDGRIn over arbitrary finite subsets of positive integers, matching Section II.A of arXiv:1405.4535 and Section 2.1 of arXiv:2409.14409 (where Y(I, J) is defined in Section II.C of arXiv:1405.4535 and Section 2.3 of arXiv:2409.14409, giving the equivalent equality Y(I, J) = H(I, J))."
+
+review:
+  status: agent-reviewed
+  reviewers:
+    - "AI systems (automated statement-fidelity assessment)"
+  notes: "Verified by a full-kernel Lean 4.35 build of DisjointGolombRulersRefutation/Verify.lean (242 public theorems and lemmas explicitly listed in DisjointGolombRulersRefutation/Verify.lean; 10 compared theorems in Solution.lean / comparator.json, with zero sorry outside Challenge.lean's 10 specification placeholders; plus 15 standalone theorems in Sanity.lean built separately from Verify.lean: 7 positive, 7 negative, and 1 non-vacuity witness classify_sidon9_Icc0_44_nonvacuous, matching both declaration prefixes and DisjointGolombRulersRefutation/receipt.json; separately, the companion dossier witness tables track that 1 non-vacuity witness from Sanity.lean together with the 2 closed cardinality equalities dgrA0_card in Refute29.lean and dgrA1_card in Refute110.lean audited directly in axioms.out). An automated statement-fidelity assessment, recorded in DisjointGolombRulersRefutation/fidelity.json (full archive at https://mathdiscoveries.org/results/disjoint-golomb-rulers-refutation), compared the 10 formal theorem statements and shared definitions against both primary-source PDFs (arXiv:1405.4535 and arXiv:2409.14409) using a blind back-translation. No human mathematician has yet refereed the proof."
+
+alignment:
+  namespace: "DisjointGolombRulersRefutation"
+  theorems:
+    - name: "not_disjoint_golomb_rulers"
+      informal: "C01 (Refutation of Conjecture 1): Conjecture 1 of Xiu-Fan-Liang (2014) and Xu-Xiu-Fan-Liang (2024) is false; it is not true that for all positive integers I, J with least interval scope N = H(I, J), every N-element set of positive integers contains I pairwise disjoint J-mark Golomb rulers."
+    - name: "counterexample_two_nine"
+      informal: "C02 (Counterexample at (I, J) = (2, 9)): There exists N <= 46 with N = H(2, 9) and an N-element set A of positive integers containing no pair of disjoint 9-mark Golomb rulers (Y(2, 9) > H(2, 9))."
+    - name: "counterexample_one_ten"
+      informal: "C03 (Counterexample at (I, J) = (1, 10)): H(1, 10) = 56, yet the 56-element positive set dgrA1 = {1, ..., 58} \\ {3, 56} contains no 10-mark Golomb ruler (Y(1, 10) >= 57 > 56 = H(1, 10))."
+    - name: "hasDGRIn_two_nine_Icc46"
+      informal: "C04 (Upper bound H(2, 9) <= 46): The interval {1, ..., 46} contains two disjoint 9-mark Golomb rulers."
+    - name: "not_hasDGRIn_two_nine_dgrA0"
+      informal: "C05 (Lower bound Y(2, 9) >= 47): The 46-element positive set dgrA0 = {1, ..., 47} \\ {2} contains no two disjoint 9-mark Golomb rulers."
+    - name: "classify_sidon9_Icc0_44"
+      informal: "C06 (Classification of optimal 9-mark rulers): Every 9-mark Golomb ruler contained in {0, ..., 44} equals either ruler0A = {0, 1, 5, 12, 25, 27, 35, 41, 44} or its reflection ruler0B = {0, 3, 9, 17, 19, 32, 39, 43, 44}."
+    - name: "isLeastDGRScope_one_nine"
+      informal: "C07 (Exact value H(1, 9) = 45): The least positive interval containing a 9-mark Golomb ruler is {1, ..., 45}."
+    - name: "isLeastDGRScope_one_ten"
+      informal: "C08 (Exact value H(1, 10) = 56): The least positive interval containing a 10-mark Golomb ruler is {1, ..., 56}."
+    - name: "not_hasDGRIn_one_ten_dgrA1"
+      informal: "C09 (Lower bound Y(1, 10) >= 57): The 56-element positive set dgrA1 = {1, ..., 58} \\ {3, 56} contains no 10-mark Golomb ruler."
+    - name: "isLeastDGRScope_two_nine"
+      informal: "C10 (Exact value H(2, 9) = 46): The least positive interval containing two pairwise disjoint 9-mark Golomb rulers is {1, ..., 46}."

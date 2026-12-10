@@ -1,0 +1,54 @@
+{
+  "schema": "reader-checksums-v1",
+  "note": "Digests printed in the paper or companion dossier identify the audited source files as of that document's build. Each entry maps a shipped file to its source digest and exact shipped bytes; `dossier_sha256`, when present, is the digest the dossier printed for a Lean file whose comments changed afterwards with its code unchanged.",
+  "files": [
+    {
+      "path": ".zenodo.json",
+      "source_sha256": "0958435cc92c6ca07e4deaf42c2b16d5b965ee3e9202a52e031324f6f773a8cc",
+      "source_lines": 32,
+      "reader_sha256": "3937cbc58df8a7bca0c5bbf602f4a2429bf5717f65c46f33e3e615a6270d1504",
+      "reader_lines": 102,
+      "summary": "standalone reader metadata export"
+    },
+    {
+      "path": "CITATION.cff",
+      "source_sha256": "ffa1f3546aaef0f65fa96aa603d85242b318c7da8dac2ee8b2aa9133f6961d82",
+      "source_lines": 26,
+      "reader_sha256": "1a4086da5c75420c3f456eb004f974f71764373daa1960a2865717e410ffce5a",
+      "reader_lines": 23,
+      "summary": "standalone reader metadata export"
+    },
+    {
+      "path": "DisjointGolombRulersRefutation/fidelity.json",
+      "source_sha256": "9125da9395774c83548fa1b281db0901aef25bae3faeded1899810e3043075d8",
+      "source_lines": 130,
+      "reader_sha256": "1e04a9f818cb455e3f583afece733a7ed5b50d81997601c810742b2224b7481c",
+      "reader_lines": 100,
+      "summary": "standalone reader metadata export; reader prose normalized"
+    },
+    {
+      "path": "DisjointGolombRulersRefutation/receipt.json",
+      "source_sha256": "d0c1a56b29c606fb941681aba6eeec1ed5e18fd2798b58cadba27a810d321677",
+      "source_lines": 1934,
+      "reader_sha256": "70c7b7a6d22254d091834c03ca96e819ba58d06e7765e7d327ca6d7d0cc7c43e",
+      "reader_lines": 1879,
+      "summary": "standalone reader metadata export; shipped source digests recomputed"
+    },
+    {
+      "path": "README.md",
+      "source_sha256": "288df0f4292d326460626f2368a70e95698c5e73891fba573e153602460590f1",
+      "source_lines": 131,
+      "reader_sha256": "2dbbac6cf658bb4cef16e0bc4c1d4b559ec1f7a36a597f5de9138f152a02b4ce",
+      "reader_lines": 133,
+      "summary": "reader checksum note added"
+    },
+    {
+      "path": "lake-manifest.json",
+      "source_sha256": "4b6a5243d27a470195f8f3be2e9607cabc294d52f23426fb4c488e2b2fca6d52",
+      "source_lines": 96,
+      "reader_sha256": "5303f421c757a0c2493c4c359d0c02397aecffe1268347162e56dd4d898cb632",
+      "reader_lines": 117,
+      "summary": "standalone reader metadata export"
+    }
+  ]
+}
