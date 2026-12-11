@@ -31,7 +31,7 @@ We formally disprove Conjecture 1 in Lean 4 by certifying two explicit finite co
 - `DisjointGolombRulersRefutation/Certs/`: parallel chunked pure-kernel `decide` certificates (`All29.lean` and `All110.lean`).
 - `DisjointGolombRulersRefutation/Refute29.lean`: $(I, J) = (2, 9)$ refutation, `classify_sidon9_Icc0_44`, `isLeastDGRScope_one_nine`, `isLeastDGRScope_two_nine`, and `not_disjoint_golomb_rulers`.
 - `DisjointGolombRulersRefutation/Refute110.lean`: $H(1, 10) = 56$ and $(I, J) = (1, 10)$ refutation.
-- `DisjointGolombRulersRefutation/Sanity.lean`: 15 standalone build-checked theorems built alongside (not imported into) `Verify.lean` (7 positive tests, 7 negative tests, and 1 non-vacuity witness `classify_sidon9_Icc0_44_nonvacuous`, matching both declaration prefixes and `DisjointGolombRulersRefutation/receipt.json`). Separate from those 15 theorems, the companion verification dossier witness tables track that 1 non-vacuity witness (`Sanity.lean`) together with the 2 closed cardinality equalities `dgrA0_card` (`Refute29.lean`) and `dgrA1_card` (`Refute110.lean`) audited directly in `Verify.lean` / `axioms.out`.
+- `DisjointGolombRulersRefutation/Sanity.lean`: 15 standalone build-checked theorems built alongside (not imported into) `Verify.lean` (7 positive tests, 7 negative tests, and 1 hypothesis-satisfiability witness `classify_sidon9_Icc0_44_nonvacuous`, matching both declaration prefixes and `DisjointGolombRulersRefutation/receipt.json`). Separate from those 15 theorems, the companion verification dossier witness tables track that 1 hypothesis-satisfiability witness (`Sanity.lean`) together with the 2 closed cardinality equalities `dgrA0_card` (`Refute29.lean`) and `dgrA1_card` (`Refute110.lean`) audited directly in `Verify.lean` / `axioms.out`.
 - `DisjointGolombRulersRefutation/Verify.lean`: `#print axioms` audit over the public theorems and lemmas explicitly listed in `DisjointGolombRulersRefutation/Verify.lean`.
 
 ## Prior Work and Antecedents
@@ -65,7 +65,7 @@ We formally disprove Conjecture 1 in Lean 4 by certifying two explicit finite co
 
 ## Building and Replaying Checks
 
-From the repository root (which contains `lakefile.toml` and `comparator.json`, pinned to `leanprover/lean4:v4.35.0` and Mathlib `v4.35.0` in `lean-toolchain` and `lake-manifest.json`), fetch the Mathlib cache, compile the proof library together with `Challenge`, `Solution`, and all `15` standalone theorems in `Sanity.lean` (`7` positive tests, `7` negative tests, and the non-vacuity witness `classify_sidon9_Icc0_44_nonvacuous`), and run `#print axioms` across the `242` declarations listed in `Verify.lean`:
+From the repository root (which contains `lakefile.toml` and `comparator.json`, pinned to `leanprover/lean4:v4.35.0` and Mathlib `v4.35.0` in `lean-toolchain` and `lake-manifest.json`), fetch the Mathlib cache, compile the proof library together with `Challenge`, `Solution`, and all `15` standalone theorems in `Sanity.lean` (`7` positive tests, `7` negative tests, and the hypothesis-satisfiability witness `classify_sidon9_Icc0_44_nonvacuous`), and run `#print axioms` across the `242` declarations listed in `Verify.lean`:
 
 ```bash
 lake exe cache get

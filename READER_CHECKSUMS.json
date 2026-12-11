@@ -17,7 +17,18 @@
       "reader_sha256": "5f856696954f0ef7c6c799e4adc5b100adef360270247a12a157a7dda5e3a419",
       "reader_lines": 139,
       "summary": "Comments edited after the companion dossier was built; Lean code unchanged.",
-      "dossier_sha256": "2da15f106dfeeec5f34ef0706031542081735b3bfc21883f690b3223085824fb"
+      "dossier_sha256": "2da15f106dfeeec5f34ef0706031542081735b3bfc21883f690b3223085824fb",
+      "dossier_code_sha256": "7fac080d88b6a006a8f4a16cf9157d2bb0f52830158e765de12e0a9d182decee"
+    },
+    {
+      "path": "DisjointGolombRulersRefutation.lean",
+      "source_sha256": "909ce9c809e148936a216ac1eab7d59f5c0ea0b1a15d4278d6442b0dc16b6173",
+      "source_lines": 23,
+      "reader_sha256": "909ce9c809e148936a216ac1eab7d59f5c0ea0b1a15d4278d6442b0dc16b6173",
+      "reader_lines": 23,
+      "summary": "Comments edited after the companion dossier was built; Lean code unchanged.",
+      "dossier_sha256": "6e6ab6339990a248f8b72b5c605237e26cb3e0dceefc3a02ff77b17778ef32dd",
+      "dossier_code_sha256": "3186725dbd182bc74c1c291bebe12a94e166acb53861a9337512772697db3b75"
     },
     {
       "path": "DisjointGolombRulersRefutation/Core.lean",
@@ -26,7 +37,8 @@
       "reader_sha256": "c4d8268fa041302885fb29d1c4ac7771c37e9aea8b9816e7692036cd4c46110b",
       "reader_lines": 972,
       "summary": "Comments edited after the companion dossier was built; Lean code unchanged.",
-      "dossier_sha256": "8036122a4d807b1a890e40688d29478ed7771fa0cff6800419b254b5f87066b5"
+      "dossier_sha256": "8036122a4d807b1a890e40688d29478ed7771fa0cff6800419b254b5f87066b5",
+      "dossier_code_sha256": "fc4b6044cfdf2a8d0fecac2ef4938f321b28508e9290d1c181f4ce7941f54b07"
     },
     {
       "path": "DisjointGolombRulersRefutation/Defs.lean",
@@ -35,7 +47,8 @@
       "reader_sha256": "a6bca1442a73214e35ba933096ba87a9dc861e03f76a400e049844747b0ecaa8",
       "reader_lines": 115,
       "summary": "Comments edited after the companion dossier was built; Lean code unchanged.",
-      "dossier_sha256": "7ff7bd119baa9a520f44b78394655a2b2c6579fed1aa65015c4b2b4920edb5b5"
+      "dossier_sha256": "7ff7bd119baa9a520f44b78394655a2b2c6579fed1aa65015c4b2b4920edb5b5",
+      "dossier_code_sha256": "19ccf3fe203e104c7060223212f9942683b3a6552a51d2e0edcb8cd17e2ed93d"
     },
     {
       "path": "DisjointGolombRulersRefutation/Sanity.lean",
@@ -44,7 +57,8 @@
       "reader_sha256": "36e67346fee5935ba8080e914e227ebd1606fab68fc038702ef779618726fa69",
       "reader_lines": 165,
       "summary": "Comments edited after the companion dossier was built; Lean code unchanged.",
-      "dossier_sha256": "92523c03473d7e8a31790d674a9799f497098a7a9d4994294edf8304be09434b"
+      "dossier_sha256": "92523c03473d7e8a31790d674a9799f497098a7a9d4994294edf8304be09434b",
+      "dossier_code_sha256": "ce243632348a6bfe25346232693d54880e31bbed25717b728dbcf095e0646fc5"
     },
     {
       "path": "DisjointGolombRulersRefutation/Verify.lean",
@@ -53,7 +67,8 @@
       "reader_sha256": "e2f0bb75dba2d9e343986bf7112b22623609d9f1414eaab1c1ea28ab08203397",
       "reader_lines": 260,
       "summary": "Comments edited after the companion dossier was built; Lean code unchanged.",
-      "dossier_sha256": "b837bf54483b243a64c2a4ca6d6ac6ff556ffab9c7867c4c8418936645da7e51"
+      "dossier_sha256": "b837bf54483b243a64c2a4ca6d6ac6ff556ffab9c7867c4c8418936645da7e51",
+      "dossier_code_sha256": "46741f78cc86f25ed74884b89f267fdca09a1553995397c4d4f14c42ac6c9a0d"
     },
     {
       "path": "DisjointGolombRulersRefutation/fidelity.json",
@@ -73,19 +88,21 @@
     },
     {
       "path": "README.md",
-      "source_sha256": "457a1f2313ee10bff216e0590a764f567f5d59b722faa05b487685dcc74153f0",
+      "source_sha256": "a22ea603133e977eb81f62a7ffdfab14e269a6cc2561ae9e0ed4de5059b7a402",
       "source_lines": 135,
-      "reader_sha256": "507496ef02111d450af5baeb7c1376aa557be44bf1854bbedaca988761fbb7d6",
+      "reader_sha256": "f78fca26e9a33b7aea7f8b8f9e25a978f0a42c3a2712aa086a675ba911c9059c",
       "reader_lines": 137,
       "summary": "reader checksum note added"
     },
     {
-      "path": "formalization.yaml",
-      "source_sha256": "c72c8215caf0efdff7d812c506baf5303d708e2c7920f506825c41f881a509d9",
-      "source_lines": 322,
-      "reader_sha256": "8975d4d92bfbe270f5722602e76b46510c59b2a30795f3d13e8d3b5710b05e2f",
-      "reader_lines": 322,
-      "summary": "standalone reader metadata export"
+      "path": "Solution.lean",
+      "source_sha256": "fff66dbd61c7ca16dc626b48b013390898e32ca349550b481fd1204eb8c85d81",
+      "source_lines": 16,
+      "reader_sha256": "fff66dbd61c7ca16dc626b48b013390898e32ca349550b481fd1204eb8c85d81",
+      "reader_lines": 16,
+      "summary": "Comments edited after the companion dossier was built; Lean code unchanged.",
+      "dossier_sha256": "7d993d9a03367ce2216938206bd12c103e380fe12be584bda1510fd61eb6eba4",
+      "dossier_code_sha256": "26d8123f91574f7994800b2bedac0a123370efc92294b6e9ddc742568bad9bac"
     },
     {
       "path": "lake-manifest.json",
