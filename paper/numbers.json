@@ -1,0 +1,474 @@
+{
+  "checks": [
+    {
+      "detail": "",
+      "name": "r0A_is_golomb",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "r0B_is_reflection",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "w29_pair_valid",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "w110_valid",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "diffs_9_count",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "diffs_10_count",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "classify_sidon9_44",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "no_sidon9_le43",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "factB_empty",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "sym_break_guard",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "dgrA0_card_46",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "pairs9_icc45_zero",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "pairs9_icc46_unique",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "pairs9_dgrA0_zero",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "min_overlap_dgrA0_pos",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "no_sidon10_le54",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "lean_modes_empty",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "dgrA1_card_56",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "rulers10_dgrA1_zero",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "rulers10_icc58_all_hit",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "hit_partition",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "labels_cover_icc58",
+      "ok": true
+    }
+  ],
+  "input_params": [],
+  "schema": "paper-numbers-v1",
+  "tables": {
+    "diffs10_list": "1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 40, 41, 43, 45, 47, 49, 52, 53, 54, 55",
+    "diffs9_list": "1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 19, 20, 22, 23, 24, 25, 26, 27, 29, 30, 32, 34, 35, 36, 39, 40, 41, 43, 44",
+    "placements10_rows": "$T_A + 1$ & $\\{1, 2, 7, 11, 24, 27, 35, 42, 54, 56\\}$ & $\\{56\\}$ \\\\\n$T_A + 2$ & $\\{2, 3, 8, 12, 25, 28, 36, 43, 55, 57\\}$ & $\\{3\\}$ \\\\\n$T_A + 3$ & $\\{3, 4, 9, 13, 26, 29, 37, 44, 56, 58\\}$ & $\\{3, 56\\}$ \\\\\n$T_B + 1$ & $\\{1, 3, 15, 22, 30, 33, 46, 50, 55, 56\\}$ & $\\{3, 56\\}$ \\\\\n$T_B + 2$ & $\\{2, 4, 16, 23, 31, 34, 47, 51, 56, 57\\}$ & $\\{56\\}$ \\\\\n$T_B + 3$ & $\\{3, 5, 17, 24, 32, 35, 48, 52, 57, 58\\}$ & $\\{3\\}$ \\\\"
+  },
+  "values": {
+    "dgrA0_card": {
+      "auxiliary": false,
+      "key": "dgrA0_card",
+      "note": "Cardinality of punctured set dgrA0 = {1..47}\\{2}",
+      "ratio": null,
+      "raw": "46",
+      "tex": "46",
+      "word": "forty-six"
+    },
+    "dgrA0_max": {
+      "auxiliary": false,
+      "key": "dgrA0_max",
+      "note": "Maximum element of dgrA0",
+      "ratio": null,
+      "raw": "47",
+      "tex": "47",
+      "word": "forty-seven"
+    },
+    "dgrA1_card": {
+      "auxiliary": false,
+      "key": "dgrA1_card",
+      "note": "Cardinality of punctured set dgrA1 = {1..58}\\{3, 56}",
+      "ratio": null,
+      "raw": "56",
+      "tex": "56",
+      "word": "fifty-six"
+    },
+    "dgrA1_max": {
+      "auxiliary": false,
+      "key": "dgrA1_max",
+      "note": "Maximum element of dgrA1",
+      "ratio": null,
+      "raw": "58",
+      "tex": "58",
+      "word": "fifty-eight"
+    },
+    "diffs10": {
+      "auxiliary": false,
+      "key": "diffs10",
+      "note": "Number of pairwise positive differences in a 10-mark ruler, C(10,2)=45",
+      "ratio": null,
+      "raw": "45",
+      "tex": "45",
+      "word": "forty-five"
+    },
+    "diffs9": {
+      "auxiliary": false,
+      "key": "diffs9",
+      "note": "Number of pairwise positive differences in a 9-mark ruler, C(9,2)=36",
+      "ratio": null,
+      "raw": "36",
+      "tex": "36",
+      "word": "thirty-six"
+    },
+    "forbB_size": {
+      "auxiliary": false,
+      "key": "forbB_size",
+      "note": "Number of forbidden translated marks in Fact B",
+      "ratio": null,
+      "raw": "9",
+      "tex": "9",
+      "word": "nine"
+    },
+    "h110": {
+      "auxiliary": false,
+      "key": "h110",
+      "note": "Exact interval scope H(1, 10) = 56 (span 55)",
+      "ratio": null,
+      "raw": "56",
+      "tex": "56",
+      "word": "fifty-six"
+    },
+    "h19": {
+      "auxiliary": false,
+      "key": "h19",
+      "note": "Exact interval scope H(1, 9) = 45 (span 44)",
+      "ratio": null,
+      "raw": "45",
+      "tex": "45",
+      "word": "forty-five"
+    },
+    "h29_ub": {
+      "auxiliary": false,
+      "key": "h29_ub",
+      "note": "Verified upper bound H(2, 9) <= 46 (and exact value 46 via exhaustive check)",
+      "ratio": null,
+      "raw": "46",
+      "tex": "46",
+      "word": "forty-six"
+    },
+    "hit10_both": {
+      "auxiliary": false,
+      "key": "hit10_both",
+      "note": "10-mark placements in {1..58} hitting both 3 and 56",
+      "ratio": null,
+      "raw": "2",
+      "tex": "2",
+      "word": "two"
+    },
+    "hit10_only3": {
+      "auxiliary": false,
+      "key": "hit10_only3",
+      "note": "10-mark placements in {1..58} hitting 3 only",
+      "ratio": null,
+      "raw": "2",
+      "tex": "2",
+      "word": "two"
+    },
+    "hit10_only56": {
+      "auxiliary": false,
+      "key": "hit10_only56",
+      "note": "10-mark placements in {1..58} hitting 56 only",
+      "ratio": null,
+      "raw": "2",
+      "tex": "2",
+      "word": "two"
+    },
+    "min_overlap_dgrA0": {
+      "auxiliary": false,
+      "key": "min_overlap_dgrA0",
+      "note": "Minimum intersection size among any two 9-mark rulers in dgrA0",
+      "ratio": null,
+      "raw": "1",
+      "tex": "1",
+      "word": "one"
+    },
+    "nodes_factA": {
+      "auxiliary": false,
+      "key": "nodes_factA",
+      "note": "Outside-in search nodes for Fact A (9-mark, 42 <= L <= 44, sym-broken)",
+      "ratio": null,
+      "raw": "2123",
+      "tex": "2123",
+      "word": "two thousand one hundred twenty-three"
+    },
+    "nodes_factB": {
+      "auxiliary": false,
+      "key": "nodes_factB",
+      "note": "Outside-in search nodes for Fact B (9-mark, L = 45, avoiding forbB)",
+      "ratio": null,
+      "raw": "808",
+      "tex": "808",
+      "word": "eight hundred eight"
+    },
+    "nodes_m0": {
+      "auxiliary": false,
+      "key": "nodes_m0",
+      "note": "Outside-in search nodes for 10-mark mode 0 (L <= 54, sym-broken)",
+      "ratio": null,
+      "raw": "805",
+      "tex": "805",
+      "word": "eight hundred five"
+    },
+    "nodes_m1_55": {
+      "auxiliary": false,
+      "key": "nodes_m1_55",
+      "note": "Outside-in search nodes for 10-mark mode 1 (L = 55, avoiding {1,54})",
+      "ratio": null,
+      "raw": "921",
+      "tex": "921",
+      "word": "nine hundred twenty-one"
+    },
+    "nodes_m2_56": {
+      "auxiliary": false,
+      "key": "nodes_m2_56",
+      "note": "Outside-in search nodes for 10-mark mode 2 (L = 56, avoiding {2,55})",
+      "ratio": null,
+      "raw": "12918",
+      "tex": "12{,}918",
+      "word": "twelve thousand nine hundred eighteen"
+    },
+    "nodes_m2_57": {
+      "auxiliary": false,
+      "key": "nodes_m2_57",
+      "note": "Outside-in search nodes for 10-mark mode 2 (L = 57, avoiding {2,55})",
+      "ratio": null,
+      "raw": "14548",
+      "tex": "14{,}548",
+      "word": "fourteen thousand five hundred forty-eight"
+    },
+    "nodes_total": {
+      "auxiliary": false,
+      "key": "nodes_total",
+      "note": "Total interior outside-in search states across six measured rows (five named groups: Fact A, Fact B, Mode 0, Mode 1, and Mode 2 split into 2a and 2b)",
+      "ratio": null,
+      "raw": "32123",
+      "tex": "32{,}123",
+      "word": "thirty-two thousand one hundred twenty-three"
+    },
+    "norm10_55_count": {
+      "auxiliary": false,
+      "key": "norm10_55_count",
+      "note": "Normalized 10-mark rulers of span 55",
+      "ratio": null,
+      "raw": "2",
+      "tex": "2",
+      "word": "two"
+    },
+    "norm10_56_count": {
+      "auxiliary": false,
+      "key": "norm10_56_count",
+      "note": "Normalized 10-mark rulers of span 56",
+      "ratio": null,
+      "raw": "0",
+      "tex": "0",
+      "word": "zero"
+    },
+    "norm10_57_count": {
+      "auxiliary": false,
+      "key": "norm10_57_count",
+      "note": "Normalized 10-mark rulers of span 57",
+      "ratio": null,
+      "raw": "0",
+      "tex": "0",
+      "word": "zero"
+    },
+    "norm9_44_count": {
+      "auxiliary": false,
+      "key": "norm9_44_count",
+      "note": "Normalized 9-mark rulers of span <= 44",
+      "ratio": null,
+      "raw": "2",
+      "tex": "2",
+      "word": "two"
+    },
+    "norm9_45_count": {
+      "auxiliary": false,
+      "key": "norm9_45_count",
+      "note": "Normalized 9-mark rulers of span 45",
+      "ratio": null,
+      "raw": "8",
+      "tex": "8",
+      "word": "eight"
+    },
+    "norm9_46_count": {
+      "auxiliary": false,
+      "key": "norm9_46_count",
+      "note": "Normalized 9-mark rulers of span 46",
+      "ratio": null,
+      "raw": "8",
+      "tex": "8",
+      "word": "eight"
+    },
+    "pairs9_dgrA0": {
+      "auxiliary": false,
+      "key": "pairs9_dgrA0",
+      "note": "Disjoint pairs of 9-mark rulers inside dgrA0",
+      "ratio": null,
+      "raw": "0",
+      "tex": "0",
+      "word": "zero"
+    },
+    "pairs9_icc46": {
+      "auxiliary": false,
+      "key": "pairs9_icc46",
+      "note": "Disjoint pairs of 9-mark rulers inside {1..46}",
+      "ratio": null,
+      "raw": "1",
+      "tex": "1",
+      "word": "one"
+    },
+    "rulers10_dgrA1": {
+      "auxiliary": false,
+      "key": "rulers10_dgrA1",
+      "note": "10-mark Golomb rulers surviving in dgrA1",
+      "ratio": null,
+      "raw": "0",
+      "tex": "0",
+      "word": "zero"
+    },
+    "rulers10_icc56": {
+      "auxiliary": false,
+      "key": "rulers10_icc56",
+      "note": "10-mark Golomb rulers inside {1..56}",
+      "ratio": null,
+      "raw": "2",
+      "tex": "2",
+      "word": "two"
+    },
+    "rulers10_icc58": {
+      "auxiliary": false,
+      "key": "rulers10_icc58",
+      "note": "10-mark Golomb rulers inside {1..58}",
+      "ratio": null,
+      "raw": "6",
+      "tex": "6",
+      "word": "six"
+    },
+    "rulers9_dgrA0": {
+      "auxiliary": false,
+      "key": "rulers9_dgrA0",
+      "note": "9-mark Golomb rulers surviving in dgrA0 = {1..47}\\{2}",
+      "ratio": null,
+      "raw": "13",
+      "tex": "13",
+      "word": "thirteen"
+    },
+    "rulers9_icc45": {
+      "auxiliary": false,
+      "key": "rulers9_icc45",
+      "note": "9-mark Golomb rulers inside {1..45}",
+      "ratio": null,
+      "raw": "2",
+      "tex": "2",
+      "word": "two"
+    },
+    "rulers9_icc46": {
+      "auxiliary": false,
+      "key": "rulers9_icc46",
+      "note": "9-mark Golomb rulers inside {1..46}",
+      "ratio": null,
+      "raw": "12",
+      "tex": "12",
+      "word": "twelve"
+    },
+    "span10_opt": {
+      "auxiliary": false,
+      "key": "span10_opt",
+      "note": "Optimal 10-mark Golomb ruler span G(10) = 55",
+      "ratio": null,
+      "raw": "55",
+      "tex": "55",
+      "word": "fifty-five"
+    },
+    "span9_opt": {
+      "auxiliary": false,
+      "key": "span9_opt",
+      "note": "Optimal 9-mark Golomb ruler span G(9) = 44",
+      "ratio": null,
+      "raw": "44",
+      "tex": "44",
+      "word": "forty-four"
+    },
+    "y110_lb": {
+      "auxiliary": false,
+      "key": "y110_lb",
+      "note": "Verified lower bound Y(1, 10) >= 57",
+      "ratio": null,
+      "raw": "57",
+      "tex": "57",
+      "word": "fifty-seven"
+    },
+    "y29_lb": {
+      "auxiliary": false,
+      "key": "y29_lb",
+      "note": "Verified lower bound Y(2, 9) >= 47",
+      "ratio": null,
+      "raw": "47",
+      "tex": "47",
+      "word": "forty-seven"
+    }
+  }
+}
