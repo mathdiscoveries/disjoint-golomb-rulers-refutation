@@ -59,7 +59,7 @@ def search_sidon9(max_L: int, min_L: int = 42, forb: frozenset[int] = frozenset(
       120 + (g1 + g8) <= 3 L,
       231 + 3(g1 + g8) + (g2 + g7) <= 6 L,
       351 + 6(g1 + g8) + 3(g2 + g7) + (g3 + g6) <= 10 L.
-    Raises ValueError if sym_break=True on a span L where forb restricted to [0, L]
+    Raises ValueError if sym_break=True on a visited span L >= 42 where forb restricted to [0, L]
     is not invariant under reflection x -> L - x.
     Returns (sorted list of normalized rulers, count of interior search states visited).
     """
@@ -164,7 +164,7 @@ def search_sidon10(max_L: int, min_L: int = 52, forb: frozenset[int] = frozenset
     """Exhaustive outside-in search for normalized 10-mark Golomb rulers on [0, L].
 
     Uses the 13 proved linear gap-sum inequalities from sidon10_linear_bounds.
-    Raises ValueError if sym_break=True on a span L where forb restricted to [0, L]
+    Raises ValueError if sym_break=True on a visited span L >= 52 where forb restricted to [0, L]
     is not invariant under reflection x -> L - x.
     """
     found: list[tuple[int, ...]] = []
