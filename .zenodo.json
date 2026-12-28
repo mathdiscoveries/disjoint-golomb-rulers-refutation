@@ -8,7 +8,7 @@
       "orcid": "0000-0001-6221-9014"
     }
   ],
-  "description": "Pure-kernel Lean 4 (v4.35.0) formalization refuting Conjecture 1 of Xiu, Fan, and Liang (arXiv:1405.4535) and Xu, Xiu, Fan, and Liang (arXiv:2409.14409) on disjoint Golomb rulers at both (I, J) = (2, 9) and (I, J) = (1, 10), proving 10 of 10 claims with zero sorry, zero native_decide, and standard axioms only. Conjecture 1 was earlier disproved at (2, 9) using H(2, 9) = 46 and {1, ..., 47} \\ {2} in Lean 4 by shubhamphal/disjoint-golomb-rulers (2026-12-02, commit 9815a677) and google-deepmind/formal-conjectures#9022; this package provides a separate pure-kernel Lean 4 formalization of that (2, 9) case and contributes the (1, 10) counterexample ({1, ..., 58} \\ {3, 56}, H(1, 10) = 56). Generated and checked by AI systems; no human mathematician has yet refereed the proof.",
+  "description": "Pure-kernel Lean 4 (v4.35.0) formalization refuting Conjecture 1 of Xiu, Fan, and Liang (arXiv:1405.4535) and Xu, Xiu, Fan, and Liang (arXiv:2409.14409) on disjoint Golomb rulers at both (I, J) = (2, 9) and (I, J) = (1, 10), with 10 of 10 claims proved in Solution.lean with zero sorry, zero native_decide, and standard axioms only. Conjecture 1 was earlier disproved at (2, 9) using H(2, 9) = 46 and {1, ..., 47} \\ {2} in Lean 4 by shubhamphal/disjoint-golomb-rulers (2026-12-02, commit 9815a677) and google-deepmind/formal-conjectures#9022; this package provides a separate pure-kernel Lean 4 formalization of that (2, 9) case and contributes the (1, 10) counterexample ({1, ..., 58} \\ {3, 56}, H(1, 10) = 56). Generated and checked by AI systems; no human mathematician has yet refereed the proof.",
   "keywords": [
     "Golomb rulers",
     "disjoint Golomb rulers",

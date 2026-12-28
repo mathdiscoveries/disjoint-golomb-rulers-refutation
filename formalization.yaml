@@ -3,7 +3,7 @@ version: "v0.4"
 
 project:
   name: "Refutation of the Disjoint Golomb Rulers Conjecture"
-  description: "Xiu, Fan, and Liang (2014) and Xu, Xiu, Fan, and Liang (2024) conjectured H(I, J) = Y(I, J) for all positive integers I, J, where H(I, J) is the least N whose interval {1, ..., N} contains I disjoint J-mark Golomb rulers and Y(I, J) is the least N such that every N-element positive set does. This Lean 4 + Mathlib package formalizes the companion preprint's refutation of Conjecture 1 at two parameter pairs: at (2, 9) (H(2, 9) = 46; {1, ..., 47} \\ {2} lacks two disjoint 9-mark rulers), independently proving the 2026-12-02 disproof of S. M. Phal (shubhamphal/disjoint-golomb-rulers; formal-conjectures#9022); and at (1, 10) (H(1, 10) = 56; {1, ..., 58} \\ {3, 56} lacks a 10-mark ruler, absent from that (2, 9)-only work). All 10 claims are verified in the pure kernel with zero sorry and standard axioms only. Generated and checked by AI systems. No human mathematician has yet refereed the proof. https://mathdiscoveries.org/results/disjoint-golomb-rulers-refutation"
+  description: "Xiu, Fan, and Liang (2014) and Xu, Xiu, Fan, and Liang (2024) conjectured H(I, J) = Y(I, J) for all positive integers I, J, where H(I, J) is the least N whose interval {1, ..., N} contains I disjoint J-mark Golomb rulers and Y(I, J) is the least N such that every N-element positive set does. This Lean 4 + Mathlib package formalizes the companion preprint's refutation of Conjecture 1 at two parameter pairs: at (2, 9) (H(2, 9) = 46; {1, ..., 47} \\ {2} lacks two disjoint 9-mark rulers), independently proving the 2026-12-02 disproof of S. M. Phal (shubhamphal/disjoint-golomb-rulers; formal-conjectures#9022); and at (1, 10) (H(1, 10) = 56; {1, ..., 58} \\ {3, 56} lacks a 10-mark ruler, absent from that (2, 9)-only work). The proved library and solution cover all 10 claims in the pure kernel with zero sorry and standard axioms only. Generated and checked by AI systems. No human mathematician has yet refereed the proof. https://mathdiscoveries.org/results/disjoint-golomb-rulers-refutation"
   authors:
     - "Tyler B. Hughes"
   license: "Apache-2.0"
@@ -206,7 +206,7 @@ sources:
     location: "https://doi.org/10.1007/BF01455900"
     relationship: background
     author_endorsement: n/a
-    note: "Math. Ann. 106 (1932), 536-539, Zbl 58.0268.06; origin of Sidon sets."
+    note: "Math. Ann. 106 (1932), 536-539, JFM 58.0268.06; origin of Sidon sets."
   - title: "A theorem in finite projective geometry and some applications to number theory"
     authors:
       - "James Singer"
@@ -291,14 +291,14 @@ automation:
     - method: agent
       models: []
       framework: "AI systems"
-      tool_setup: "Human-directed automated research and Lean 4 formalization workflow using AI systems paired with local Lean 4 kernel checking (lake build on Solution.lean and the implementation library, plus Verify.lean axiom checks on the implementation library, while Challenge.lean holds Palomar Comparator sorry placeholders; independent Palomar Comparator verification runs in the Palomar submission pipeline after submission); individual AI model versions and session logs are unrecorded in this archive."
+      tool_setup: "Human-directed automated research and Lean 4 formalization workflow using AI systems paired with Lean 4 kernel checking (archived lake build and Verify.lean axiom checks on the implementation library, while Challenge.lean holds Palomar Comparator sorry placeholders and verification/Comparator checking of Solution.lean against Challenge.lean runs in the Palomar submission pipeline after submission); individual AI model names, versions, and session logs are not included in this archive."
       cost:
         wall_time: "not tracked"
         spend_usd: "not tracked"
         hardware: "local machine and ephemeral cloud build"
       prompting_notes: "The human author selected the problem scope, built and operated the automated workflow, and curated the repository; AI systems carried out proof drafting, Lean 4 formalization, and automated statement-fidelity checks."
   spend_usd: "not tracked"
-  notes: "Generated and checked by AI systems. Role split: the human author defined the problem scope, operated the automated workflow, and curated the release without manually authoring or refereeing the proofs; automated AI systems handled mathematical discovery, Lean 4 formalization, and statement-fidelity checks, while the Lean 4 kernel (lake build on Solution.lean and the implementation library, plus Verify.lean axiom checks on the implementation library) performed local mechanical proof checking (Challenge.lean holds Palomar Comparator sorry placeholders; independent Palomar Comparator verification runs in the Palomar submission pipeline after submission). Specific AI model names, versions, and prompt transcripts are unrecorded in this repository (models: []). No human mathematician has yet refereed the proof."
+  notes: "Generated and checked by AI systems. Role split: the human author defined the problem scope, operated the automated workflow, and curated the release without manually authoring or refereeing the proofs; automated AI systems handled mathematical discovery, Lean 4 formalization, and statement-fidelity checks, while the Lean 4 kernel (archived lake build and Verify.lean axiom checks on the implementation library) performed mechanical proof checking (Challenge.lean holds Palomar Comparator sorry placeholders; verification/Comparator checking of Solution.lean against Challenge.lean runs in the Palomar submission pipeline after submission). Specific AI model names, versions, and prompt transcripts are not included in this archive (models: []). No human mathematician has yet refereed the proof."
 
 fidelity:
   divergences: "IsSidon is formulated via distinct unordered pairwise sums (matching Xu-Xiu-Fan-Liang 2024 Section 1 and equivalent over N to distinct positive pairwise differences). Conjecture 1 is negated directly via IsLeastDGRScope and HasDGRIn over arbitrary finite subsets of positive integers, matching Section II.A of arXiv:1405.4535 and Section 2.1 of arXiv:2409.14409 (where Y(I, J) is defined in Section II.C of arXiv:1405.4535 and Section 2.3 of arXiv:2409.14409, giving the equivalent equality Y(I, J) = H(I, J))."
