@@ -1,5 +1,5 @@
 {
-  "title": "DisjointGolombRulersRefutation: Pure-Kernel Lean 4 Refutation of the Disjoint Golomb Rulers Conjecture",
+  "title": "Refutation of the Disjoint Golomb Rulers Conjecture at (2, 9) and (1, 10)",
   "upload_type": "software",
   "license": "Apache-2.0",
   "creators": [
@@ -122,6 +122,36 @@
       "identifier": "https://doi.org/10.1145/3372885.3373824",
       "relation": "references",
       "resource_type": "publication-article"
+    },
+    {
+      "identifier": "https://github.com/shubhamphal/disjoint-golomb-rulers/blob/c7df4fb2d6af9b8b22d63577065eb4e2b9681d49/paper/disjoint_golomb_rulers.pdf",
+      "relation": "references",
+      "resource_type": "other"
+    },
+    {
+      "identifier": "https://arxiv.org/abs/2602.23282",
+      "relation": "references",
+      "resource_type": "publication-preprint"
+    },
+    {
+      "identifier": "https://arxiv.org/abs/math/0407117",
+      "relation": "references",
+      "resource_type": "publication-preprint"
+    },
+    {
+      "identifier": "https://oeis.org/A003022",
+      "relation": "references",
+      "resource_type": "other"
+    },
+    {
+      "identifier": "https://oeis.org/A036501",
+      "relation": "references",
+      "resource_type": "other"
+    },
+    {
+      "identifier": "https://oeis.org/A106683",
+      "relation": "references",
+      "resource_type": "other"
     }
   ]
 }

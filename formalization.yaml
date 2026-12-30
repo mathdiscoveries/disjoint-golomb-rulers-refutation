@@ -2,7 +2,7 @@
 version: "v0.4"
 
 project:
-  name: "Refutation of the Disjoint Golomb Rulers Conjecture"
+  name: "Refutation of the Disjoint Golomb Rulers Conjecture at (2, 9) and (1, 10)"
   description: "Xiu, Fan, and Liang (2014) and Xu, Xiu, Fan, and Liang (2024) conjectured H(I, J) = Y(I, J) for all positive integers I, J, where H(I, J) is the least N whose interval {1, ..., N} contains I disjoint J-mark Golomb rulers and Y(I, J) is the least N such that every N-element positive set does. This Lean 4 + Mathlib package formalizes the companion preprint's refutation of Conjecture 1 at two parameter pairs: at (2, 9) (H(2, 9) = 46; {1, ..., 47} \\ {2} lacks two disjoint 9-mark rulers), independently proving the 2026-12-02 disproof of S. M. Phal (shubhamphal/disjoint-golomb-rulers; formal-conjectures#9022); and at (1, 10) (H(1, 10) = 56; {1, ..., 58} \\ {3, 56} lacks a 10-mark ruler, absent from that (2, 9)-only work). The proved library and solution cover all 10 claims in the pure kernel with zero sorry and standard axioms only. Generated and checked by AI systems. No human mathematician has yet refereed the proof. https://mathdiscoveries.org/results/disjoint-golomb-rulers-refutation"
   authors:
     - "Tyler B. Hughes"
@@ -15,7 +15,7 @@ classification:
   msc2020: ["05B10", "11B13"]
 
 sources:
-  - title: "Refutation of the Disjoint Golomb Rulers Conjecture"
+  - title: "Refutation of the Disjoint Golomb Rulers Conjecture at (2, 9) and (1, 10)"
     authors:
       - "Tyler B. Hughes"
     id: "https://doi.org/10.5281/zenodo.25045842"
